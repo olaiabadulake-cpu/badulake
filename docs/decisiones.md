@@ -526,5 +526,6 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - **Icono de la app:** «ë» rosa con dos puntos lima sobre índigo; los cinco PNG de la app instalable (Tarea 16) se han vuelto a generar.
 - **Accesibilidad (mantiene AA):** texto blanco sobre el índigo de 8,6 a 16,4 a 1, tinta sobre lima o blanco de 13,9 a 16,4, errores sobre blanco 7,9 y sobre índigo 9,5; el rosa solo en el logo y en detalles grandes (sobre el índigo claro llega a 2,7: no se usa para leer). Foco con aro lima por fuera y tinta por dentro, visible sobre índigo y sobre blanco. Cinta con la animación quieta si se pide «reducir movimiento».
 - **Provisional:** es una base hasta que LIN3S y Miren Sanz validen la identidad; no se sabe si la letra de la careta es Unbounded.
+- **Si no contestan (OlaIA, 21/11/2026):** se espera su validación, pero no frena nada: se sigue con esta identidad, y **no se hace el test A/B**. Si más tarde cambian algo, se retoca en `globals.css` y `logo.tsx`.
 - **Propuso y aplicó:** Claude (tarea 14.1 del plan maestro) · **Decidió:** OlaIA
 
