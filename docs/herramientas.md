@@ -24,7 +24,11 @@
 
 Las herramientas para programar la app se añaden aquí a medida que las elegimos.
 
-## Sentry (Tarea 8.4, D-051) — PENDIENTE: crear la cuenta (OlaIA)
+## Sentry (Tarea 8.4, D-051)
+
+**Hecho el 21/11/2026:** OlaIA creó la cuenta entrando con Google. La organización es `badulake` y los datos están en la UE (Frankfurt). Claude creó el proyecto Next.js `badulake`, activó Require Data Scrubber, los Default Scrubbers y Prevent Storing of IP Addresses, y puso `SENTRY_DSN` y `NEXT_PUBLIC_SENTRY_DSN` en Vercel, solo en **badulake-pruebas**. La web real sigue sin DSN, así que Sentry está apagado allí hasta el lanzamiento. El DSN no es secreto: viaja en la página; aun así no se copia aquí.
+
+### Pasos originales
 
 El código ya está en la web y no hace nada hasta que existan las variables. Pasos para OlaIA (unos 10 minutos):
 
