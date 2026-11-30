@@ -4,6 +4,8 @@ La web está en 44 lenguas: las de los medios de FORTA y CIRCOM, incluidas las m
 
 **Ninguna traducción la ha revisado todavía una persona nativa.** Por eso, en todas las lenguas menos el castellano, el pie de página avisa de que es una traducción automática pendiente de revisar.
 
+> **Actualización (OlaIA, 30/11/2026, D-053): las demás lenguas no se van a revisar con personas nativas; solo el euskera está revisado.** Donde este documento dice «pendiente de revisión nativa», ya no habrá esa revisión.
+>
 > **Revisión por personas nativas (OlaIA, 21/11/2026):** el **euskera ya está revisado**. Las demás lenguas **no se revisarán hasta después del lanzamiento** de la app. Donde este documento dice «sin revisar por personas nativas» o «pendiente de revisión nativa», se refiere a esa revisión de después del lanzamiento.
 
 ## Cómo se ha traducido

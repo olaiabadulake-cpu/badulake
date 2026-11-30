@@ -84,7 +84,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
               </ul>
             </nav>
             {/* Todo se escribe en castellano; las demás lenguas son traducciones pendientes de revisar. */}
-            {locale !== "es" && <p>{t("machine")}</p>}
+            {locale !== "es" && locale !== "eu" && <p>{t("machine")}</p>}
             </div>
           </footer>
         </NextIntlClientProvider>

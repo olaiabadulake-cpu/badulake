@@ -529,3 +529,12 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Si no contestan (OlaIA, 21/11/2026):** se espera su validación, pero no frena nada: se sigue con esta identidad, y **no se hace el test A/B**. Si más tarde cambian algo, se retoca en `globals.css` y `logo.tsx`.
 - **Propuso y aplicó:** Claude (tarea 14.1 del plan maestro) · **Decidió:** OlaIA
 
+
+### D-053 · Las traducciones no se revisarán con personas nativas (salvo el euskera)
+- **Fecha:** 30/11/2026
+- **Alternativas:** revisar las 42 lenguas después del lanzamiento (lo decidido el 21/11/2026); revisar solo las más usadas.
+- **Decisión:** el **euskera ya está revisado** y es la única lengua con revisión nativa. Las otras 42 **no se van a revisar**: se quedan como están, con la versión de Claude comparada con DeepL Pro donde DeepL las tiene ([traducciones.md](traducciones.md)).
+  - El pie de página dice ahora solo «Traducción automática del castellano», sin «pendiente de revisión», en las 42 lenguas.
+  - En euskera ya no sale el aviso, porque está revisado.
+- **Por qué:** tiempo y alcance («parar pronto»). El castellano y el euskera son las lenguas de la serie, y las demás son un extra.
+- **Propuso:** Claude (repaso para Adrián) · **Decidió:** OlaIA · **Hizo:** Claude
