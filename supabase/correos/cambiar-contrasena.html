@@ -1,0 +1,47 @@
+<!-- Plantilla de Supabase · Authentication → Emails → Templates → «Reset password» (Tarea 10, D-054).
+     Asunto: Cambia tu contraseña · Aldatu pasahitza
+     Diseño «Careta» (docs/diseno.md), sin imágenes ni letras externas. Bilingüe: castellano y euskera. -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Cambia tu contraseña · Aldatu pasahitza</title>
+</head>
+<body style="margin:0;padding:0;background:#2F2FD1;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#2F2FD1;">
+<tr><td align="center" style="padding:32px 16px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;">
+  <tr><td align="left" style="padding:0 0 20px 0;">
+    <span style="display:inline-block;background:#FF3FA4;color:#15135C;font-family:'Arial Black',Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;letter-spacing:1px;padding:8px 16px;border-radius:999px;">BADULAKE</span>
+  </td></tr>
+  <tr><td style="background:#FFFFFF;border-radius:20px;padding:28px 24px;font-family:Roboto,Arial,Helvetica,sans-serif;color:#15135C;">
+
+    <p lang="es" style="margin:0 0 8px 0;font-family:'Arial Black',Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;line-height:1.25;">Cambia tu contraseña</p>
+    <p lang="es" style="margin:0 0 20px 0;font-size:17px;line-height:1.5;">Nos has pedido cambiar la contraseña de tu cuenta de Badulake. Pulsa el botón para poner una nueva.</p>
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="background:#C8FF2E;border-radius:999px;">
+      <a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:14px 26px;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:17px;color:#15135C;text-decoration:none;">Cambiar la contraseña · Aldatu pasahitza</a>
+    </td></tr></table>
+    <p lang="es" style="margin:20px 0 0 0;font-size:15px;line-height:1.5;color:#46467A;">Si no lo has pedido tú, no hagas nada: tu contraseña seguirá igual.</p>
+
+    <hr style="border:0;border-top:2px solid #E6E6F5;margin:24px 0;">
+
+    <p lang="eu" style="margin:0 0 8px 0;font-family:'Arial Black',Arial,Helvetica,sans-serif;font-weight:900;font-size:22px;line-height:1.25;">Aldatu zure pasahitza</p>
+    <p lang="eu" style="margin:0 0 12px 0;font-size:17px;line-height:1.5;">Badulaken kontuaren pasahitza aldatzeko eskatu diguzu. Sakatu goiko botoia pasahitz berria jartzeko.</p>
+    <p lang="eu" style="margin:0;font-size:15px;line-height:1.5;color:#46467A;">Zuk eskatu ez baduzu, ez egin ezer: zure pasahitza ez da aldatuko.</p>
+
+    <hr style="border:0;border-top:2px solid #E6E6F5;margin:24px 0;">
+
+    <p style="margin:0 0 6px 0;font-size:13px;line-height:1.5;color:#46467A;"><span lang="es">Si el botón no funciona, copia este enlace en el navegador.</span> <span lang="eu">Botoiak ez badu funtzionatzen, kopiatu esteka hau nabigatzailean.</span></p>
+    <p style="margin:0;font-size:13px;line-height:1.5;word-break:break-all;"><a href="{{ .ConfirmationURL }}" style="color:#2F2FD1;">{{ .ConfirmationURL }}</a></p>
+  </td></tr>
+  <tr><td style="padding:20px 8px 0 8px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.5;color:#FFFFFF;">
+    <span lang="es">Badulake · Quedadas para intercambiar sin dinero. Correo automático: no lo respondas.</span><br>
+    <span lang="eu">Badulake · Dirurik gabe trukatzeko topaketak. Mezu automatikoa da: ez erantzun.</span>
+  </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>

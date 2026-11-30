@@ -12,7 +12,7 @@
 - Plazos de conservación (apartado 6): ¿os parecen bien? Falta decidir qué hacer con cuentas que nunca se usan (idea: borrarlas a los 2 años avisando antes).
 - ¿Hace falta una evaluación de impacto (EIPD)? Se guardan direcciones de casas particulares, aunque se borran al día siguiente del badulake.
 - Autoridad de control: se cita la AEPD; ¿corresponde también o en su lugar la Agencia Vasca de Protección de Datos, por ser EITB un ente público vasco?
-- Denuncias y suspensión de cuentas (Tarea 13, D-027): ya están en los apartados 2, 3, 4 y 6. ¿Confirmáis la base legal y los plazos (denuncias: 30 días tras el badulake; suspensiones: hasta que se levanten o se borre la cuenta)? ¿Debe la persona suspendida poder saber el motivo y reclamar? Hoy no recibe el motivo ni hay un procedimiento o botón: solo puede escribir al correo de contacto. ¿Se le debe contar qué se le reprocha, sin revelar quién denunció? La Tarea 10 añadirá el correo propio y un proveedor de envío (previsto Resend, servidores en la UE): habrá que sumarlo en el apartado 5.
+- Denuncias y suspensión de cuentas (Tarea 13, D-027): ya están en los apartados 2, 3, 4 y 6. ¿Confirmáis la base legal y los plazos (denuncias: 30 días tras el badulake; suspensiones: hasta que se levanten o se borre la cuenta)? ¿Debe la persona suspendida poder saber el motivo y reclamar? Hoy no recibe el motivo ni hay un procedimiento o botón: solo puede escribir al correo de contacto. ¿Se le debe contar qué se le reprocha, sin revelar quién denunció? El proveedor de envío de correos (Resend, servidores en la UE, Tarea 10) ya está en el apartado 5.
 - Si EITB graba badulakes para la docuserie, hará falta un aviso de grabación y cesión de imagen aparte; no está contemplado aquí.
 
 ## 1. Quién es el responsable de tus datos
@@ -80,7 +80,7 @@ Aunque los datos estén en la UE, Supabase y Vercel son empresas estadounidenses
 
 Para saber cuánta gente visita la web y de dónde viene (por ejemplo, desde Instagram o Facebook), Vercel mide las visitas con su herramienta **Vercel Web Analytics**, **sin cookies** y sin seguirte por otras webs. Guarda qué página se visita, desde qué web o red social llega, el país, y el tipo de dispositivo, navegador y sistema; no guarda tu dirección IP ni te identifica (según Vercel, distingue visitas con un código que cambia cada día). No hay más empresas ni scripts externos: ni publicidad, ni píxeles de redes sociales, ni mapas. Las letras de la web se sirven desde la propia web.
 
-Cuando Badulake envíe correos propios (por ejemplo, para verificar tu cuenta), se añadirá aquí el proveedor de envío. **[PENDIENTE: Tarea 10]**
+- **Resend** (Plus Five Five Inc., EE. UU.): envía los correos de tu cuenta (confirmar el registro y cambiar la contraseña). Recibe tu correo y el mensaje, y trabaja en servidores de la **Unión Europea (Irlanda)**. No mide si abres los correos ni en qué pulsas. **[A CONFIRMAR POR ASESORÍA: acuerdo de tratamiento y transferencia]**
 
 Solo comunicaremos datos a autoridades, jueces y fuerzas de seguridad cuando una ley nos obligue.
 

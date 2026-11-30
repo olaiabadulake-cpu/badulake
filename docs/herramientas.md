@@ -21,8 +21,29 @@
 | [TartuNLP](https://translate.ut.ee) (Universidad de Tartu) | Traducir al sami del norte | Día 1 |
 | [Frysker](https://frysker.nl) (Fryske Akademy) | Traducir al frisón | Día 1 |
 | [Tradutur](https://tradutur-informatik.uibk.ac.at) (Universidad de Innsbruck) | Traducir al ladino | Día 1 |
+| [Resend](https://resend.com) (plan gratuito, UE) | Enviar los correos de la cuenta (confirmar el registro, cambiar la contraseña) desde no-responder@badulake.app. Detalle abajo | Tarea 10 |
 
 Las herramientas para programar la app se añaden aquí a medida que las elegimos.
+
+## Resend (Tarea 10, D-054)
+
+**Hecho el 30/11/2026:** OlaIA creó la cuenta entrando con Google. Claude:
+
+- Añadió el dominio `badulake.app` en la **región UE (Irlanda, `eu-west-1`)**, sin seguimiento de aperturas ni clics y sin recibir correo.
+- Creó dos claves **solo de envío**: `supabase-pruebas` y `supabase-real`. Resend no deja limitarlas a un dominio hasta que esté verificado; como la cuenta solo tiene `badulake.app`, de momento da igual. Al verificarlo, limitar las dos a `badulake.app` (Resend → API keys → editar).
+- Puso el SMTP propio en los dos proyectos de Supabase (Authentication → Emails → SMTP Settings): remitente `no-responder@badulake.app`, nombre «Badulake», `smtp.resend.com`, puerto 465, usuario `resend` y la clave como contraseña. Las claves solo están en Supabase: ni en el repositorio, ni en el chat, ni en Vercel.
+- Subió el límite de Supabase a 100 correos por hora (Authentication → Rate Limits) y cargó las plantillas de `supabase/correos/` (asunto en la primera línea de cada archivo; se pega desde `<!doctype html>`).
+
+**Registros DNS que tiene que poner Sistemas** (zona `badulake.app` en Azure DNS; pedidos a Alberto del Moral):
+
+| Tipo | Nombre | Valor |
+|---|---|---|
+| TXT | `resend._domainkey` | la clave DKIM que enseña Resend → Domains → badulake.app (empieza por `p=MIGfMA0G…` y acaba en `…wIDAQAB`) |
+| CNAME | `rsend` | `rsend-euw1.forge.rmta.net` |
+| CNAME | `send` | `send.forge.rmta.net` |
+| TXT | `_dmarc` | `v=DMARC1; p=none;` |
+
+**Cuando estén puestos:** Resend → Domains → badulake.app → «Verify»; limitar las claves al dominio; en la copia, pedir «He olvidado la contraseña» con una cuenta de prueba de un buzón real y comprobar que llega, que no cae en spam y que el enlace abre «Nueva contraseña». Después, apuntarlo aquí y en la bitácora.
 
 ## Sentry (Tarea 8.4, D-051)
 

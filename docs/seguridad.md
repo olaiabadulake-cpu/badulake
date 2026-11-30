@@ -114,11 +114,11 @@ Para abrir las cuentas, todo a la vez:
 
 1. En Supabase (Authentication → Sign In / Providers), volver a encender **«Allow new users to sign up»**.
 2. En Vercel, poner **`CUENTAS_ABIERTAS=1`** (y `PRIVACY_NOTICE_READY=true` para la lista de espera) y volver a publicar.
-3. Añadir la dirección de la web a las direcciones permitidas de Supabase (URL Configuration) y comprobar que el correo propio (Tarea 10) envía el enlace de verificación.
+3. Añadir la dirección de la web a las direcciones permitidas de Supabase (URL Configuration) y comprobar que el correo propio (Tarea 10, D-054) envía el enlace de verificación. **El correo no funciona hasta que Sistemas ponga los 4 registros DNS de Resend** y el dominio salga verificado en Resend (lista en [herramientas.md](herramientas.md) → «Resend»). El SMTP propio y las plantillas ya están puestos en el Supabase real.
 4. Que estén publicados los textos legales (Tareas 9 y 12: privacidad, aviso legal, condiciones y cookies, borradores en [legal/](legal/README.md)): sustituir el borrador provisional de `/privacidad` (clave `Privacy` de `app/messages/*.json`) por el texto definitivo de la Asesoría Jurídica, con el correo para ejercer los derechos, y quitar el recuadro «Borrador provisional».
 5. Comprobar en Supabase (Integrations → Cron) que la tarea `borrar-datos-caducados` sigue activa y se ha ejecutado bien la última noche.
 6. Comprobar que la parte del servidor sigue en Frankfurt: la cabecera `x-vercel-id` de `/api/badulakes/x/calendario` debe contener `fra1` (`/api/hora` ya no sirve: en la web real responde 404 desde la Tarea 8.3).
-7. Si la Tarea 10 añade un proveedor de correo, sumarlo a [privacidad.md](privacidad.md) (apartado 3) y al aviso.
+7. Resend (Tarea 10) ya está en [privacidad.md](privacidad.md) §3 y en el borrador de la política: comprobar que la versión definitiva de la Asesoría lo incluye.
 8. **Dar de alta al equipo (Tarea 13):** el panel `/equipo` no deja entrar a nadie hasta que haya cuentas en la tabla `equipo`. Con la cuenta ya creada: en Supabase (SQL Editor) `insert into public.equipo (persona) select id from auth.users where email = 'correo-de-la-persona';`. Para quitar a alguien: `delete from public.equipo where persona = '…';`. Ninguna cuenta se da de alta desde la app.
 
 9. **Códigos QR de Sant Boi (Tarea 18, D-033):** los QR de `docs/qr/` llevan escrita la dirección **badulake.vercel.app**. Si badulake.app ya funciona (Tarea 3), **regenerarlos y volver a imprimirlos** (`cd app && npm i --no-save qrcode && node scripts/qr.mjs https://badulake.app`), escanear uno y comprobar que abre `/es/hola`. Imprimir uno de prueba antes de la tirada.
@@ -161,7 +161,8 @@ Script `supabase/cupo.sql`, ejecutado por Claude en Supabase el 19/11/2026.
 - **Google** (cuenta del proyecto): dos pasos activados el 19/11/2026 con llave de acceso (huella o cara) y teléfono como alternativa; los códigos de respaldo los guarda OlaIA en Contraseñas de Apple (no están en el repositorio).
 - **GitHub**: sin verificación propia; entra solo con Google y no tiene contraseña, así que la protege la de Google. La llave de acceso propia queda opcional.
 - **Vercel y Supabase**: entran con GitHub, protegidas por la misma cadena (GitHub → Google). Supabase, por confirmar.
-- **Riverside y Resend**: pendientes de confirmar con qué entran.
+- **Resend**: entra con Google (la cuenta del proyecto), así que la protege la misma verificación en dos pasos.
+- **Riverside**: pendiente de confirmar con qué entra.
 - **Revisor de seguridad de Supabase (Security Advisor), 20/11/2026, después del script:** **0 errores**, 15 avisos y 2 sugerencias, **todos a propósito**. Los 15 avisos son las 15 funciones especiales que se pueden llamar con sesión (nunca sin sesión): `apuntarme`, `crear_badulake`, `cancelar_mi_badulake`, `mi_espera`, `mis_badulakes`, `plazas_ocupadas`, `estoy_suspendida`, `soy_equipo`, `badulake_oculto` y las seis `equipo_*`. Son la única forma de hacer esas cosas y cada una comprueba quién llama (o que es del equipo) y solo devuelve lo propio. Las funciones internas de esta tarea (`rellenar_desde_espera`, `al_borrarse`, `cancelar`, `cancelar_sin_minimo`) no las puede llamar nadie, comprobado también con una consulta a los permisos. Las 2 sugerencias son las tablas `equipo` y `suspendidas`, con RLS y sin reglas: a propósito, para que nadie pueda leerlas desde la app (D-027).
 
 ## 12. Borrar cuenta y contraseñas (Tarea 21, D-034)

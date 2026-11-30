@@ -538,3 +538,17 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - En euskera ya no sale el aviso, porque está revisado.
 - **Por qué:** tiempo y alcance («parar pronto»). El castellano y el euskera son las lenguas de la serie, y las demás son un extra.
 - **Propuso:** Claude (repaso para Adrián) · **Decidió:** OlaIA · **Hizo:** Claude
+
+### D-054 · Correos de la cuenta desde no-responder@badulake.app con Resend (UE)
+- **Fecha:** 30/11/2026
+- **Alternativas:** seguir con el servidor de correo de pruebas de Supabase (muy pocos correos por hora y remitente de Supabase); otros proveedores (Brevo, Amazon SES, Postmark).
+- **Decisión** (Tarea 10; Resend ya estaba aprobado en el plan de infraestructura):
+  - **Resend, plan gratuito** (3.000 correos al mes, 100 al día), **región UE (Irlanda, `eu-west-1`)**, dominio `badulake.app`, sin seguimiento de aperturas ni de clics y sin recibir correo.
+  - **Remitente:** `no-responder@badulake.app`, con el nombre «Badulake». Son correos automáticos y no hay buzón que los lea.
+  - **Supabase → SMTP propio** (`smtp.resend.com`, puerto 465, usuario `resend`) en los **dos proyectos**, cada uno con su propia clave de Resend (`supabase-pruebas` y `supabase-real`), solo con permiso de envío. Las claves se copiaron de Resend a Supabase con el portapapeles, sin escribirlas en ningún sitio, y el portapapeles se vació después. Límite de Supabase subido de 2 a **100 correos por hora** en los dos.
+  - **Plantillas** de «Confirmar el registro» y «Cambiar la contraseña»: cortas, **en castellano y euskera en el mismo correo** (Supabase no sabe la lengua de la persona), con el diseño «Careta» (D-052) y sin imágenes ni letras de fuera. Copia en `supabase/correos/`.
+  - **No funciona hasta que Sistemas de EITB ponga los registros DNS** (4 registros nuevos; borrador para Alberto del Moral en el Gmail de OlaIA, junto con el cambio del registro A de `badulake.app` a 216.198.79.1 que pide Vercel). Mientras tanto, en las dos copias los correos de la cuenta fallan: en la real no afecta (altas cerradas, D-019); en la copia las cuentas de prueba se crean por SQL (D-011).
+- **Fuera:** correos de avisos o recordatorios (ya están los avisos en el móvil, D-050) y boletines.
+- **Para la Asesoría:** Resend (Plus Five Five Inc., EE. UU.) es un encargado nuevo: ve el correo de la persona y el enlace del mensaje. Añadido en [privacidad.md](privacidad.md) §3 y §9 y en el borrador de la política.
+- **Por qué:** con el servidor de pruebas de Supabase no se pueden abrir las cuentas; con un remitente @badulake.app y los registros del dominio, los correos no caen en spam.
+- **Propuso:** Claude (plan de infraestructura) · **Decidió:** OlaIA · **Hizo:** OlaIA (crear la cuenta) y Claude (lo demás), **falta:** Sistemas pone los registros DNS

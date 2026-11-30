@@ -12,7 +12,7 @@ Resumen para la escena de monetizar (Tarea 17, D-030). Los datos salen de la pes
 |---|---|---|---|---|
 | **Vercel** (la web) | Publica la app | Hobby, gratis | Pro: **20 USD** (por miembro del equipo) | Pro: **20 USD** (el mismo plan; revisar el uso incluido) |
 | **Supabase** (base de datos, Frankfurt) | Cuentas, badulakes, inscripciones | Free, **gratis** (pausa el proyecto tras 1 semana sin uso) | Pro: **25 USD** (sin pausas, copias de seguridad) | Pro: **25 USD** (por encima del uso incluido, se paga aparte; a vigilar) |
-| **Correo** (Resend, UE) | Avisos a las personas | Free, **gratis** (3.000 correos al mes), pendiente de alta (Tarea 10) | Free: **0 USD** | Pro: **20 USD** si se supera 3.000 correos al mes |
+| **Correo** (Resend, UE) | Correos de la cuenta | Free, **gratis** (3.000 correos al mes, 100 al día), cuenta creada el 30/11/2026 (Tarea 10, D-054) | Free: **0 USD** | Pro: **20 USD** si se supera 3.000 correos al mes |
 | **Analítica** (Vercel Web Analytics) | Visitas sin cookies | Hobby, **gratis** (50.000 eventos al mes) | Hobby: **0 USD** | Hobby o Plus (10 USD) si se quieren campañas por utm |
 | **Dominio** | Dirección de la web | **Pendiente**: no está anotado en la hoja | Pendiente | Pendiente |
 | **Total aproximado (sin dominio)** | | **0 USD** | **≈ 45 USD/mes** | **≈ 45–75 USD/mes** |
