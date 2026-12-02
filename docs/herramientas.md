@@ -43,7 +43,7 @@ Las herramientas para programar la app se añaden aquí a medida que las elegimo
 | CNAME | `send` | `send.forge.rmta.net` |
 | TXT | `_dmarc` | `v=DMARC1; p=none;` |
 
-**Cuando estén puestos:** Resend → Domains → badulake.app → «Verify»; limitar las claves al dominio; en la copia, pedir «He olvidado la contraseña» con una cuenta de prueba de un buzón real y comprobar que llega, que no cae en spam y que el enlace abre «Nueva contraseña». Después, apuntarlo aquí y en la bitácora.
+**Hecho el 02/12/2026:** Sistemas (Alberto del Moral) puso los 4 registros y el registro A nuevo el 01/12/2026. Claude verificó el dominio en Resend (estado «Verified»), limitó las dos claves a `badulake.app` y probó el correo de verdad desde la copia: una cuenta de prueba con el buzón del proyecto (`olaiabadulake+prueba-resend@gmail.com`, creada por SQL y borrada al acabar) pidió «He olvidado la contraseña»; el correo llegó desde `no-responder@badulake.app` a la **bandeja de entrada** de Gmail (no a spam), con los dos botones, y el enlace abrió «Elige una contraseña nueva» en la copia.
 
 ## Sentry (Tarea 8.4, D-051)
 
