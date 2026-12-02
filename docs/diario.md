@@ -210,3 +210,5 @@ Cada entrada indica quién hizo cada cosa: **Claude** (la IA), **OlaIA** (dirige
 - **No comprobado:** la pantalla del día del badulake con el diseño nuevo (solo se abre el día del badulake; se pintó con las mismas piezas y compila), la imagen al compartir y la página sin conexión (cambiados de color sin verlos), y las lenguas con palabras muy largas.
 - **Queda:** que LIN3S y Miren Sanz validen la identidad y entreguen las ilustraciones y la letra originales; ver la pantalla del día con el diseño nuevo.
 
+
+**QR de Sant Boi rehechos con badulake.app (tarea 18.1, 02/12/2026).** Claude regenera los tres QR (castellano, euskera, catalán) apuntando a https://badulake.app/<idioma>/hola?utm_source=qr&utm_campaign=santboi, con el mismo generador y los mismos ajustes. Comprobado: los tres PNG se decodifican con la dirección correcta y las tres direcciones responden 200. Nuevo `docs/qr/badulake-santboi-imprimir.pdf` (A4, un idioma por hoja). **Queda:** OlaIA imprime uno de prueba y lo escanea con el móvil.

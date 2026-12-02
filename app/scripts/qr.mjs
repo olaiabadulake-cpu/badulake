@@ -1,7 +1,6 @@
 // Genera los códigos QR de Sant Boi (Tarea 18) en ../docs/qr/ (SVG y PNG de 3000 px).
 // Uso: npm i --no-save qrcode && node scripts/qr.mjs [dirección-base]
-//   Por defecto la base es https://badulake.vercel.app; cuando badulake.app funcione:
-//   node scripts/qr.mjs https://badulake.app
+//   Por defecto la base es https://badulake.app
 // Negro sobre blanco, corrección de errores nivel Q (aguanta un 25 % de suciedad o arañazos) y
 // margen blanco de 4 módulos alrededor (el mínimo que exige la norma): no cambiar ni colorear.
 import QRCode from "qrcode";
@@ -9,7 +8,7 @@ import sharp from "sharp";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
-const base = (process.argv[2] ?? "https://badulake.vercel.app").replace(/\/$/, "");
+const base = (process.argv[2] ?? "https://badulake.app").replace(/\/$/, "");
 const idiomas = ["es", "eu", "ca"];
 const margen = 4;
 const salida = new URL("../../docs/qr/", import.meta.url);
