@@ -41,7 +41,8 @@ jobs:
         run: npm test
       - name: Aviso si faltan los secretos de la copia
         if: env.PRUEBAS_SUPABASE_REF == ''
-        run: echo "::warning::Faltan los secretos PRUEBAS_* del repositorio (docs/pruebas.md): los recorridos no se han probado en GitHub."
+        run: |
+          echo "::warning::Faltan los secretos PRUEBAS_* del repositorio (docs/pruebas.md). Los recorridos no se han probado en GitHub."
       - name: Navegador para los recorridos
         if: env.PRUEBAS_SUPABASE_REF != ''
         run: npx playwright install --with-deps chromium
