@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Skapa konto",
-    "signUpIntro": "Du behöver ett konto för att använda Badulake. Det är gratis och bara för dig som är över 18 år.",
+    "signUpIntro": "Med ett konto anmäler du dig till en badulake och ser den exakta adressen. Det är gratis och bara för dig som är över 18 år.",
     "email": "E-postadress",
     "password": "Lösenord",
     "passwordHint": "Minst 8 tecken.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Huvudmeny",
-    "home": "badulakë, startsida",
+    "home": "Badulake, startsida",
     "whatIs": "Vad är en badulake",
     "signIn": "Logga in",
     "signUp": "Skapa konto",

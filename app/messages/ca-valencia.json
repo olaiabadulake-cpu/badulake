@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Crear compte",
-    "signUpIntro": "Per a usar Badulake necessites un compte. És gratis i només per a majors de 18 anys.",
+    "signUpIntro": "Amb el compte t'apuntes a un badulake i en veus l'adreça exacta. És gratis i només per a majors de 18 anys.",
     "email": "Correu electrònic",
     "password": "Contrasenya",
     "passwordHint": "Mínim 8 caràcters.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menú principal",
-    "home": "badulakë, portada",
+    "home": "Badulake, portada",
     "whatIs": "Què és un badulake",
     "signIn": "Iniciar la sessió",
     "signUp": "Crear compte",

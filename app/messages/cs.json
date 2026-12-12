@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Založit účet",
-    "signUpIntro": "K používání Badulake potřebuješ účet. Je zdarma a jen pro lidi od 18 let.",
+    "signUpIntro": "S účtem se přihlásíš na badulake a uvidíš jeho přesnou adresu. Je zdarma a jen pro lidi od 18 let.",
     "email": "E-mail",
     "password": "Heslo",
     "passwordHint": "Aspoň 8 znaků.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Hlavní menu",
-    "home": "badulakë, úvodní stránka",
+    "home": "Badulake, úvodní stránka",
     "whatIs": "Co je badulake",
     "signIn": "Přihlásit se",
     "signUp": "Založit účet",

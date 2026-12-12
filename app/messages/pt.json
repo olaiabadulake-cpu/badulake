@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Criar conta",
-    "signUpIntro": "Para usar o Badulake precisas de uma conta. É grátis e só para maiores de 18 anos.",
+    "signUpIntro": "Com a conta inscreves-te num badulake e vês a morada exata. É grátis e só para maiores de 18 anos.",
     "email": "E-mail",
     "password": "Palavra-passe",
     "passwordHint": "Mínimo de 8 caracteres.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menu principal",
-    "home": "badulakë, página inicial",
+    "home": "Badulake, página inicial",
     "whatIs": "O que é um badulake",
     "signIn": "Entrar",
     "signUp": "Criar conta",

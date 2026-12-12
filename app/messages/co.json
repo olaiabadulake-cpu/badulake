@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Creà un contu",
-    "signUpIntro": "Per aduprà Badulake ci vole un contu. Hè gratisi è solu per e persone di più di 18 anni.",
+    "signUpIntro": "Cù u contu vi scrivite à un badulake è ne vidite l'indirizzu esattu. Hè gratisi è solu per e persone di più di 18 anni.",
     "email": "Indirizzu e-mail",
     "password": "Parolla d'intesa",
     "passwordHint": "Almenu 8 caratteri.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menù principale",
-    "home": "badulakë, pagina d'accolta",
+    "home": "Badulake, pagina d'accolta",
     "whatIs": "Chì hè un badulake",
     "signIn": "Entre",
     "signUp": "Creà un contu",

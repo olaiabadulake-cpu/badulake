@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Opret konto",
-    "signUpIntro": "Du skal have en konto for at bruge Badulake. Det er gratis og kun for personer over 18 år.",
+    "signUpIntro": "Med en konto tilmelder du dig en badulake og ser den præcise adresse. Det er gratis og kun for personer over 18 år.",
     "email": "E-mailadresse",
     "password": "Adgangskode",
     "passwordHint": "Mindst 8 tegn.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Hovedmenu",
-    "home": "badulakë, forside",
+    "home": "Badulake, forside",
     "whatIs": "Hvad er en badulake",
     "signIn": "Log ind",
     "signUp": "Opret konto",

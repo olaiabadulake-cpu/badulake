@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Creu cyfrif",
-    "signUpIntro": "I ddefnyddio Badulake, mae angen cyfrif arnat ti. Mae'n rhad ac am ddim ac i bobl 18 oed neu hŷn yn unig.",
+    "signUpIntro": "Gyda chyfrif rwyt ti'n ymuno â badulake ac yn gweld ei union gyfeiriad. Mae'n rhad ac am ddim ac i bobl 18 oed neu hŷn yn unig.",
     "email": "Cyfeiriad e-bost",
     "password": "Cyfrinair",
     "passwordHint": "O leiaf 8 nod.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Prif ddewislen",
-    "home": "badulakë, hafan",
+    "home": "Badulake, hafan",
     "whatIs": "Beth yw badulake",
     "signIn": "Mewngofnodi",
     "signUp": "Creu cyfrif",

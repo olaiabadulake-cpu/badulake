@@ -23,13 +23,13 @@ Esto aparece en la portada y en su propia página, «Qué es un badulake», enla
 
 ### Recorrido A · Llegar sin cuenta y entender qué es
 
-1. Abro la web. Veo el nombre, una frase que lo resume y la sección «Qué es un badulake» con los cuatro pasos.
+1. Abro la web. En la primera pantalla del móvil, sin mover nada: «¿Te sobra algo? ¿Te falta algo?», el nombre, una frase que lo resume y **un solo botón** (menos de 30 palabras en total; Tarea 7.2, D-064). Más abajo, la sección «Qué es un badulake» con los cuatro pasos cortos.
 2. Arriba, el menú siempre igual: «Qué es un badulake», «Entrar», «Crear cuenta» e idioma.
 3. Si quiero más detalle, pulso «Qué es un badulake» desde cualquier página.
 
 ### Recorrido B · Crear cuenta
 
-1. Pulso «Crear cuenta» (en el menú o en la portada).
+1. Pulso «Crear cuenta» (en el menú o en la portada). Arriba me dice **para qué**: con la cuenta me apunto a un badulake y veo su dirección exacta; es gratis y solo para mayores de 18 (Tarea 7.2).
 2. Escribo correo, contraseña y fecha de nacimiento. Si algo está mal, el aviso sale junto al campo y no pierdo lo escrito.
 3. Si tengo menos de 18 años, me lo dice con claridad.
 4. Me avisa: «Te hemos enviado un correo». Abro el enlace del correo.
@@ -90,20 +90,24 @@ Esto aparece en la portada y en su propia página, «Qué es un badulake», enla
 
 **Persona apuntada:** en el detalle del badulake ve «Tu turno es el 3.º» y «Ahora va el turno 2.º» (o «¡Te toca elegir ahora!»). Nada más de los demás.
 
+### Todos los recorridos · Los botones siempre responden (Tarea 7.2, D-064)
+
+Al pulsar un botón que envía algo (apuntarme, ponerme en la lista, me borro, publicar, cancelar, denunciar, quiero organizar, salir), el botón cambia en el acto a «Enviando…» y no se puede pulsar dos veces, aunque la red vaya lenta. Nada que parezca un botón deja de serlo. Lo comprueba sola la prueba `app/e2e/usuaria-nueva.spec.ts`, que hace de usuaria nueva con un móvil.
+
 ## 3. Árbol del menú
 
 El mismo menú arriba en todas las páginas. Cambia solo según haya o no sesión.
 
 ```
 Sin sesión
-├── badulakë (logo) ............ Portada
+├── Badulake (logo) ............ Portada
 ├── Qué es un badulake
 ├── Entrar
 ├── Crear cuenta
 └── Idioma
 
 Con sesión
-├── badulakë (logo) ............ Portada
+├── Badulake (logo) ............ Portada
 ├── Badulakes .................. lista
 │   └── (un badulake) .......... Apuntarme / Borrarme / Añadir al calendario
 │                                 Si está lleno: Ponerme en / Salir de la lista de espera

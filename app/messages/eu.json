@@ -91,7 +91,7 @@
   },
   "Account": {
     "signUpTitle": "Sortu kontua",
-    "signUpIntro": "Badulake erabiltzeko kontu bat behar duzu. Doakoa da, eta 18 urtetik gorakoentzat bakarrik.",
+    "signUpIntro": "Kontuarekin badulake batean izena ematen duzu eta haren helbide zehatza ikusten duzu. Doakoa da, eta 18 urtetik gorakoentzat bakarrik.",
     "email": "Posta elektronikoa",
     "password": "Pasahitza",
     "passwordHint": "Gutxienez 8 karaktere.",
@@ -322,7 +322,7 @@
   },
   "Nav": {
     "label": "Menu nagusia",
-    "home": "badulakë, hasiera",
+    "home": "Badulake, hasiera",
     "whatIs": "Zer da badulake bat",
     "signIn": "Sartu",
     "signUp": "Sortu kontua",

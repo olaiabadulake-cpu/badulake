@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Ustvari račun",
-    "signUpIntro": "Za uporabo Badulake potrebuješ račun. Je brezplačen in samo za polnoletne (18+).",
+    "signUpIntro": "Z računom se prijaviš na badulake in vidiš njegov točen naslov. Je brezplačen in samo za polnoletne (18+).",
     "email": "E-pošta",
     "password": "Geslo",
     "passwordHint": "Vsaj 8 znakov.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Glavni meni",
-    "home": "badulakë, domača stran",
+    "home": "Badulake, domača stran",
     "whatIs": "Kaj je badulake",
     "signIn": "Prijava",
     "signUp": "Ustvari račun",

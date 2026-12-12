@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Account oanmeitsje",
-    "signUpIntro": "Om Badulake te brûken hast in account nedich. It is fergees en allinnich foar minsken fan 18 jier en âlder.",
+    "signUpIntro": "Mei in account jouwst dy op foar in badulake en sjochst it krekte adres. It is fergees en allinnich foar minsken fan 18 jier en âlder.",
     "email": "E-mailadres",
     "password": "Wachtwurd",
     "passwordHint": "Minimaal 8 tekens.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Haadmenu",
-    "home": "badulakë, thússide",
+    "home": "Badulake, thússide",
     "whatIs": "Wat is in badulake",
     "signIn": "Ynlogge",
     "signUp": "Account oanmeitsje",

@@ -663,3 +663,12 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - La prueba de 120 personas a la vez: ver [carga.md](carga.md).
   - Ejecutado primero en la copia y, con todo bien, en la real.
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-064 · Recorrido de la usuaria nueva: menos que leer y botones que siempre responden
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 7.2; Daniel Torres Burriel en la grabación y Rafa): Daniel no dejó informe escrito; se usó lo que dijo en la grabación (la gente no lee, no entendían qué es Badulake, botones que no responden, cuándo y para qué se necesita la app) y se simuló a una usuaria nueva que entra desde la portada con el móvil (`app/e2e/usuaria-nueva.spec.ts`, se repite sola en cada cambio):
+  - **No lee:** la primera pantalla del móvil tiene menos de 30 palabras y un solo botón; «Qué es un badulake» está a un toque y sus cuatro pasos son cortos.
+  - **Qué es:** se entiende en la primera pantalla («¿Te sobra algo? ¿Te falta algo?» y una frase). El nombre que se lee en voz alta para el logotipo era «badulakë», el de la marca antigua: ahora es «Badulake» en las 44 lenguas.
+  - **Botones que no responden:** los botones que envían algo (apuntarme, lista de espera, me borro, publicar, cancelar, denunciar, quiero organizar, salir) cambian en el acto a «Enviando…» y no se pueden pulsar dos veces, aunque la red vaya lenta. Nada que parezca un botón deja de serlo, y ningún enlace lleva a una página que no existe.
+  - **Para qué la cuenta:** «Crear cuenta» dice ahora para qué sirve: apuntarse a un badulake y ver su dirección exacta (44 lenguas).
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

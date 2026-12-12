@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Krouiñ ur gont",
-    "signUpIntro": "Evit implijout Badulake ho peus ezhomm eus ur gont. Digoust eo ha evit an dud 18 vloaz pe muioc'h hepken.",
+    "signUpIntro": "Gant ur gont en em enskrivit d'ur badulake hag e welit e chomlec'h resis. Digoust eo ha evit an dud 18 vloaz pe muioc'h hepken.",
     "email": "Chomlec'h postel",
     "password": "Ger-tremen",
     "passwordHint": "8 arouezenn d'an nebeutañ.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Lañser pennañ",
-    "home": "badulakë, degemer",
+    "home": "Badulake, degemer",
     "whatIs": "Petra eo ur badulake",
     "signIn": "Kevreañ",
     "signUp": "Krouiñ ur gont",

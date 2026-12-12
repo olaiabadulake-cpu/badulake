@@ -7,6 +7,7 @@ import { Link, redirect } from "@/i18n/navigation";
 import { accountsOpen, createSupabase, getCurrentUser } from "@/lib/supabase/server";
 import { NewBadulakeForm } from "./new-form";
 import { wantToOrganize } from "../actions";
+import { BotonEnviar } from "../../boton-enviar";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Badulake");
@@ -62,7 +63,7 @@ async function Form({ searchParams }: Pick<PageProps<"/[locale]/badulakes/nuevo"
             <form action={wantToOrganize} className="flex flex-col gap-3">
               <input type="hidden" name="locale" value={locale} />
               <p>{t("wantText")}</p>
-              <button type="submit" className="boton-2 sm:self-start">{t("wantButton")}</button>
+              <BotonEnviar className="boton-2 sm:self-start">{t("wantButton")}</BotonEnviar>
             </form>
           )}
         </section>

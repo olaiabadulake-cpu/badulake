@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Fiók létrehozása",
-    "signUpIntro": "A Badulake használatához fiók kell. Ingyenes, és csak 18 év felettieknek szól.",
+    "signUpIntro": "A fiókkal jelentkezhetsz egy badulake-ra, és látod a pontos címét. Ingyenes, és csak 18 év felettieknek szól.",
     "email": "E-mail-cím",
     "password": "Jelszó",
     "passwordHint": "Legalább 8 karakter.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Főmenü",
-    "home": "badulakë, főoldal",
+    "home": "Badulake, főoldal",
     "whatIs": "Mi az a badulake?",
     "signIn": "Belépés",
     "signUp": "Fiók létrehozása",

@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Luo tili",
-    "signUpIntro": "Tarvitset tilin käyttääksesi Badulakea. Se on maksuton ja vain täysi-ikäisille.",
+    "signUpIntro": "Tilillä ilmoittaudut badulakeen ja näet sen tarkan osoitteen. Se on maksuton ja vain täysi-ikäisille.",
     "email": "Sähköpostiosoite",
     "password": "Salasana",
     "passwordHint": "Vähintään 8 merkkiä.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Päävalikko",
-    "home": "badulakë, etusivu",
+    "home": "Badulake, etusivu",
     "whatIs": "Mikä on badulake",
     "signIn": "Kirjaudu sisään",
     "signUp": "Luo tili",

@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Cruthaich cunntas",
-    "signUpIntro": "Airson Badulake a chleachdadh, feumaidh tu cunntas. Tha e an-asgaidh agus dìreach airson daoine 18 bliadhna a dh'aois no nas sine.",
+    "signUpIntro": "Le cunntas, clàraichidh tu airson badulake agus chì thu an dearbh sheòladh aige. Tha e an-asgaidh agus dìreach airson daoine 18 bliadhna a dh'aois no nas sine.",
     "email": "Seòladh puist-d",
     "password": "Facal-faire",
     "passwordHint": "8 caractaran air a' char as lugha.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Prìomh chlàr-taice",
-    "home": "badulakë, duilleag-dhachaigh",
+    "home": "Badulake, duilleag-dhachaigh",
     "whatIs": "Dè th' ann am badulake",
     "signIn": "Clàraich a-steach",
     "signUp": "Cruthaich cunntas",

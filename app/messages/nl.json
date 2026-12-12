@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Account aanmaken",
-    "signUpIntro": "Om Badulake te gebruiken heb je een account nodig. Het is gratis en alleen voor mensen van 18 jaar en ouder.",
+    "signUpIntro": "Met een account schrijf je je in voor een badulake en zie je het precieze adres. Het is gratis en alleen voor mensen van 18 jaar en ouder.",
     "email": "E-mailadres",
     "password": "Wachtwoord",
     "passwordHint": "Minstens 8 tekens.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Hoofdmenu",
-    "home": "badulakë, startpagina",
+    "home": "Badulake, startpagina",
     "whatIs": "Wat is een badulake?",
     "signIn": "Inloggen",
     "signUp": "Account aanmaken",

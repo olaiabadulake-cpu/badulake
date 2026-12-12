@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Creează cont",
-    "signUpIntro": "Ca să folosești Badulake, ai nevoie de un cont. E gratuit și doar pentru persoane de peste 18 ani.",
+    "signUpIntro": "Cu un cont te înscrii la un badulake și îi vezi adresa exactă. E gratuit și doar pentru persoane de peste 18 ani.",
     "email": "Adresă de e-mail",
     "password": "Parolă",
     "passwordHint": "Minimum 8 caractere.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Meniu principal",
-    "home": "badulakë, pagina principală",
+    "home": "Badulake, pagina principală",
     "whatIs": "Ce e un badulake",
     "signIn": "Intră în cont",
     "signUp": "Creează cont",

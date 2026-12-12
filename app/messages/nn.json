@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Opprett konto",
-    "signUpIntro": "Du treng ein konto for å bruke Badulake. Det er gratis og berre for deg som er over 18 år.",
+    "signUpIntro": "Med ein konto melder du deg på ein badulake og ser den nøyaktige adressa. Det er gratis og berre for deg som er over 18 år.",
     "email": "E-postadresse",
     "password": "Passord",
     "passwordHint": "Minst 8 teikn.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Hovudmeny",
-    "home": "badulakë, framside",
+    "home": "Badulake, framside",
     "whatIs": "Kva er ein badulake",
     "signIn": "Logg inn",
     "signUp": "Opprett konto",

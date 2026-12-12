@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Cruthaigh cuntas",
-    "signUpIntro": "Chun Badulake a úsáid, teastaíonn cuntas uait. Tá sé saor in aisce agus níl sé ach do dhaoine 18 mbliana d'aois nó níos sine.",
+    "signUpIntro": "Le cuntas, cláraíonn tú le haghaidh badulake agus feiceann tú a sheoladh cruinn. Tá sé saor in aisce agus níl sé ach do dhaoine 18 mbliana d'aois nó níos sine.",
     "email": "Seoladh ríomhphoist",
     "password": "Pasfhocal",
     "passwordHint": "8 gcarachtar ar a laghad.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Príomh-roghchlár",
-    "home": "badulakë, leathanach baile",
+    "home": "Badulake, leathanach baile",
     "whatIs": "Cad is badulake ann",
     "signIn": "Logáil isteach",
     "signUp": "Cruthaigh cuntas",

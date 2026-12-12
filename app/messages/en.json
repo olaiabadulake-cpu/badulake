@@ -2,8 +2,8 @@
   "Meta": {
     "title": "Badulake · Meet-ups to swap things, no money involved",
     "description": "Meet-ups to swap clothes and things you no longer use. No money involved.",
-    "whatIsTitle": "What is a badulake: clothes swapping without money",
-    "whatIsDescription": "A badulake is a meet-up of 5 to 10 people to swap clothes and things without money. How it works, who can come and what to bring."
+    "whatIsTitle": "What is a badulake: a money-free clothes swap",
+    "whatIsDescription": "A badulake is a meet-up of 5 to 10 people to swap clothes and other things without using money. How it works, who can come and what to bring."
   },
   "Home": {
     "tagline": "Meet-ups to swap clothes and things you no longer use. No money involved.",
@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Create account",
-    "signUpIntro": "You need an account to use Badulake. It's free and only for people aged 18 or over.",
+    "signUpIntro": "With an account you can join a badulake and see its exact address. It's free and only for people aged 18 or over.",
     "email": "Email address",
     "password": "Password",
     "passwordHint": "At least 8 characters.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Main menu",
-    "home": "badulakë, home page",
+    "home": "Badulake, home page",
     "whatIs": "What is a badulake?",
     "signIn": "Sign in",
     "signUp": "Create account",

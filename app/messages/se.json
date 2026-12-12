@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Ráhkat konttu",
-    "signUpIntro": "Don dárbbašat konttu vai sáhtát geavahit Badulake. Dat lea nuvttá ja dušše sidjiide geat leat badjel 18 jagi.",
+    "signUpIntro": "Kontuin čálát iežat badulakii ja oainnát dan dárkilis čujuhusa. Dat lea nuvttá ja dušše sidjiide geat leat badjel 18 jagi.",
     "email": "E-poastačujuhus",
     "password": "Beassansátni",
     "passwordHint": "Unnimusat 8 mearkka.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Váldofállu",
-    "home": "badulakë, ovdasiidu",
+    "home": "Badulake, ovdasiidu",
     "whatIs": "Mii lea badulake",
     "signIn": "Čálit sisa",
     "signUp": "Ráhkat konttu",

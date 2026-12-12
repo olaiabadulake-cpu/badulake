@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Krijoni një llogari",
-    "signUpIntro": "Për të përdorur Badulake ju duhet një llogari. Është falas dhe vetëm për persona mbi 18 vjeç.",
+    "signUpIntro": "Me llogari regjistroheni në një badulake dhe shihni adresën e saktë. Është falas dhe vetëm për persona mbi 18 vjeç.",
     "email": "Adresa e email-it",
     "password": "Fjalëkalimi",
     "passwordHint": "Të paktën 8 karaktere.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menuja kryesore",
-    "home": "badulakë, faqja kryesore",
+    "home": "Badulake, faqja kryesore",
     "whatIs": "Ç'është një badulake",
     "signIn": "Hyni",
     "signUp": "Krijoni një llogari",

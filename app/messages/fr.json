@@ -2,7 +2,7 @@
   "Meta": {
     "title": "Badulake · Des rencontres pour échanger sans argent",
     "description": "Des rencontres pour échanger les vêtements et les objets dont vous ne vous servez plus. Sans argent.",
-    "whatIsTitle": "Qu'est-ce qu'un badulake : échange de vêtements sans argent",
+    "whatIsTitle": "Qu'est-ce qu'un badulake ? Un échange de vêtements sans argent",
     "whatIsDescription": "Un badulake est une rencontre de 5 à 10 personnes pour échanger vêtements et objets sans argent. Comment ça marche, qui peut venir et quoi apporter."
   },
   "Home": {
@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Créer un compte",
-    "signUpIntro": "Pour utiliser Badulake, il vous faut un compte. C'est gratuit et réservé aux plus de 18 ans.",
+    "signUpIntro": "Avec un compte, vous vous inscrivez à un badulake et voyez son adresse exacte. C'est gratuit et réservé aux plus de 18 ans.",
     "email": "Adresse e-mail",
     "password": "Mot de passe",
     "passwordHint": "8 caractères minimum.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menu principal",
-    "home": "badulakë, accueil",
+    "home": "Badulake, accueil",
     "whatIs": "C'est quoi, un badulake ?",
     "signIn": "Se connecter",
     "signUp": "Créer un compte",

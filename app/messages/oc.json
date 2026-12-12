@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Crear un compte",
-    "signUpIntro": "Per utilizar Badulake te cal un compte. Es gratuit e solament per las personas majoras de 18 ans.",
+    "signUpIntro": "Amb lo compte t'inscrives a un badulake e ne vesès l'adreça exacta. Es gratuit e solament per las personas majoras de 18 ans.",
     "email": "Adreça electronica",
     "password": "Senhal",
     "passwordHint": "8 caractèrs al mens.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menut principal",
-    "home": "badulakë, acuèlh",
+    "home": "Badulake, acuèlh",
     "whatIs": "Qu'es un badulake",
     "signIn": "Dintrar",
     "signUp": "Crear un compte",

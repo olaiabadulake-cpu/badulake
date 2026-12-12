@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Crea un account",
-    "signUpIntro": "Per usare Badulake ti serve un account. È gratis e solo per chi ha almeno 18 anni.",
+    "signUpIntro": "Con l'account ti iscrivi a un badulake e ne vedi l'indirizzo esatto. È gratis e solo per chi ha almeno 18 anni.",
     "email": "Email",
     "password": "Password",
     "passwordHint": "Almeno 8 caratteri.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menu principale",
-    "home": "badulakë, home page",
+    "home": "Badulake, home page",
     "whatIs": "Cos'è un badulake",
     "signIn": "Accedi",
     "signUp": "Crea un account",

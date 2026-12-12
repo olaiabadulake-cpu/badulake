@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Crear cuenta",
-    "signUpIntro": "Pa usar Badulake precises una cuenta. Ye de baldre y namás pa mayores de 18 años.",
+    "signUpIntro": "Cola cuenta apúntaste a un badulake y ves la so direición exacta. Ye de baldre y namás pa mayores de 18 años.",
     "email": "Corréu electrónicu",
     "password": "Contraseña",
     "passwordHint": "Mínimo 8 caráuteres.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menú principal",
-    "home": "badulakë, portada",
+    "home": "Badulake, portada",
     "whatIs": "Qué ye un badulake",
     "signIn": "Entrar",
     "signUp": "Crear cuenta",

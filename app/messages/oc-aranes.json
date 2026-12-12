@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Crear compde",
-    "signUpIntro": "Entà utilizar Badulake te cau un compde. Ei de bades e solet entàs majors de 18 ans.",
+    "signUpIntro": "Damb eth compde t'inscriues a un badulake e ves era sua adreça exacta. Ei de bades e solet entàs majors de 18 ans.",
     "email": "Corrèu electronic",
     "password": "Contrasenha",
     "passwordHint": "Minim 8 caractèrs.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menú principau",
-    "home": "badulakë, portada",
+    "home": "Badulake, portada",
     "whatIs": "Qué ei un badulake",
     "signIn": "Entrar",
     "signUp": "Crear compde",

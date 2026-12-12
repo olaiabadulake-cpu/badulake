@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Konto àleje",
-    "signUpIntro": "Fer Badulake ze bruche, bruchsch e Konto. S'koscht nix un isch nur fer Litt àb 18.",
+    "signUpIntro": "Mit em Konto mäldsch di àm e badulake àà un sihsch d'genaui Àdress. S'koscht nix un isch nur fer Litt àb 18.",
     "email": "E-Mail-Àdress",
     "password": "Pàsswort",
     "passwordHint": "Mindeschtens 8 Zeiche.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Hauptmenü",
-    "home": "badulakë, Startsitt",
+    "home": "Badulake, Startsitt",
     "whatIs": "Wàs isch e badulake",
     "signIn": "Àmelde",
     "signUp": "Konto àleje",

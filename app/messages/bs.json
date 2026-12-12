@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Otvorite račun",
-    "signUpIntro": "Za korištenje Badulakea treba vam račun. Besplatan je i samo za osobe starije od 18 godina.",
+    "signUpIntro": "S računom se prijavljujete na badulake i vidite njegovu tačnu adresu. Besplatan je i samo za osobe starije od 18 godina.",
     "email": "E-mail adresa",
     "password": "Lozinka",
     "passwordHint": "Najmanje 8 znakova.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Glavni meni",
-    "home": "badulakë, naslovna",
+    "home": "Badulake, naslovna",
     "whatIs": "Šta je badulake",
     "signIn": "Prijava",
     "signUp": "Otvorite račun",

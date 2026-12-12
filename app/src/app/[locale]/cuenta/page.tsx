@@ -12,6 +12,7 @@ import { Avisos } from "./avisos";
 import { MisBadulakes } from "./mis-badulakes";
 import { PushAvisos } from "./push-avisos";
 import { vapidPublicKey } from "@/lib/avisos";
+import { BotonEnviar } from "../boton-enviar";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Account");
@@ -49,12 +50,9 @@ async function Account({ searchParams }: Pick<PageProps<"/[locale]/cuenta">, "se
       <MisBadulakes />
       <form action={signOut}>
         <input type="hidden" name="locale" value={locale} />
-        <button
-          type="submit"
-          className="boton-2"
-        >
+        <BotonEnviar className="boton-2">
           {t("signOut")}
-        </button>
+        </BotonEnviar>
       </form>
       {/* Avisos en el móvil: solo en la copia de pruebas (Tarea 16.1, D-050). */}
       {vapidPublicKey && <PushAvisos publicKey={vapidPublicKey} />}

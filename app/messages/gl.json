@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Crear conta",
-    "signUpIntro": "Para usar Badulake necesitas unha conta. É de balde e só para maiores de 18 anos.",
+    "signUpIntro": "Coa conta apúntaste a un badulake e ves o seu enderezo exacto. É de balde e só para maiores de 18 anos.",
     "email": "Correo electrónico",
     "password": "Contrasinal",
     "passwordHint": "Mínimo 8 caracteres.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menú principal",
-    "home": "badulakë, portada",
+    "home": "Badulake, portada",
     "whatIs": "Que é un badulake",
     "signIn": "Entrar",
     "signUp": "Crear conta",

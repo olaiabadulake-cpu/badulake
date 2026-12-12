@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Fá n account",
-    "signUpIntro": "Por adoré Badulake às debojëgn de n account. Al é debann y ma por porsones che à plü de 18 agn.",
+    "signUpIntro": "Cun l'account te scrives ite te n badulake y te veies si adressa dreta. Al é debann y ma por porsones che à plü de 18 agn.",
     "email": "Email",
     "password": "Password",
     "passwordHint": "Almanco 8 carateres.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menü prinzipal",
-    "home": "badulakë, pagina prinzipala",
+    "home": "Badulake, pagina prinzipala",
     "whatIs": "Ci che é n badulake",
     "signIn": "Jí ite",
     "signUp": "Fá n account",

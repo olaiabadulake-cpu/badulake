@@ -60,7 +60,7 @@
   },
   "Account": {
     "signUpTitle": "Załóż konto",
-    "signUpIntro": "Aby korzystać z Badulake, potrzebujesz konta. Jest bezpłatne i tylko dla osób pełnoletnich (18+).",
+    "signUpIntro": "Z kontem zapisujesz się na badulake i widzisz jego dokładny adres. Jest bezpłatne i tylko dla osób pełnoletnich (18+).",
     "email": "Adres e-mail",
     "password": "Hasło",
     "passwordHint": "Co najmniej 8 znaków.",
@@ -291,7 +291,7 @@
   },
   "Nav": {
     "label": "Menu główne",
-    "home": "badulakë, strona główna",
+    "home": "Badulake, strona główna",
     "whatIs": "Czym jest badulake",
     "signIn": "Zaloguj się",
     "signUp": "Załóż konto",
