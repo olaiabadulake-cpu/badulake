@@ -711,3 +711,10 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Se quedan así a propósito:** el aviso rojo «Copia de pruebas — datos inventados» y los fallos del guion (`pruebas-fallos.tsx`), que solo existen en la copia de pruebas y son para el equipo y la grabación (D-035); el nombre «Badulake»; los textos legales, en castellano hasta que la Asesoría los cierre (D-025); el panel del equipo, en castellano y euskera; y los mensajes internos de error que solo salen en los registros del servidor.
 - **Regla desde ahora:** todo texto que vea una usuaria va a `messages/*.json` en las 44 lenguas; nada de frases dentro del código.
 - **Propuso:** Rafa · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-069 · Frases de búsqueda sociales («plan con amigas») en las descripciones para buscadores
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 15.2; lo pidió Ana García): además de «intercambio de ropa», la gente busca planes («plan con amigas», «qué hacer con amigas el fin de semana»). Las descripciones que enseñan Google y las redes al compartir (portada y «Qué es un badulake») empiezan ahora con una frase de plan social: «Un plan con amigas y vecinas.», en las 44 lenguas, cada una con su forma natural («A plan with friends and neighbours», «Lagunekin eta auzokideekin egiteko plana»…). Los títulos no cambian, para no perder «intercambio de ropa sin dinero», que es lo que más se busca. No se usan «palabras clave» ocultas: Google no las tiene en cuenta.
+- **Comprobado:** `e2e/encontrar.spec.ts` en la copia (cada página sigue diciendo su título, su lengua y sus versiones) y la descripción nueva en el código de la página.
+- **Para más adelante:** medir con Search Console, cuando la web real esté abierta, qué frases traen visitas, y ajustar.
+- **Propuso:** Ana García · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
