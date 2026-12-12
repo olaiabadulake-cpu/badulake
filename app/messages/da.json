@@ -282,7 +282,10 @@
     "bring1": "Tøj, sko, tilbehør eller andre ting, du ikke bruger længere – rene og i god stand.",
     "bring2": "En pose til det, du vælger.",
     "bring3": "Ingen penge: Her bliver intet købt eller solgt.",
-    "bring4": "Hvis ingen tager noget af dit, kan du tage det med hjem igen eller efterlade det til donation."
+    "bring4": "Hvis ingen tager noget af dit, kan du tage det med hjem igen eller efterlade det til donation.",
+    "trustTitle": "Før du tager afsted",
+    "goingCount": "{count, plural, one {# person deltager} other {# personer deltager}}, inklusive arrangøren.",
+    "organizerExperience": "{kind, select, ha_ido {Arrangøren har allerede været med til en anden badulake: Vedkommende kender reglerne.} other {Arrangøren har tilladelse fra Badulake-holdet til at arrangere.}}"
   },
   "Nav": {
     "label": "Hovedmenu",

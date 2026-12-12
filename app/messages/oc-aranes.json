@@ -282,7 +282,10 @@
     "bring1": "Ròba, sabates, complements o d'autes causes que ja non utilizes, netes e en bon estat.",
     "bring2": "Ua bossa entà emportar-te çò que causisques.",
     "bring3": "Arren de sòs: aciu non se crompe ni se ven.",
-    "bring4": "Se arrés non s'emporte quauquarren tòn, pòs tornar-te'n o deishar-lo entà dar-lo."
+    "bring4": "Se arrés non s'emporte quauquarren tòn, pòs tornar-te'n o deishar-lo entà dar-lo.",
+    "trustTitle": "Abans d'anar-i",
+    "goingCount": "{count, plural, one {I va # persona} other {I van # persones}}, comptant a qui l'organize.",
+    "organizerExperience": "{kind, select, ha_ido {Qui l'organize ja a anat a un aute badulake: ne coneish es règles.} other {Qui l'organize a permís der equip de Badulake entà organizar.}}"
   },
   "Nav": {
     "label": "Menú principau",

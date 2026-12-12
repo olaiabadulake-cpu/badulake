@@ -158,6 +158,9 @@ test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, bo
   const ane = await entrarWeb(browser, correo("ane"));
   await ane.goto(`/es/badulakes/${id}`);
   await expect(avisoDe(ane, t("Badulake.addressAfterJoin"))).toBeVisible();
+  // Confianza al apuntarse (Tarea 6.5): cuántas van y la experiencia de quien organiza (solo números).
+  await expect(ane.getByText("Van 3 personas, contando a quien organiza.")).toBeVisible();
+  await expect(ane.getByText("Quien organiza tiene permiso del equipo de Badulake para organizar.")).toBeVisible();
   await ane.getByRole("button", { name: t("Badulake.join"), exact: true }).click();
   await expect(avisoDe(ane, t("Badulake.notices.apuntada"))).toBeVisible();
   await expect(avisoDe(ane, "Calle Inventada 1")).toBeVisible();

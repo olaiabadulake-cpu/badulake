@@ -282,7 +282,10 @@
     "bring1": "Kleider, Schüe, Accessoires oder àndri Sàcha, wo dü nimm brüchsch, süfer un in güetem Züestànd.",
     "bring2": "E Tàsch fer das, wo dü üsesüechsch.",
     "bring3": "Kei Gald: Do wird nix kauft oder verkauft.",
-    "bring4": "Wenn niemer ebbis vun dir mìtnìmmt, kànnsch's widder mìtnamme oder zum Spände do lonn."
+    "bring4": "Wenn niemer ebbis vun dir mìtnìmmt, kànnsch's widder mìtnamme oder zum Spände do lonn.",
+    "trustTitle": "Bevor dü hìgohsch",
+    "goingCount": "{count, plural, one {S'chunnt # Person} other {S'chömme # Litt}}, mìt dr Person, wo's organisiert.",
+    "organizerExperience": "{kind, select, ha_ido {D'Person, wo's organisiert, isch scho bi eme àndere badulake gsi: Sie kennt d'Regle.} other {D'Person, wo's organisiert, hett d'Erlaubnis vum Badulake-Team.}}"
   },
   "Nav": {
     "label": "Hauptmenü",

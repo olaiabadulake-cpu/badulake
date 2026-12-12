@@ -282,7 +282,10 @@
     "bring1": "Vaatteita, kenkiä, asusteita tai muita tavaroita, joita et enää käytä – puhtaina ja hyväkuntoisina.",
     "bring2": "Kassi sitä varten, mitä valitset.",
     "bring3": "Ei rahaa: täällä ei osteta eikä myydä mitään.",
-    "bring4": "Jos kukaan ei ota jotain tavaraasi, voit viedä sen takaisin tai jättää lahjoitettavaksi."
+    "bring4": "Jos kukaan ei ota jotain tavaraasi, voit viedä sen takaisin tai jättää lahjoitettavaksi.",
+    "trustTitle": "Ennen kuin menet",
+    "goingCount": "{count, plural, one {Mukana on # henki} other {Mukana on # henkeä}}, järjestäjä mukaan lukien.",
+    "organizerExperience": "{kind, select, ha_ido {Järjestäjä on jo käynyt toisessa badulakessa: säännöt ovat tuttuja.} other {Järjestäjällä on Badulake-tiimin lupa järjestää.}}"
   },
   "Nav": {
     "label": "Päävalikko",

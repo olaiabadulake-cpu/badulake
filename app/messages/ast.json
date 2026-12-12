@@ -282,7 +282,10 @@
     "bring1": "Ropa, calzáu, accesorios o otres coses que yá nun uses, llimpies y en bon estáu.",
     "bring2": "Una bolsa pa llevar lo qu'escueyas.",
     "bring3": "Nada de dineru: equí nun se compra nin se vende.",
-    "bring4": "Si daqué tuyo nun se lo lleva naide, pues volver llevalo o dexalo pa donar."
+    "bring4": "Si daqué tuyo nun se lo lleva naide, pues volver llevalo o dexalo pa donar.",
+    "trustTitle": "Enantes dir",
+    "goingCount": "{count, plural, one {Va # persona} other {Van # persones}}, contando a quien lu organiza.",
+    "organizerExperience": "{kind, select, ha_ido {Quien lu organiza yá foi a otru badulake: conoz les regles.} other {Quien lu organiza tien permisu del equipu de Badulake pa organizar.}}"
   },
   "Nav": {
     "label": "Menú principal",

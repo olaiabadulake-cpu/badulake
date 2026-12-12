@@ -282,7 +282,10 @@
     "bring1": "Oblačila, obutev, dodatke ali druge stvari, ki jih ne uporabljaš več – čiste in v dobrem stanju.",
     "bring2": "Vrečko za tisto, kar izbereš.",
     "bring3": "Brez denarja: tu se nič ne kupuje in ne prodaja.",
-    "bring4": "Če kakšne tvoje stvari nihče ne vzame, jo lahko odneseš nazaj ali jo pustiš za darovanje."
+    "bring4": "Če kakšne tvoje stvari nihče ne vzame, jo lahko odneseš nazaj ali jo pustiš za darovanje.",
+    "trustTitle": "Preden greš",
+    "goingCount": "{count, plural, one {Gre # oseba} two {Gresta # osebi} few {Gredo # osebe} other {Gre # oseb}}, vključno z osebo, ki srečanje organizira.",
+    "organizerExperience": "{kind, select, ha_ido {Oseba, ki srečanje organizira, je že bila na drugem badulaku: pozna pravila.} other {Oseba, ki srečanje organizira, ima dovoljenje ekipe Badulake.}}"
   },
   "Nav": {
     "label": "Glavni meni",

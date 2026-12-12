@@ -282,7 +282,10 @@
     "bring1": "Vestits, cauçaduras, accessòris o autras causas que utilizas pas pus, netas e en bon estat.",
     "bring2": "Un sac per emportar çò que causisses.",
     "bring3": "Pas cap d'argent : aicí se crompa pas ni se vend pas res.",
-    "bring4": "Se degun pren pas una causa tieuna, la pòdes tornar emportar o la daissar per la donar."
+    "bring4": "Se degun pren pas una causa tieuna, la pòdes tornar emportar o la daissar per la donar.",
+    "trustTitle": "Abans d'i anar",
+    "goingCount": "{count, plural, one {I va # persona} other {I van # personas}}, en comptant la persona que l'organiza.",
+    "organizerExperience": "{kind, select, ha_ido {La persona que l'organiza es ja anada a un autre badulake: ne coneis las règlas.} other {La persona que l'organiza a la permission de l'equipa de Badulake.}}"
   },
   "Nav": {
     "label": "Menut principal",

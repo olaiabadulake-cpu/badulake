@@ -282,7 +282,10 @@
     "bring1": "Klean, skuon, aksessoires of oar guod datsto net mear brûkst, skjin en yn goede steat.",
     "bring2": "In tas foar watsto útsikest.",
     "bring3": "Gjin jild: hjir wurdt neat kocht of ferkocht.",
-    "bring4": "As nimmen wat fan dy meinimt, kinst it wer meinimme of efterlitte om te skinken."
+    "bring4": "As nimmen wat fan dy meinimt, kinst it wer meinimme of efterlitte om te skinken.",
+    "trustTitle": "Foardatst giest",
+    "goingCount": "{count, plural, one {Der giet # persoan} other {Der geane # persoanen}}, de organisator meirekkene.",
+    "organizerExperience": "{kind, select, ha_ido {De organisator hat al by in oare badulake west: dy ken de regels.} other {De organisator hat tastimming fan it Badulake-team om te organisearjen.}}"
   },
   "Nav": {
     "label": "Haadmenu",

@@ -282,7 +282,10 @@
     "bring1": "Rroba, këpucë, aksesorë ose sende të tjera që nuk i përdorni më, të pastra dhe në gjendje të mirë.",
     "bring2": "Një qese për atë që zgjidhni.",
     "bring3": "Pa para: këtu nuk blihet e nuk shitet asgjë.",
-    "bring4": "Nëse askush nuk merr diçka tuajën, mund ta merrni përsëri ose ta lini për dhurim."
+    "bring4": "Nëse askush nuk merr diçka tuajën, mund ta merrni përsëri ose ta lini për dhurim.",
+    "trustTitle": "Para se të shkoni",
+    "goingCount": "{count, plural, one {Shkon # person} other {Shkojnë # veta}}, përfshirë organizatorin.",
+    "organizerExperience": "{kind, select, ha_ido {Organizatori ka qenë tashmë në një badulake tjetër: i njeh rregullat.} other {Organizatori ka leje nga ekipi i Badulake për ta organizuar.}}"
   },
   "Nav": {
     "label": "Menuja kryesore",

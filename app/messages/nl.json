@@ -282,7 +282,10 @@
     "bring1": "Kleren, schoenen, accessoires of andere spullen die je niet meer gebruikt, schoon en in goede staat.",
     "bring2": "Een tas voor wat je uitkiest.",
     "bring3": "Geen geld: hier wordt niets gekocht of verkocht.",
-    "bring4": "Als niemand iets van jou meeneemt, kun je het weer meenemen of laten liggen om te doneren."
+    "bring4": "Als niemand iets van jou meeneemt, kun je het weer meenemen of laten liggen om te doneren.",
+    "trustTitle": "Voor je gaat",
+    "goingCount": "{count, plural, one {Er gaat # persoon} other {Er gaan # mensen}}, inclusief de organisator.",
+    "organizerExperience": "{kind, select, ha_ido {De organisator is al naar een andere badulake geweest en kent de regels.} other {De organisator heeft toestemming van het Badulake-team om te organiseren.}}"
   },
   "Nav": {
     "label": "Hoofdmenu",

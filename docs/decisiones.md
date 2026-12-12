@@ -593,3 +593,15 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - **Textos más cortos:** el más largo de la app («Todavía no puedes organizar», 267 letras) pasa a 120, en las 44 lenguas. Texto nuevo «Inicio» (`Nav.homeLink`) en las 44.
 - **Por qué:** perder lo escrito por un error es la causa más común de abandonar un formulario; y en el móvil había que buscar cómo volver o salir.
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-058 · Confianza al apuntarse: cuántas van y si quien organiza ya ha ido
+- **Fecha:** 12/12/2026
+- **Alternativas:** enseñar en cuántos badulakes ha estado quien organiza (descartado: las inscripciones se borran a los 30 días, D-038, y el número saldría mal); enseñar nombres o fotos de quien va (descartado: datos personales, D-024).
+- **Decisión** (Tarea 6.5; lo pidió Almudena Barreiro): en la ficha de un badulake publicado y por celebrar, quien no lo organiza ve, antes de apuntarse, el apartado «Antes de ir» con dos frases:
+  - «Van 3 personas, contando a quien organiza.» (el número que ya se usaba para las plazas).
+  - «Quien organiza ya ha ido a otro badulake: conoce las reglas.» o «Quien organiza tiene permiso del equipo de Badulake para organizar.»
+  - Lo decide la base de datos con `experiencia_organizadora` (`supabase/confianza.sql`): mira el registro permanente de quién puede organizar (`permiso_organizar`, D-038) y lo reciente. Devuelve solo «ha_ido» o «equipo»: ni cuántos, ni cuáles, ni quién. Solo con sesión y solo de badulakes publicados que no estén ocultos.
+  - Ejecutado primero en la copia de pruebas (pasaron las pruebas automáticas, que ahora también lo comprueban) y después en la real, el 12/12/2026.
+  - 3 textos nuevos (`Badulake.trustTitle`, `Badulake.goingCount`, `Badulake.organizerExperience`) en las 44 lenguas.
+- **Por qué:** ir a casa o a un local de alguien que no conoces da reparo; saber que no vas sola y que quien organiza ya conoce cómo funciona da confianza sin enseñar datos de nadie.
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

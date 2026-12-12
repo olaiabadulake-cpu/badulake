@@ -282,7 +282,10 @@
     "bring1": "Ruhát, cipőt, kiegészítőt vagy más dolgot, amit már nem használsz – tisztán és jó állapotban.",
     "bring2": "Egy szatyrot arra, amit kiválasztasz.",
     "bring3": "Pénzt ne: itt semmit nem vesznek és nem adnak el.",
-    "bring4": "Ha a holmidat senki sem viszi el, hazaviheted, vagy itt hagyhatod adományozásra."
+    "bring4": "Ha a holmidat senki sem viszi el, hazaviheted, vagy itt hagyhatod adományozásra.",
+    "trustTitle": "Mielőtt elmész",
+    "goingCount": "{count, plural, other {# ember megy}}, a szervezővel együtt.",
+    "organizerExperience": "{kind, select, ha_ido {A szervező már volt másik badulakén: ismeri a szabályokat.} other {A szervezőnek a Badulake csapata engedélyt adott a szervezésre.}}"
   },
   "Nav": {
     "label": "Főmenü",

@@ -282,7 +282,10 @@
     "bring1": "Robba, scarpi, accessorii o altre cose chì ùn adopri più, pulite è in bonu statu.",
     "bring2": "Un saccu per purtà ciò chì tù sceglie.",
     "bring3": "Nunda di soldi: quì ùn si compra nè si vende.",
-    "bring4": "S'è qualcosa di toiu ùn a piglia nimu, a poi ripiglià o lasciala per rigalalla."
+    "bring4": "S'è qualcosa di toiu ùn a piglia nimu, a poi ripiglià o lasciala per rigalalla.",
+    "trustTitle": "Nanzu d'andà",
+    "goingCount": "{count, plural, one {Ci và # persona} other {Ci vanu # persone}}, cuntendu quellu chì l'urganizeghja.",
+    "organizerExperience": "{kind, select, ha_ido {Quellu chì l'urganizeghja hè digià andatu à un altru badulake: ne cunnosce e regule.} other {Quellu chì l'urganizeghja hà u permessu di a squadra di Badulake per urganizà.}}"
   },
   "Nav": {
     "label": "Menù principale",

@@ -73,6 +73,11 @@ async function Details({
     isOrganizer ? supabase.rpc("dia_activo", { p_badulake: id }) : Promise.resolve({ data: false }),
     isOrganizer ? Promise.resolve({ data: null }) : supabase.rpc("dia_mi_turno", { p_badulake: id }),
   ]);
+  // Confianza al apuntarse (Tarea 6.5, D-058): si quien organiza ya ha ido a otro badulake
+  // ('ha_ido') o tiene permiso del equipo ('equipo'). Nunca quién es; lo decide la base de datos.
+  const { data: experience } = !isOrganizer && b.estado === "publicado" && new Date(b.fecha_hora) > new Date()
+    ? await supabase.rpc("experiencia_organizadora", { p_badulake: id })
+    : { data: null };
   const turn = (myTurn ?? null) as DiaMiTurno | null;
   const joined = Boolean(mine);
   const position = wait?.puesto ?? null;
@@ -159,6 +164,12 @@ async function Details({
         <p className={confirmed ? "aviso" : "ayuda"}>
           {confirmed ? t("statusConfirmed") : t("statusNeeds", { count: 5 - people })}
         </p>
+      )}
+      {!isOrganizer && !cancelled && b.estado === "publicado" && upcoming && (
+        <ul className="flex flex-col gap-1.5" aria-label={t("trustTitle")}>
+          <li>{t("goingCount", { count: people })}</li>
+          {(experience === "ha_ido" || experience === "equipo") && <li>{t("organizerExperience", { kind: experience })}</li>}
+        </ul>
       )}
       {finished && (
         <div role="status" className="aviso flex flex-col gap-2">

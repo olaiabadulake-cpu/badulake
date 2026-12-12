@@ -282,7 +282,10 @@
     "bring1": "Roba, calçat, complements o altres coses que ja no utilitzes, netes i en bon estat.",
     "bring2": "Una bossa per a endur-te el que tries.",
     "bring3": "Res de diners: ací no es compra ni es ven.",
-    "bring4": "Si alguna cosa teua no se l'emporta ningú, la pots tornar a endur-te o deixar-la per a donar-la."
+    "bring4": "Si alguna cosa teua no se l'emporta ningú, la pots tornar a endur-te o deixar-la per a donar-la.",
+    "trustTitle": "Abans d'anar-hi",
+    "goingCount": "{count, plural, one {Hi va # persona} other {Hi van # persones}}, comptant qui l'organitza.",
+    "organizerExperience": "{kind, select, ha_ido {Qui l'organitza ja ha anat a un altre badulake: en coneix les regles.} other {Qui l'organitza té permís de l'equip de Badulake per a organitzar.}}"
   },
   "Nav": {
     "label": "Menú principal",

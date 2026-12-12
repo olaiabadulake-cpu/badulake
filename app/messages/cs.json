@@ -282,7 +282,10 @@
     "bring1": "Oblečení, boty, doplňky nebo jiné věci, které už nepoužíváš – čisté a v dobrém stavu.",
     "bring2": "Tašku na to, co si vybereš.",
     "bring3": "Žádné peníze: nic se tu nekupuje ani neprodává.",
-    "bring4": "Pokud si nějakou tvou věc nikdo nevezme, můžeš si ji vzít zpátky nebo ji nechat na darování."
+    "bring4": "Pokud si nějakou tvou věc nikdo nevezme, můžeš si ji vzít zpátky nebo ji nechat na darování.",
+    "trustTitle": "Než půjdeš",
+    "goingCount": "{count, plural, one {Jde # člověk} few {Jdou # lidé} other {Jde # lidí}}, včetně toho, kdo setkání pořádá.",
+    "organizerExperience": "{kind, select, ha_ido {Ten, kdo setkání pořádá, už byl na jiném badulaku: zná pravidla.} other {Ten, kdo setkání pořádá, má od týmu Badulake povolení ho pořádat.}}"
   },
   "Nav": {
     "label": "Hlavní menu",

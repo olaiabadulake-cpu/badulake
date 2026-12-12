@@ -15,7 +15,7 @@ function keys(o: unknown, prefix = ""): string[] {
 }
 // Las variables entre llaves ({count}, {word}…) tienen que ser las mismas en todas las lenguas.
 const vars = (s: unknown) =>
-  typeof s === "string" ? [...new Set([...s.matchAll(/\{(\w+)[,}]/g)].map((m) => m[1]))].sort().join(",") : "";
+  typeof s === "string" ? [...new Set([...s.matchAll(/\{(\w+)(?:\}|,\s*(?:plural|select|selectordinal|number|date|time)\b)/g)].map((m) => m[1]))].sort().join(",") : "";
 
 const SOLO_CASTELLANO = /^(Privacy\.sections|Legal\.\w+\.sections|Team)\./;
 const es = read("es.json");

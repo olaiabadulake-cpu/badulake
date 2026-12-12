@@ -282,7 +282,10 @@
     "bring1": "Kläder, skor, accessoarer eller andra saker du inte använder längre – rena och i gott skick.",
     "bring2": "En påse till det du väljer.",
     "bring3": "Inga pengar: här köps och säljs ingenting.",
-    "bring4": "Om ingen tar något av ditt kan du ta med det hem igen eller lämna det för att skänkas."
+    "bring4": "Om ingen tar något av ditt kan du ta med det hem igen eller lämna det för att skänkas.",
+    "trustTitle": "Innan du går",
+    "goingCount": "{count, plural, one {# person kommer} other {# personer kommer}}, inklusive arrangören.",
+    "organizerExperience": "{kind, select, ha_ido {Arrangören har redan varit på en annan badulake och kan reglerna.} other {Arrangören har tillstånd från Badulake-teamet att ordna.}}"
   },
   "Nav": {
     "label": "Huvudmeny",

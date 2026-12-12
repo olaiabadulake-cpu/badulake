@@ -91,7 +91,7 @@ Ficha hecha el 19/11/2026 (Tarea 9 del plan maestro, decisión D-024). Es el **b
 | **Datos** | Qué persona se apunta a qué badulake y cuándo (tabla `inscripciones`). |
 | **Para qué** | Reservar la plaza, no pasarse del cupo y enseñar la dirección a quien va. |
 | **Base legal propuesta** | Ejecución del servicio (6.1.b). |
-| **Quién lo ve** | Solo la propia persona. La **organizadora ve cuántas personas hay, no quiénes**. |
+| **Quién lo ve** | Solo la propia persona. La **organizadora ve cuántas personas hay, no quiénes**. Antes de apuntarse, quien tiene cuenta ve también cuántas van y si quien organiza ya ha ido a otro badulake o tiene permiso del equipo (sí/no, sin cuántos ni cuáles; Tarea 6.5, D-058). |
 | **Cuánto tiempo** | Se borran con el badulake, **30 días después** de celebrarse. Si la persona se borra antes, desaparece en el momento. |
 
 ### 2.4.1 Lista de espera de un badulake (Tarea 20, D-032)

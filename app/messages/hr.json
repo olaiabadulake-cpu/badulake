@@ -282,7 +282,10 @@
     "bring1": "Odjeću, obuću, dodatke ili druge stvari koje više ne koristite, čiste i u dobrom stanju.",
     "bring2": "Torbu da ponesete ono što odaberete.",
     "bring3": "Bez novca: ovdje se ništa ne kupuje ni prodaje.",
-    "bring4": "Ako nešto vaše nitko ne uzme, možete to vratiti kući ili ostaviti za doniranje."
+    "bring4": "Ako nešto vaše nitko ne uzme, možete to vratiti kući ili ostaviti za doniranje.",
+    "trustTitle": "Prije nego odete",
+    "goingCount": "{count, plural, one {Ide # osoba} few {Idu # osobe} other {Ide # osoba}}, uključujući osobu koja organizira.",
+    "organizerExperience": "{kind, select, ha_ido {Osoba koja organizira već je bila na drugom badulakeu: zna pravila.} other {Osoba koja organizira ima dopuštenje tima Badulakea za organiziranje.}}"
   },
   "Nav": {
     "label": "Glavni izbornik",

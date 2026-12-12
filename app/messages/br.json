@@ -282,7 +282,10 @@
     "bring1": "Dilhad, botoù, ardivinkoù pe traoù all na implijit ket ken, naet hag e stad vat.",
     "bring2": "Ur sac'h evit kas ganeoc'h ar pezh a choazit.",
     "bring3": "Arc'hant ebet: amañ ne vez prenet na gwerzhet netra.",
-    "bring4": "Ma ne gemer den unan eus ho traoù, e c'hellit e gas en-dro pe e lezel evit e reiñ."
+    "bring4": "Ma ne gemer den unan eus ho traoù, e c'hellit e gas en-dro pe e lezel evit e reiñ.",
+    "trustTitle": "A-raok mont",
+    "goingCount": "{count, plural, other {# den a ya}}, an aozer en o zouez.",
+    "organizerExperience": "{kind, select, ha_ido {Bet eo bet dija an aozer en ur badulake all: anavezout a ra ar reolennoù.} other {An aozer en deus aotre skipailh Badulake evit aozañ.}}"
   },
   "Nav": {
     "label": "Lañser pennañ",

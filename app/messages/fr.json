@@ -282,7 +282,10 @@
     "bring1": "Des vêtements, chaussures, accessoires ou autres objets que vous n'utilisez plus, propres et en bon état.",
     "bring2": "Un sac pour emporter ce que vous choisirez.",
     "bring3": "Pas d'argent : ici, rien ne s'achète ni ne se vend.",
-    "bring4": "Si personne ne prend un de vos objets, vous pouvez le reprendre ou le laisser pour un don."
+    "bring4": "Si personne ne prend un de vos objets, vous pouvez le reprendre ou le laisser pour un don.",
+    "trustTitle": "Avant d'y aller",
+    "goingCount": "{count, plural, one {# personne y va} other {# personnes y vont}}, en comptant la personne qui l'organise.",
+    "organizerExperience": "{kind, select, ha_ido {La personne qui l'organise a déjà participé à un autre badulake : elle en connaît les règles.} other {La personne qui l'organise a l'autorisation de l'équipe Badulake.}}"
   },
   "Nav": {
     "label": "Menu principal",

@@ -282,7 +282,10 @@
     "bring1": "Aodach, brògan, rudan-còmhnaidh no rudan eile nach cleachd thu tuilleadh, glan is ann an deagh staid.",
     "bring2": "Baga airson na thaghas tu.",
     "bring3": "Gun airgead: chan eil dad ga cheannach no ga reic an seo.",
-    "bring4": "Mura toir duine sam bith rud agad leotha, faodaidh tu a thoirt dhachaigh no fhàgail airson a thoirt seachad."
+    "bring4": "Mura toir duine sam bith rud agad leotha, faodaidh tu a thoirt dhachaigh no fhàgail airson a thoirt seachad.",
+    "trustTitle": "Mus an tèid thu",
+    "goingCount": "{count, plural, one {Tha # duine a' dol ann} two {Tha # dhuine a' dol ann} few {Tha # daoine a' dol ann} other {Tha # duine a' dol ann}}, an neach-eagrachaidh nam measg.",
+    "organizerExperience": "{kind, select, ha_ido {Bha an neach-eagrachaidh aig badulake eile mu thràth: tha na riaghailtean aige.} other {Tha cead aig an neach-eagrachaidh bho sgioba Badulake a chur air dòigh.}}"
   },
   "Nav": {
     "label": "Prìomh chlàr-taice",

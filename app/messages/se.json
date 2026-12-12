@@ -282,7 +282,10 @@
     "bring1": "Biktasat, gápmagat, lassedávvirat dahje eará diŋggat maid it šat geavat, buhtisin ja buori dilis.",
     "bring2": "Lávka dasa maid válljet.",
     "bring3": "Ii ruhta: dáppe ii oastojuvvo iige vuvdojuvvo mihkkege.",
-    "bring4": "Jus ii oktage váldde du diŋgga, de sáhtát váldit dan ruovttoluotta dahje guođđit dan skeŋkemii."
+    "bring4": "Jus ii oktage váldde du diŋgga, de sáhtát váldit dan ruovttoluotta dahje guođđit dan skeŋkemii.",
+    "trustTitle": "Ovdal go manat",
+    "goingCount": "{count, plural, one {# olmmoš boahtá} two {# olbmo bohtiba} other {# olbmo bohtet}}, lágideaddji maid.",
+    "organizerExperience": "{kind, select, ha_ido {Lágideaddji lea juo leamaš eará badulakes: son dovdá njuolggadusaid.} other {Lágideaddjis lea Badulake-joavkku lohpi lágidit.}}"
   },
   "Nav": {
     "label": "Váldofállu",

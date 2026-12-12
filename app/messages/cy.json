@@ -282,7 +282,10 @@
     "bring1": "Dillad, esgidiau, ategolion neu bethau eraill dwyt ti ddim yn eu defnyddio bellach, yn lân ac mewn cyflwr da.",
     "bring2": "Bag i fynd â'r hyn rwyt ti'n ei ddewis.",
     "bring3": "Dim arian: does dim byd yn cael ei brynu na'i werthu yma.",
-    "bring4": "Os nad oes neb yn mynd â rhywbeth sy'n perthyn i ti, gelli di fynd ag e'n ôl neu ei adael i'w roi."
+    "bring4": "Os nad oes neb yn mynd â rhywbeth sy'n perthyn i ti, gelli di fynd ag e'n ôl neu ei adael i'w roi.",
+    "trustTitle": "Cyn mynd",
+    "goingCount": "{count, plural, one {Mae # person yn mynd} other {Mae # o bobl yn mynd}}, gan gynnwys y trefnydd.",
+    "organizerExperience": "{kind, select, ha_ido {Mae'r trefnydd wedi bod mewn badulake arall yn barod: mae'n gwybod y rheolau.} other {Mae gan y trefnydd ganiatâd tîm Badulake i drefnu.}}"
   },
   "Nav": {
     "label": "Prif ddewislen",

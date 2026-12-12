@@ -282,7 +282,10 @@
     "bring1": "Éadaí, bróga, oiriúintí nó rudaí eile nach n-úsáideann tú a thuilleadh, glan agus i riocht maith.",
     "bring2": "Mála don rud a roghnaíonn tú.",
     "bring3": "Gan airgead: ní cheannaítear ná ní dhíoltar aon rud anseo.",
-    "bring4": "Mura dtógann duine ar bith rud de do chuid, is féidir leat é a thabhairt abhaile nó é a fhágáil le bronnadh."
+    "bring4": "Mura dtógann duine ar bith rud de do chuid, is féidir leat é a thabhairt abhaile nó é a fhágáil le bronnadh.",
+    "trustTitle": "Sula dtéann tú",
+    "goingCount": "{count, plural, one {Tá # duine ag dul} two {Tá # dhuine ag dul} few {Tá # dhuine ag dul} many {Tá # nduine ag dul} other {Tá # duine ag dul}}, an t-eagraí san áireamh.",
+    "organizerExperience": "{kind, select, ha_ido {Bhí an t-eagraí ag badulake eile cheana: tá na rialacha ar eolas aige.} other {Tá cead ag an eagraí ó fhoireann Badulake é a eagrú.}}"
   },
   "Nav": {
     "label": "Príomh-roghchlár",

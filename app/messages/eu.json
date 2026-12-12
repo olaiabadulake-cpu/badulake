@@ -313,7 +313,10 @@
     "bring1": "Erabiltzen ez dituzun arropa, oinetakoak, osagarriak edo bestelako gauzak, garbi eta egoera onean.",
     "bring2": "Poltsa bat, aukeratzen duzuna eramateko.",
     "bring3": "Dirurik ez: hemen ez da ezer erosten ez saltzen.",
-    "bring4": "Zure gauzaren bat inork eramaten ez badu, berriro eraman dezakezu edo dohaintzan emateko utzi."
+    "bring4": "Zure gauzaren bat inork eramaten ez badu, berriro eraman dezakezu edo dohaintzan emateko utzi.",
+    "trustTitle": "Joan aurretik",
+    "goingCount": "{count, plural, one {Pertsona bat doa} other {# pertsona doaz}}, antolatzailea barne.",
+    "organizerExperience": "{kind, select, ha_ido {Antolatzailea beste badulake batean egon da jada: arauak ezagutzen ditu.} other {Antolatzaileak Badulake taldearen baimena du antolatzeko.}}"
   },
   "Nav": {
     "label": "Menu nagusia",

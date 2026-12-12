@@ -282,7 +282,10 @@
     "bring1": "Clothes, shoes, accessories or other things you no longer use, clean and in good condition.",
     "bring2": "A bag to take home what you choose.",
     "bring3": "No money: nothing is bought or sold here.",
-    "bring4": "If nobody takes any of your things, you can take them back home or leave them to be donated."
+    "bring4": "If nobody takes any of your things, you can take them back home or leave them to be donated.",
+    "trustTitle": "Before you go",
+    "goingCount": "{count, plural, one {# person is going} other {# people are going}}, including the organiser.",
+    "organizerExperience": "{kind, select, ha_ido {The organiser has already been to another badulake, so they know the rules.} other {The organiser has permission from the Badulake team to organise.}}"
   },
   "Nav": {
     "label": "Main menu",

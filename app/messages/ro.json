@@ -282,7 +282,10 @@
     "bring1": "Haine, încălțăminte, accesorii sau alte lucruri pe care nu le mai folosești, curate și în stare bună.",
     "bring2": "O pungă pentru ce alegi.",
     "bring3": "Fără bani: aici nu se cumpără și nu se vinde nimic.",
-    "bring4": "Dacă nimeni nu ia ceva de-al tău, îl poți lua înapoi sau îl poți lăsa pentru donație."
+    "bring4": "Dacă nimeni nu ia ceva de-al tău, îl poți lua înapoi sau îl poți lăsa pentru donație.",
+    "trustTitle": "Înainte să mergi",
+    "goingCount": "{count, plural, one {Merge # persoană} few {Merg # persoane} other {Merg # de persoane}}, inclusiv cine îl organizează.",
+    "organizerExperience": "{kind, select, ha_ido {Cine îl organizează a mai fost la un alt badulake: cunoaște regulile.} other {Cine îl organizează are permisiunea echipei Badulake.}}"
   },
   "Nav": {
     "label": "Meniu principal",
