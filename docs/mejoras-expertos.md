@@ -17,7 +17,7 @@ La conversación maestra repartió cada mejora en una subtarea, siguiendo la num
 | 7 | **15.2 Que la encuentren** | `sitemap.xml` y `robots.txt` (sin indexar las fichas de los badulakes), títulos y descripciones por página e idioma, datos estructurados y textos con lo que busca la gente («intercambio de ropa»…). Medir la conversión sin cookies: visitas → cuentas → apuntadas → asistentes | Ana García, Javi | Sonnet 5.5 · medium | No |
 | 8 | **16.2 Rapidez en el móvil** | Medir lo que tarda cada página en el móvil y dejarla por debajo de 2–3 segundos | Laura Lacarra, Ruth del Campo | Sonnet 5.5 · low | No |
 | 9 | **19.1 Lógica al código** | Pasar al código de la app la lógica de cupo, lista de espera, fechas, inscripciones y cancelaciones. En la base de datos quedan las reglas de seguridad y un último candado para el cupo (la prueba de 120 personas a la vez) | Rafa, Javi | Opus 5.5 · high | Las pruebas de la 22.1 tienen que estar hechas antes |
-| — | **7.2 Recorrido de la usuaria** | Rehacer el recorrido con los cinco pasos del informe de Daniel | Daniel Torres Burriel | Opus 5.5 · medium | Bloqueada: falta el informe de Daniel |
+| 10 | **7.2 Recorrido de la usuaria** | Daniel no hizo ningún informe escrito: el «informe de cinco pasos» solo se menciona en la grabación. Por eso, cuando estén hechas la 14.2 y la 11.2, Claude repasa el recorrido con lo que Daniel dijo en la grabación (la gente no lee, no entendían qué es Badulake, botones que no responden, cuándo y para qué necesita la app). Para comprobarlo, simula a usuarias nuevas que entran desde la portada, como propuso Rafa | Daniel Torres Burriel, Rafa | Opus 5.5 · medium | Después de la 14.2 y la 11.2 |
 
 ## Para más adelante (no entran ahora)
 
