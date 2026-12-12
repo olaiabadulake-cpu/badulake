@@ -22,11 +22,14 @@ import "../globals.css";
 // Unbounded no tiene griego: los títulos en griego usan la letra del sistema.
 const roboto = Roboto({
   variable: "--font-roboto",
-  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext", "greek"],
+  // Rapidez (Tarea 16.2, D-062): solo se adelanta la descarga del alfabeto latino básico. Las demás
+  // letras (latín extendido, cirílico, griego) siguen disponibles y el navegador las baja solo si la
+  // página las usa.
+  subsets: ["latin"],
 });
 const unbounded = Unbounded({
   variable: "--font-unbounded",
-  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
+  subsets: ["latin"],
 });
 
 export function generateStaticParams() {

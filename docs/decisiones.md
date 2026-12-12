@@ -637,3 +637,12 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - **Embudo sin cookies:** las visitas, en Vercel Web Analytics (como ya estaba, D-029); el resto, en la base de datos, solo números por mes: cuentas nuevas, apuntes y personas que van por primera vez a un badulake (`supabase/embudo.sql`). Como las inscripciones se borran a los 30 días (D-024), se cuentan al crearse. Lo ve solo el equipo, en su panel. Ejecutado en la copia y en la real (en la real, vacío mientras las cuentas sigan cerradas).
 - **Se mantiene:** nada de cookies de medición ni banner. Las páginas de la web real siguen sin cuentas ni lista de espera.
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-062 · Rapidez en el móvil: menos de la mitad de peso
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 16.2; lo pidieron Laura Lacarra y Ruth del Campo): se mide cada página en un móvil medio con 4G lento (Pixel 7 simulado, procesador 4 veces más lento, mediana de 3 cargas; `app/scripts/medir-rapidez.mjs`).
+  - **Antes** (web real): el contenido se veía en ~1,3 s, pero cada página tardaba ~3,5 s en cargar del todo y pesaba ~610 KB. Sobraban ~150 KB del aviso de errores (Sentry), que se descargaba en cada página aunque esté apagado, y ~250 KB de letras de alfabetos que la página no usaba.
+  - **Arreglo:** Sentry solo se descarga si está encendido; de las letras solo se adelanta el alfabeto latino básico, y el navegador baja las demás (latín extendido, cirílico, griego) solo si la página las usa.
+  - **Después** (misma medida): ~330 KB, el contenido se ve en ~0,8 s y todo está cargado en ~2 s en todas las páginas medidas (portada, «Qué es», condiciones, entrar, registro, búlgaro).
+  - Una prueba automática nueva vigila que siga así (menos de 2,5 s para verse y de 450 KB).
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
