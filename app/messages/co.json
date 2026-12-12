@@ -458,5 +458,10 @@
     "waitlistBody": "Sì entratu in {title} da a lista d'aspettu.",
     "cancelledTitle": "Badulake annullatu",
     "cancelledBody": "{title} hè statu annullatu."
+  },
+  "Offline": {
+    "title": "Senza cunnessione",
+    "text": "Avà ùn ci hè micca internet. Badulake hà bisognu di una cunnessione per mustratti i badulakes, dunque ùn cunservemu nunda di u to contu nant'à u telefuninu. Quandu a cunnessione torna, prova torna.",
+    "retry": "Prova torna"
   }
 }

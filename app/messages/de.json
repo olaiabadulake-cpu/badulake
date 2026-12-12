@@ -458,5 +458,10 @@
     "waitlistBody": "Du bist von der Warteliste bei {title} nachgerückt.",
     "cancelledTitle": "badulake abgesagt",
     "cancelledBody": "{title} wurde abgesagt."
+  },
+  "Offline": {
+    "title": "Keine Verbindung",
+    "text": "Gerade gibt es kein Internet. Badulake braucht eine Verbindung, um dir die Badulakes zu zeigen, deshalb speichern wir nichts von deinem Konto auf dem Handy. Wenn die Verbindung wieder da ist, versuch es noch einmal.",
+    "retry": "Erneut versuchen"
   }
 }

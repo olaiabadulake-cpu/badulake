@@ -458,5 +458,10 @@
     "waitlistBody": "Si è liberato un posto per te in {title} dalla lista d'attesa.",
     "cancelledTitle": "Badulake annullato",
     "cancelledBody": "{title} è stato annullato."
+  },
+  "Offline": {
+    "title": "Nessuna connessione",
+    "text": "Al momento non c'è internet. Badulake ha bisogno della connessione per mostrarti i badulakes, quindi non conserviamo niente del tuo account sul telefono. Quando torna la connessione, riprova.",
+    "retry": "Riprova"
   }
 }

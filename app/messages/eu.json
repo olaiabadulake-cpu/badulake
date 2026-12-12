@@ -556,5 +556,10 @@
     "waitlistBody": "Itxaron-zerrendatik sartu zara {title} badulakean.",
     "cancelledTitle": "Badulakea bertan behera",
     "cancelledBody": "{title} bertan behera geratu da."
+  },
+  "Offline": {
+    "title": "Konexiorik gabe",
+    "text": "Oraintxe ez dago interneterik. Badulakek konexioa behar du badulakeak erakusteko; beraz, ez dugu zure kontuko ezer gordetzen telefonoan. Konexioa itzultzen denean, saiatu berriro.",
+    "retry": "Saiatu berriro"
   }
 }

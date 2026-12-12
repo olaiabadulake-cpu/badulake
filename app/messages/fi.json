@@ -458,5 +458,10 @@
     "waitlistBody": "Pääsit jonosta mukaan: {title}.",
     "cancelledTitle": "Badulake peruttu",
     "cancelledBody": "{title} on peruttu."
+  },
+  "Offline": {
+    "title": "Ei yhteyttä",
+    "text": "Nyt ei ole internetiä. Badulake tarvitsee yhteyden näyttääkseen sinulle badulaket, joten emme tallenna puhelimeen mitään tililtäsi. Yritä uudelleen, kun yhteys palaa.",
+    "retry": "Yritä uudelleen"
   }
 }

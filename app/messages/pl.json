@@ -458,5 +458,10 @@
     "waitlistBody": "Zwolniło się dla ciebie miejsce z listy rezerwowej: {title}.",
     "cancelledTitle": "Badulake odwołany",
     "cancelledBody": "{title} został odwołany."
+  },
+  "Offline": {
+    "title": "Brak połączenia",
+    "text": "W tej chwili nie ma internetu. Badulake potrzebuje połączenia, żeby pokazać ci badulake, więc nie zapisujemy w telefonie nic z twojego konta. Spróbuj ponownie, gdy połączenie wróci.",
+    "retry": "Spróbuj ponownie"
   }
 }

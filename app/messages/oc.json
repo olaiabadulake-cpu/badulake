@@ -458,5 +458,10 @@
     "waitlistBody": "As una plaça a {title} dempuèi la lista d'espèra.",
     "cancelledTitle": "Badulake anullat",
     "cancelledBody": "{title} es estat anullat."
+  },
+  "Offline": {
+    "title": "Sens connexion",
+    "text": "Ara i a pas d'internet. Badulake a besonh d'una connexion per te mostrar los badulakes, doncas gardam pas res de ton compte sul mobil. Quand la connexion tornarà, ensaja tornamai.",
+    "retry": "Ensajar tornamai"
   }
 }

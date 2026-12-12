@@ -458,5 +458,10 @@
     "waitlistBody": "Rwyt ti wedi cael lle yn {title} o'r rhestr aros.",
     "cancelledTitle": "Badulake wedi'i ganslo",
     "cancelledBody": "Mae {title} wedi'i ganslo."
+  },
+  "Offline": {
+    "title": "Dim cysylltiad",
+    "text": "Does dim rhyngrwyd ar hyn o bryd. Mae angen cysylltiad ar Badulake i ddangos y badulakes i ti, felly dydyn ni ddim yn cadw dim o dy gyfrif ar y ffôn. Pan ddaw'r cysylltiad yn ôl, rho gynnig arall arni.",
+    "retry": "Rho gynnig arall"
   }
 }

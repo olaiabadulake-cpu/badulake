@@ -36,7 +36,7 @@ La conversación maestra volvió a repasar todas las transcripciones de Riversid
 | 12.1 | Nombrar en las condiciones la ley de consumidores y usuarios | Laura Melón | Hecho, a confirmar por la Asesoría (D-066) |
 | 14.2 | Selector de idioma más discreto en la cabecera y fácil de usar entre más de 40 lenguas | Javi, Adrián | Hecho (D-067) |
 | 14.2 | Derechos de las imágenes, dibujos y letras de la app, con la licencia de cada uno en los docs | David Pardo | Hecho: `licencias.md` (D-067); falta la cesión del logo cuando lo entregue LIN3S |
-| 11.2 | Sacar al sistema de traducciones todos los textos escritos directamente en el código | Rafa | En curso |
+| 11.2 | Sacar al sistema de traducciones todos los textos escritos directamente en el código | Rafa | Hecho (D-068) |
 | 15.2 | Además de «intercambio de ropa», frases de búsqueda sociales como «plan con amigas» | Ana García | En curso |
 | 16.2 | Prueba de que la app aguanta si crece mucho (carga en la copia, apoyada en `docs/carga.md`) | Laura Lacarra, Ruth del Campo | En curso |
 

@@ -146,7 +146,6 @@ async function Reports({ searchParams }: Pick<PageProps<"/[locale]/equipo">, "se
   const { data: reqData, error: reqError } = await supabase.rpc("equipo_solicitudes");
   if (reqError) console.error("[equipo]", reqError.code, reqError.message);
   const requests = (reqData ?? []) as { id: string; creada_en: string; idioma: string | null }[];
-  const reqFmt = new Intl.DateTimeFormat("es", { dateStyle: "medium", timeStyle: "short", timeZone: "Europe/Madrid" });
 
   const notices = [
     "ocultar", "mostrar", "suspender", "resolver", "permiso_dado", "permiso_quitado", "permiso_no_existe",
@@ -189,7 +188,7 @@ async function Reports({ searchParams }: Pick<PageProps<"/[locale]/equipo">, "se
           <ul className="flex flex-col gap-3">
             {requests.map((r) => (
               <li key={r.id} className="flex flex-col gap-2 border-t border-noche/20 pt-3">
-                <p>{t("requests.item", { date: reqFmt.format(new Date(r.creada_en)), lang: r.idioma ?? "—" })}</p>
+                <p>{t("requests.item", { date: date.format(new Date(r.creada_en)), lang: r.idioma ?? "—" })}</p>
                 <form action={requestAction} className="flex flex-wrap gap-3">
                   <input type="hidden" name="locale" value={locale} />
                   <input type="hidden" name="id" value={r.id} />

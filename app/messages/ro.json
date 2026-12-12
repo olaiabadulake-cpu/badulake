@@ -458,5 +458,10 @@
     "waitlistBody": "Ai intrat la {title} de pe lista de așteptare.",
     "cancelledTitle": "Badulake anulat",
     "cancelledBody": "{title} a fost anulat."
+  },
+  "Offline": {
+    "title": "Fără conexiune",
+    "text": "Acum nu există internet. Badulake are nevoie de conexiune ca să-ți arate badulakes, așa că nu păstrăm nimic din contul tău pe telefon. Când revine conexiunea, încearcă din nou.",
+    "retry": "Încearcă din nou"
   }
 }

@@ -458,5 +458,10 @@
     "waitlistBody": "As entrat en {title} dera lista d'espèra.",
     "cancelledTitle": "Badulake anullat",
     "cancelledBody": "{title} s'a anullat."
+  },
+  "Offline": {
+    "title": "Sense connexion",
+    "text": "Ara madeish non i a internet. Badulake a besonh de connexion entà mostrar-te es badulakes, atau que non guardam arren deth tòn compde en mobil. Quan tòrne era connexion, torna-ac a ensajar.",
+    "retry": "Tornar a ensajar"
   }
 }

@@ -458,5 +458,10 @@
     "waitlistBody": "Du er kommet ind på {title} fra ventelisten.",
     "cancelledTitle": "Badulake aflyst",
     "cancelledBody": "{title} er blevet aflyst."
+  },
+  "Offline": {
+    "title": "Ingen forbindelse",
+    "text": "Der er ikke internet lige nu. Badulake skal bruge forbindelse for at vise dig badulakes, så vi gemmer ikke noget fra din konto på telefonen. Prøv igen, når forbindelsen er tilbage.",
+    "retry": "Prøv igen"
   }
 }

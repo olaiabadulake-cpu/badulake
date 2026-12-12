@@ -458,5 +458,10 @@
     "waitlistBody": "Fhuair thu àite aig {title} on liosta-feitheimh.",
     "cancelledTitle": "Badulake air a chur dheth",
     "cancelledBody": "Chaidh {title} a chur dheth."
+  },
+  "Offline": {
+    "title": "Gun cheangal",
+    "text": "Chan eil eadar-lìon ann an-dràsta. Feumaidh Badulake ceangal gus na badulakes a shealltainn dhut, mar sin cha ghlèidh sinn dad on chunntas agad air an fhòn. Nuair a thilleas an ceangal, feuch a-rithist.",
+    "retry": "Feuch a-rithist"
   }
 }

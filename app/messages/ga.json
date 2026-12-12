@@ -458,5 +458,10 @@
     "waitlistBody": "Fuair tú áit ag {title} ón liosta feithimh.",
     "cancelledTitle": "Badulake curtha ar ceal",
     "cancelledBody": "Cuireadh {title} ar ceal."
+  },
+  "Offline": {
+    "title": "Gan cheangal",
+    "text": "Níl idirlíon ann faoi láthair. Tá ceangal ag teastáil ó Badulake chun na badulakes a thaispeáint duit, mar sin ní choinnímid aon rud ó do chuntas ar an bhfón. Nuair a thiocfaidh an ceangal ar ais, bain triail eile as.",
+    "retry": "Bain triail eile as"
   }
 }

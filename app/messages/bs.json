@@ -458,5 +458,10 @@
     "waitlistBody": "Ušli ste u {title} s liste čekanja.",
     "cancelledTitle": "Badulake je otkazan",
     "cancelledBody": "{title} je otkazan."
+  },
+  "Offline": {
+    "title": "Nema veze",
+    "text": "Trenutno nema interneta. Badulake treba vezu da vam pokaže badulake, pa na telefonu ne čuvamo ništa s vašeg računa. Kad se veza vrati, pokušajte ponovo.",
+    "retry": "Pokušajte ponovo"
   }
 }

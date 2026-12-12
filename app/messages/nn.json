@@ -458,5 +458,10 @@
     "waitlistBody": "Du har kome inn på {title} frå ventelista.",
     "cancelledTitle": "Badulake avlyst",
     "cancelledBody": "{title} er avlyst."
+  },
+  "Offline": {
+    "title": "Inga tilkopling",
+    "text": "Det er ikkje internett akkurat no. Badulake treng tilkopling for å vise deg badulakes, så vi lagrar ikkje noko frå kontoen din på telefonen. Prøv igjen når tilkoplinga er tilbake.",
+    "retry": "Prøv igjen"
   }
 }

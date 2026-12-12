@@ -458,5 +458,10 @@
     "waitlistBody": "Do bist fan 'e wachtlist ynkommen by {title}.",
     "cancelledTitle": "Badulake ôfsein",
     "cancelledBody": "{title} is ôfsein."
+  },
+  "Offline": {
+    "title": "Gjin ferbining",
+    "text": "Der is no gjin ynternet. Badulake hat in ferbining nedich om dy de badulakes sjen te litten, dus wy bewarje neat fan dyn account op dyn telefoan. Besykje it opnij as de ferbining werom is.",
+    "retry": "Opnij besykje"
   }
 }

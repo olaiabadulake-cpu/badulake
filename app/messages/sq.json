@@ -458,5 +458,10 @@
     "waitlistBody": "Hytë në {title} nga lista e pritjes.",
     "cancelledTitle": "Badulake u anulua",
     "cancelledBody": "{title} u anulua."
+  },
+  "Offline": {
+    "title": "Pa lidhje",
+    "text": "Tani nuk ka internet. Badulake ka nevojë për lidhje për t'ju treguar badulake-t, ndaj nuk ruajmë asgjë nga llogaria juaj në telefon. Kur të kthehet lidhja, provoni përsëri.",
+    "retry": "Provoni përsëri"
   }
 }

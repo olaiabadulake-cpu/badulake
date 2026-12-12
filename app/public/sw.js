@@ -2,8 +2,16 @@
 // Solo guarda la página «sin conexión» y su icono. NO guarda páginas, datos de nadie ni respuestas
 // de la API: cada visita va siempre a la red. Si no hay red al abrir una página, se enseña la
 // página «sin conexión». Para cambiarla, sube VERSION.
-const VERSION = "badulake-sin-conexion-v1";
-const FICHEROS = ["/sin-conexion.html", "/iconos/icono-192.png"];
+const VERSION = "badulake-sin-conexion-v2";
+// Una página «sin conexión» por lengua (Tarea 11.2, D-068). Esta lista la escribe
+// scripts/sin-conexion.mjs: no se toca a mano.
+const LENGUAS = ["ast","bg","br","bs","ca","ca-valencia","cnr","co","cs","cy","da","de","el","en","es","eu","fi","fr","fy","ga","gd","gl","gsw","hr","hu","it","lld","mk","nb","nl","nn","oc","oc-aranes","pl","pt","ro","rue","se","sk","sl","sq","sr","sv","uk"];
+const FICHEROS = [...LENGUAS.map((l) => `/sin-conexion/${l}.html`), "/iconos/icono-192.png"];
+// La lengua sale del principio de la dirección (/eu/…, /ca-valencia/…); si no, castellano.
+const paginaSinConexion = (url) => {
+  const l = new URL(url).pathname.split("/")[1];
+  return `/sin-conexion/${LENGUAS.includes(l) ? l : "es"}.html`;
+};
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(VERSION).then((cache) => cache.addAll(FICHEROS)).then(() => self.skipWaiting()));
@@ -23,7 +31,7 @@ self.addEventListener("fetch", (event) => {
   // Solo se interviene cuando una página (navegación) falla por falta de red. Todo lo demás pasa tal cual.
   if (request.mode !== "navigate") return;
   event.respondWith(
-    fetch(request).catch(() => caches.match("/sin-conexion.html").then((r) => r ?? Response.error())),
+    fetch(request).catch(() => caches.match(paginaSinConexion(request.url)).then((r) => r ?? Response.error())),
   );
 });
 

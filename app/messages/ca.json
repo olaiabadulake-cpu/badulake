@@ -458,5 +458,10 @@
     "waitlistBody": "Has entrat a {title} des de la llista d'espera.",
     "cancelledTitle": "Badulake cancel·lat",
     "cancelledBody": "{title} s'ha cancel·lat."
+  },
+  "Offline": {
+    "title": "Sense connexió",
+    "text": "Ara mateix no hi ha internet. Badulake necessita connexió per ensenyar-te els badulakes, així que no desem res del teu compte al mòbil. Quan torni la connexió, torna-ho a provar.",
+    "retry": "Torna-ho a provar"
   }
 }

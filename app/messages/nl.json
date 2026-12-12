@@ -458,5 +458,10 @@
     "waitlistBody": "Je bent via de wachtlijst binnengekomen bij {title}.",
     "cancelledTitle": "Badulake geannuleerd",
     "cancelledBody": "{title} is geannuleerd."
+  },
+  "Offline": {
+    "title": "Geen verbinding",
+    "text": "Er is nu geen internet. Badulake heeft een verbinding nodig om je de badulakes te laten zien, dus we bewaren niets van je account op je telefoon. Probeer het opnieuw als de verbinding terug is.",
+    "retry": "Opnieuw proberen"
   }
 }

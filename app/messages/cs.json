@@ -458,5 +458,10 @@
     "waitlistBody": "Z čekací listiny se ti uvolnilo místo na {title}.",
     "cancelledTitle": "Badulake zrušeno",
     "cancelledBody": "{title} bylo zrušeno."
+  },
+  "Offline": {
+    "title": "Bez připojení",
+    "text": "Teď není internet. Badulake potřebuje připojení, aby ti ukázal badulaky, takže v telefonu nic z tvého účtu neukládáme. Až se připojení vrátí, zkus to znovu.",
+    "retry": "Zkusit znovu"
   }
 }

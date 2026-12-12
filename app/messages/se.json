@@ -458,5 +458,10 @@
     "waitlistBody": "Don leat beassan {title} vuordinlisttus.",
     "cancelledTitle": "Badulake heaittihuvvon",
     "cancelledBody": "{title} lea heaittihuvvon."
+  },
+  "Offline": {
+    "title": "Ii oktavuohta",
+    "text": "Dál ii leat interneahtta. Badulake dárbbaša oktavuođa vai sáhttá čájehit dutnje badulakeid, dan dihte mii eat vurke maidege du konttus telefovdnii. Geahččal fas go oktavuohta máhccá.",
+    "retry": "Geahččal fas"
   }
 }

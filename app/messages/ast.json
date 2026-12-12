@@ -458,5 +458,10 @@
     "waitlistBody": "Entraste en {title} dende la llista d'espera.",
     "cancelledTitle": "Badulake encaboxáu",
     "cancelledBody": "{title} encaboxóse."
+  },
+  "Offline": {
+    "title": "Ensin conexón",
+    "text": "Agora mesmo nun hai internet. Badulake necesita conexón p'amosate los badulakes, asina que nun guardamos nada de la to cuenta nel móvil. Cuando vuelva la conexón, téntalo otra vegada.",
+    "retry": "Tentar otra vegada"
   }
 }

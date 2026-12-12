@@ -458,5 +458,10 @@
     "waitlistBody": "T'es gnü ite te {title} dala lista d'aspetada.",
     "cancelledTitle": "Badulake anulé",
     "cancelledBody": "{title} é gnü anulé."
+  },
+  "Offline": {
+    "title": "Zënza conesciun",
+    "text": "Sëgn n'él nia internet. Badulake à debojëgn dla conesciun por te mostré i badulakes, porchël ne tignunse nia de to account sön le telefonin. Canche la conesciun torna, prova inće n'iada.",
+    "retry": "Prova inće n'iada"
   }
 }

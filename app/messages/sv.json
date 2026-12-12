@@ -458,5 +458,10 @@
     "waitlistBody": "Du har kommit in på {title} från väntelistan.",
     "cancelledTitle": "Badulake inställd",
     "cancelledBody": "{title} har ställts in."
+  },
+  "Offline": {
+    "title": "Ingen anslutning",
+    "text": "Det finns inget internet just nu. Badulake behöver en anslutning för att visa dig badulakes, så vi sparar inget från ditt konto på telefonen. Försök igen när anslutningen är tillbaka.",
+    "retry": "Försök igen"
   }
 }

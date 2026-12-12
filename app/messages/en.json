@@ -458,5 +458,10 @@
     "waitlistBody": "You've got a place at {title} from the waiting list.",
     "cancelledTitle": "Badulake cancelled",
     "cancelledBody": "{title} has been cancelled."
+  },
+  "Offline": {
+    "title": "No connection",
+    "text": "There's no internet right now. Badulake needs a connection to show you the badulakes, so we don't keep anything from your account on your phone. When the connection is back, try again.",
+    "retry": "Try again"
   }
 }

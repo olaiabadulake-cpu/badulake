@@ -458,5 +458,10 @@
     "waitlistBody": "Aet oc'h e {title} diwar ar roll-gortoz.",
     "cancelledTitle": "Badulake nullet",
     "cancelledBody": "Nullet eo bet {title}."
+  },
+  "Offline": {
+    "title": "Kevreadenn ebet",
+    "text": "N'eus ket a genrouedad bremañ. Ezhomm en deus Badulake eus ur gevreadenn evit diskouez ar badulakes dit, setu ne viromp netra eus da gont war ar pellgomzer. Pa vo distro ar gevreadenn, klask en-dro.",
+    "retry": "Klask en-dro"
   }
 }

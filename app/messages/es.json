@@ -698,5 +698,10 @@
     "waitlistBody": "Has entrado en {title} desde la lista de espera.",
     "cancelledTitle": "Badulake cancelado",
     "cancelledBody": "{title} se ha cancelado."
+  },
+  "Offline": {
+    "title": "Sin conexión",
+    "text": "Ahora mismo no hay internet. Badulake necesita conexión para enseñarte los badulakes, así que no guardamos nada de tu cuenta en el móvil. Cuando vuelva la conexión, inténtalo otra vez.",
+    "retry": "Reintentar"
   }
 }

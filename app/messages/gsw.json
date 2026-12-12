@@ -458,5 +458,10 @@
     "waitlistBody": "Dü bisch vun dr Wartelischt bi {title} nochgruckt.",
     "cancelledTitle": "badulake àbgsàt",
     "cancelledBody": "{title} isch àbgsàt wore."
+  },
+  "Offline": {
+    "title": "Kei Verbindung",
+    "text": "Grad gìtt's kei Internet. Badulake brüücht e Verbindung, fer dr d'Badulakes z'zeige, drum spichere mr nix vun dim Konto ùf'm Handy. Wenn d'Verbindung widder do ìsch, prowier's noch emol.",
+    "retry": "Noch emol prowiere"
   }
 }

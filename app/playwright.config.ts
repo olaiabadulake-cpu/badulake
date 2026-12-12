@@ -14,7 +14,7 @@ export default defineConfig({
   reporter: process.env.CI ? [["list"], ["github"]] : "list",
   use: { baseURL: BASE, locale: "es-ES", timezoneId: "Europe/Madrid", trace: "retain-on-failure" },
   webServer: {
-    command: `npx next build && npx next start -p ${PUERTO}`,
+    command: `node scripts/sin-conexion.mjs && npx next build && npx next start -p ${PUERTO}`,
     url: `${BASE}/es`,
     timeout: 300_000,
     reuseExistingServer: false,

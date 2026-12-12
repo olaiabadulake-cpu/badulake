@@ -458,5 +458,10 @@
     "waitlistBody": "S čakalnega seznama se ti je sprostilo mesto na {title}.",
     "cancelledTitle": "Badulake odpovedan",
     "cancelledBody": "{title} je odpovedan."
+  },
+  "Offline": {
+    "title": "Ni povezave",
+    "text": "Trenutno ni interneta. Badulake potrebuje povezavo, da ti pokaže badulake, zato v telefonu ne hranimo ničesar iz tvojega računa. Ko se povezava vrne, poskusi znova.",
+    "retry": "Poskusi znova"
   }
 }

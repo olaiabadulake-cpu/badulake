@@ -458,5 +458,10 @@
     "waitlistBody": "A várólistáról bekerültél: {title}.",
     "cancelledTitle": "A badulake elmarad",
     "cancelledBody": "{title} elmarad."
+  },
+  "Offline": {
+    "title": "Nincs kapcsolat",
+    "text": "Most nincs internet. A Badulake-nek kapcsolat kell ahhoz, hogy megmutassa a badulake-eket, ezért semmit sem tárolunk a fiókodból a telefonon. Ha visszajön a kapcsolat, próbáld újra.",
+    "retry": "Újrapróbálás"
   }
 }
