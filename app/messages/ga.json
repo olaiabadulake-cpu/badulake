@@ -157,7 +157,22 @@
     "pushActive": "Tá fógraí ar siúl ar an bhfón seo.",
     "pushDenied": "Ní cheadaíonn an fón seo fógraí. Is féidir leat iad a cheadú i socruithe an bhrabhsálaí.",
     "pushUnsupported": "Ní féidir leis an mbrabhsálaí seo fógraí a fháil. Ar iPhone, cuir Badulake leis an scáileán baile ar dtús.",
-    "pushError": "Níorbh fhéidir na fógraí a chur ar siúl. Bain triail eile as."
+    "pushError": "Níorbh fhéidir na fógraí a chur ar siúl. Bain triail eile as.",
+    "twoStepTitle": "Fíorú dhá chéim",
+    "twoStepOff": "Roghnach: chomh maith le do phasfhocal, iarrfaimid cód 6 dhigit ó aip ar do ghuthán (Google Authenticator, Microsoft Authenticator nó aip eile) nuair a shíníonn tú isteach.",
+    "twoStepStart": "Cuir ar siúl é",
+    "twoStepScan": "Oscail an aip ar do ghuthán, scan an cód QR seo (nó clóscríobh an eochair de láimh) agus cuir isteach anseo an cód 6 dhigit a thaispeánann sí.",
+    "twoStepQrAlt": "Cód QR don aip ghutháin",
+    "twoStepKey": "Eochair",
+    "code": "Cód 6 dhigit",
+    "twoStepConfirm": "Deimhnigh",
+    "twoStepOn": "Ar siúl: nuair a shíníonn tú isteach, iarrfaimid an cód ón aip ar do ghuthán.",
+    "twoStepRemove": "Múch é",
+    "twoStepRemoved": "Múchta: nuair a shíníonn tú isteach, ní iarrfaimid ach do phasfhocal.",
+    "codeTitle": "Cód ón aip ar do ghuthán",
+    "codeIntro": "Tá fíorú dhá chéim ar siúl agat. Oscail an aip ar do ghuthán agus cuir isteach an cód 6 dhigit do Badulake.",
+    "codeWrong": "Níl an cód sin bailí. Cuir isteach an ceann atá san aip anois agus bain triail eile as.",
+    "codeLost": "Ar chaill tú do ghuthán? Sínigh amach agus scríobh chugainn ag an seoladh teagmhála san fhógra dlíthiúil."
   },
   "Badulake": {
     "newTitle": "Cruthaigh badulake",

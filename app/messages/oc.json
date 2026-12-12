@@ -157,7 +157,22 @@
     "pushActive": "Los avises son activats sus aqueste telefòn.",
     "pushDenied": "Aqueste telefòn daissa pas mandar d'avises. O pòdes permetre dins los paramètres del navigador.",
     "pushUnsupported": "Aqueste navigador pòt pas recebre d'avises. Sus iPhone, apondètz d'en primièr Badulake a l'ecran d'acuèlh.",
-    "pushError": "Se son pas poscuts activar los avises. Ensaja tornamai."
+    "pushError": "Se son pas poscuts activar los avises. Ensaja tornamai.",
+    "twoStepTitle": "Verificacion en dos passes",
+    "twoStepOff": "Opcional: en mai del senhal, en dintrant te demandarem un còdi de 6 chifras d'una aplicacion del mobil (Google Authenticator, Microsoft Authenticator o una autra).",
+    "twoStepStart": "L'activar",
+    "twoStepScan": "Dobrís l'aplicacion del mobil, escaneja aqueste còdi QR (o escriu la clau a la man) e escriu aquí lo còdi de 6 chifras que te mòstra.",
+    "twoStepQrAlt": "Còdi QR per l'aplicacion del mobil",
+    "twoStepKey": "Clau",
+    "code": "Còdi de 6 chifras",
+    "twoStepConfirm": "Confirmar",
+    "twoStepOn": "Activada: en dintrant te demandarem lo còdi de l'aplicacion del mobil.",
+    "twoStepRemove": "La levar",
+    "twoStepRemoved": "Levada: en dintrant te demandarem pas que lo senhal.",
+    "codeTitle": "Còdi de l'aplicacion del mobil",
+    "codeIntro": "As activada la verificacion en dos passes. Dobrís l'aplicacion del mobil e escriu lo còdi de 6 chifras de Badulake.",
+    "codeWrong": "Aqueste còdi val pas. Escriu lo que se vei ara dins l'aplicacion e ensaja tornamai.",
+    "codeLost": "As perdut lo mobil? Sortís e escriu-nos a l'adreça de contacte de l'avís legal."
   },
   "Badulake": {
     "newTitle": "Crear un badulake",

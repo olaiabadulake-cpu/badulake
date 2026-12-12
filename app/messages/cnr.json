@@ -157,7 +157,22 @@
     "pushActive": "Obavještenja su uključena na ovom telefonu.",
     "pushDenied": "Ovaj telefon ne dozvoljava obavještenja. Možete ih dozvoliti u podešavanjima pregledača.",
     "pushUnsupported": "Ovaj pregledač ne može primati obavještenja. Na iPhoneu prvo dodajte Badulake na početni ekran.",
-    "pushError": "Obavještenja se nijesu mogla uključiti. Pokušajte ponovo."
+    "pushError": "Obavještenja se nijesu mogla uključiti. Pokušajte ponovo.",
+    "twoStepTitle": "Provjera u dva koraka",
+    "twoStepOff": "Neobavezno: osim lozinke, pri prijavi tražićemo vam šestocifreni kod iz aplikacije na telefonu (Google Authenticator, Microsoft Authenticator ili druge).",
+    "twoStepStart": "Uključi",
+    "twoStepScan": "Otvorite aplikaciju na telefonu, skenirajte ovaj QR kod (ili ključ upišite ručno) i ovdje upišite šestocifreni kod koji vam pokaže.",
+    "twoStepQrAlt": "QR kod za aplikaciju na telefonu",
+    "twoStepKey": "Ključ",
+    "code": "Šestocifreni kod",
+    "twoStepConfirm": "Potvrdi",
+    "twoStepOn": "Uključeno: pri prijavi tražićemo vam kod iz aplikacije na telefonu.",
+    "twoStepRemove": "Isključi",
+    "twoStepRemoved": "Isključeno: pri prijavi tražićemo vam samo lozinku.",
+    "codeTitle": "Kod iz aplikacije na telefonu",
+    "codeIntro": "Imate uključenu provjeru u dva koraka. Otvorite aplikaciju na telefonu i upišite šestocifreni kod za Badulake.",
+    "codeWrong": "Taj kod ne važi. Upišite onaj koji aplikacija sada pokazuje i pokušajte ponovo.",
+    "codeLost": "Izgubili ste telefon? Odjavite se i pišite nam na adresu za kontakt iz pravnog obavještenja."
   },
   "Badulake": {
     "newTitle": "Napravite badulake",

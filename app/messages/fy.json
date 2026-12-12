@@ -157,7 +157,22 @@
     "pushActive": "Meldingen steane oan op dizze telefoan.",
     "pushDenied": "Dizze telefoan lit gjin meldingen ta. Do kinst se tastean yn 'e ynstellings fan 'e browser.",
     "pushUnsupported": "Dizze browser kin gjin meldingen ûntfange. Set op in iPhone Badulake earst op it startskerm.",
-    "pushError": "De meldingen koene net oansetten wurde. Besykje it op 'e nij."
+    "pushError": "De meldingen koene net oansetten wurde. Besykje it op 'e nij.",
+    "twoStepTitle": "Ferifikaasje yn twa stappen",
+    "twoStepOff": "Opsjoneel: neist dyn wachtwurd freegje wy by it ynloggen om in koade fan 6 sifers út in app op dyn telefoan (Google Authenticator, Microsoft Authenticator of in oare).",
+    "twoStepStart": "Oansette",
+    "twoStepScan": "Iepenje de app op dyn telefoan, scan dizze QR-koade (of typ de kaai oer) en folje hjir de koade fan 6 sifers yn dy't de app sjen lit.",
+    "twoStepQrAlt": "QR-koade foar de app op dyn telefoan",
+    "twoStepKey": "Kaai",
+    "code": "Koade fan 6 sifers",
+    "twoStepConfirm": "Befêstigje",
+    "twoStepOn": "Oan: by it ynloggen freegje wy om de koade út de app op dyn telefoan.",
+    "twoStepRemove": "Útsette",
+    "twoStepRemoved": "Út: by it ynloggen freegje wy allinnich om dyn wachtwurd.",
+    "codeTitle": "Koade út de app op dyn telefoan",
+    "codeIntro": "Do hast ferifikaasje yn twa stappen oanset. Iepenje de app op dyn telefoan en folje de koade fan 6 sifers foar Badulake yn.",
+    "codeWrong": "Dy koade klopt net. Folje de koade yn dy't de app no sjen lit en besykje it nochris.",
+    "codeLost": "Telefoan kwyt? Log út en skriuw ús op it kontaktadres yn de juridyske ynformaasje."
   },
   "Badulake": {
     "newTitle": "In badulake oanmeitsje",

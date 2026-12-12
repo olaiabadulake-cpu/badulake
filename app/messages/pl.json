@@ -157,7 +157,22 @@
     "pushActive": "Powiadomienia są włączone w tym telefonie.",
     "pushDenied": "Ten telefon nie pozwala na powiadomienia. Możesz je zezwolić w ustawieniach przeglądarki.",
     "pushUnsupported": "Ta przeglądarka nie może odbierać powiadomień. Na iPhonie najpierw dodaj Badulake do ekranu początkowego.",
-    "pushError": "Nie udało się włączyć powiadomień. Spróbuj ponownie."
+    "pushError": "Nie udało się włączyć powiadomień. Spróbuj ponownie.",
+    "twoStepTitle": "Weryfikacja dwuetapowa",
+    "twoStepOff": "Opcjonalnie: oprócz hasła przy logowaniu poprosimy o 6-cyfrowy kod z aplikacji w telefonie (Google Authenticator, Microsoft Authenticator lub innej).",
+    "twoStepStart": "Włącz",
+    "twoStepScan": "Otwórz aplikację w telefonie, zeskanuj ten kod QR (albo wpisz klucz ręcznie) i wpisz tutaj 6-cyfrowy kod, który pokazuje.",
+    "twoStepQrAlt": "Kod QR dla aplikacji w telefonie",
+    "twoStepKey": "Klucz",
+    "code": "Kod 6-cyfrowy",
+    "twoStepConfirm": "Potwierdź",
+    "twoStepOn": "Włączona: przy logowaniu poprosimy o kod z aplikacji w telefonie.",
+    "twoStepRemove": "Wyłącz",
+    "twoStepRemoved": "Wyłączona: przy logowaniu poprosimy tylko o hasło.",
+    "codeTitle": "Kod z aplikacji w telefonie",
+    "codeIntro": "Masz włączoną weryfikację dwuetapową. Otwórz aplikację w telefonie i wpisz 6-cyfrowy kod Badulake.",
+    "codeWrong": "Ten kod jest nieprawidłowy. Wpisz ten, który aplikacja pokazuje teraz, i spróbuj ponownie.",
+    "codeLost": "Zgubiony telefon? Wyloguj się i napisz do nas na adres kontaktowy z noty prawnej."
   },
   "Badulake": {
     "newTitle": "Utwórz badulake",

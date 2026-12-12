@@ -157,7 +157,22 @@
     "pushActive": "Mae hysbysiadau ymlaen ar y ffôn hwn.",
     "pushDenied": "Dydy'r ffôn hwn ddim yn caniatáu hysbysiadau. Gelli di eu caniatáu yng ngosodiadau'r porwr.",
     "pushUnsupported": "Dydy'r porwr hwn ddim yn gallu derbyn hysbysiadau. Ar iPhone, ychwanega Badulake at y sgrin gartref yn gyntaf.",
-    "pushError": "Doedd dim modd troi'r hysbysiadau ymlaen. Rho gynnig arall arni."
+    "pushError": "Doedd dim modd troi'r hysbysiadau ymlaen. Rho gynnig arall arni.",
+    "twoStepTitle": "Dilysu dau gam",
+    "twoStepOff": "Dewisol: yn ogystal â'th gyfrinair, byddwn ni'n gofyn am god 6 digid o ap ar dy ffôn (Google Authenticator, Microsoft Authenticator neu un arall) pan fyddi di'n mewngofnodi.",
+    "twoStepStart": "Ei droi ymlaen",
+    "twoStepScan": "Agora'r ap ar dy ffôn, sgania'r cod QR hwn (neu teipia'r allwedd â llaw) a rho yma'r cod 6 digid mae'n ei ddangos i ti.",
+    "twoStepQrAlt": "Cod QR ar gyfer ap y ffôn",
+    "twoStepKey": "Allwedd",
+    "code": "Cod 6 digid",
+    "twoStepConfirm": "Cadarnhau",
+    "twoStepOn": "Ymlaen: pan fyddi di'n mewngofnodi, byddwn ni'n gofyn am y cod o ap y ffôn.",
+    "twoStepRemove": "Ei ddiffodd",
+    "twoStepRemoved": "Wedi'i ddiffodd: pan fyddi di'n mewngofnodi, dim ond dy gyfrinair fyddwn ni'n ei ofyn.",
+    "codeTitle": "Cod o ap y ffôn",
+    "codeIntro": "Mae dilysu dau gam ymlaen gen ti. Agora'r ap ar dy ffôn a rho'r cod 6 digid ar gyfer Badulake.",
+    "codeWrong": "Dydy'r cod yna ddim yn ddilys. Rho'r un mae'r ap yn ei ddangos nawr a rho gynnig arall arni.",
+    "codeLost": "Wedi colli dy ffôn? Allgofnoda ac ysgrifenna aton ni yn y cyfeiriad cyswllt yn yr hysbysiad cyfreithiol."
   },
   "Badulake": {
     "newTitle": "Creu badulake",

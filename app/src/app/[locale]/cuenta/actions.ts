@@ -3,7 +3,7 @@
 import { getTranslations } from "next-intl/server";
 import { redirect } from "@/i18n/navigation";
 import { languages, type Locale } from "@/i18n/languages";
-import { accountsOpen, createSupabase } from "@/lib/supabase/server";
+import { accountsOpen, createSupabase, needsCode } from "@/lib/supabase/server";
 import { tooManyAttempts } from "@/lib/rate-limit";
 import { siteOrigin } from "@/lib/site-origin";
 
@@ -18,6 +18,10 @@ export type SignInState = {
 };
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+export async function readLocaleOf(formData: FormData): Promise<Locale> {
+  return readLocale(formData);
+}
 
 function readLocale(formData: FormData): Locale {
   const requested = String(formData.get("locale") ?? "");
@@ -143,6 +147,12 @@ export async function signIn(_prev: SignInState, formData: FormData): Promise<Si
     if (error.code === "invalid_credentials") return { status: "error", errors: { credentials: true } };
     console.error("[entrar]", error.code, error.message);
     return { status: "error", errors: { generic: true } };
+  }
+
+  // Con la verificación en dos pasos activada, falta el código de la app del móvil (D-065).
+  if (await needsCode(supabase)) {
+    redirect({ href: "/entrar/codigo", locale });
+    return { status: "idle" };
   }
 
   // Lo primero que se quiere ver al entrar son los badulakes (docs/recorridos.md).

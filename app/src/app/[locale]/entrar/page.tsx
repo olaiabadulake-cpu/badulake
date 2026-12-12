@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { contentLang } from "@/i18n/content-lang";
 import { getLocale, getTranslations } from "next-intl/server";
 import { redirect } from "@/i18n/navigation";
-import { accountsOpen, ageIsPending } from "@/lib/supabase/server";
+import { accountsOpen, ageIsPending, codeIsPending } from "@/lib/supabase/server";
 import { GoogleButton } from "../google-button";
 import { SignInForm } from "./signin-form";
 
@@ -35,6 +35,8 @@ export default async function SignIn({ searchParams }: PageProps<"/[locale]/entr
 // Aviso según de dónde venga: ha salido, enlace caducado, correo verificado, necesita entrar o
 // no ha funcionado Google.
 async function Notice({ searchParams }: Pick<PageProps<"/[locale]/entrar">, "searchParams">) {
+  // Quien tiene la verificación en dos pasos y aún no ha escrito el código (D-065).
+  if (await codeIsPending()) redirect({ href: "/entrar/codigo", locale: await getLocale() });
   // Quien entró con Google y aún no ha confirmado su edad, a terminar ese paso (D-039).
   if (await ageIsPending()) redirect({ href: "/confirmar-edad", locale: await getLocale() });
   const { aviso } = await searchParams;

@@ -264,3 +264,69 @@ Script `supabase/cupo.sql`, ejecutado por Claude en Supabase el 19/11/2026.
   - **El último candado del cupo:** antes de guardar, se bloquea el badulake y se cuenta; si no hay plaza responde «lleno». A la lista de espera solo se entra si de verdad está lleno, y quien espera no se cuela.
   - **Lo que no puede depender de que alguien abra la app:** que la primera de la lista entre en la misma operación en que alguien se borra (también al borrar una cuenta), la cancelación automática cada 10 minutos y el borrado de datos caducados. Usan los mismos números que `reglas.ts`; una prueba avisa si alguien cambia uno y no el otro.
 - **Comprobado** con una prueba que se salta la app y escribe directamente (`app/e2e/candado.spec.ts`) y con la prueba de carga de 120 personas a la vez ([carga.md](carga.md)).
+
+## 21. Puntos de seguridad que faltaban (Tarea 8.5, D-065, 12/12/2026)
+
+Al repasar otra vez las grabaciones, la conversación maestra encontró cinco puntos de Ruth del Campo, Laura Lacarra y Matías que no estaban en la lista. Esto es lo que se hizo con cada uno.
+
+### 21.1 Verificación en dos pasos para las usuarias: hecha
+
+- **Opcional**, en «Mi cuenta → Verificación en dos pasos». Además de la contraseña (o de Google), se pide un código de 6 cifras de una app del móvil (Google Authenticator, Microsoft Authenticator…). Se activa escaneando un código QR o escribiendo la clave, y se quita con un botón. Textos en las 44 lenguas.
+- **Gratis:** Supabase la incluye en el plan que usamos (TOTP, ya encendido en los dos proyectos). Por SMS sería de pago (plan Pro) y no hace falta.
+- **Al entrar** con contraseña o con Google, quien la tiene activada va a `/entrar/codigo`. Hasta que escribe el código, para la web es como si no hubiera entrado (`getCurrentUser()` devuelve nada; `needsCode()` pregunta al servidor de cuentas, porque la sesión de las cookies no trae la lista).
+- **Aunque alguien se salte la web** con la contraseña robada y llame a la base de datos directamente, no ve ni hace nada: antes de **cada** petición a la base de datos se comprueba que la sesión ha hecho todos los pasos que tiene activados (`supabase/dos-pasos.sql`: `dos_pasos_ok()` y `antes_de_cada_peticion()`, puesta como «pre-request» del servidor de la API). Cubre todas las tablas y todas las funciones a la vez, también borrar la cuenta. Quien no la tiene activada no nota nada; las visitas sin cuenta tampoco.
+- **Límite de intentos** del código: 10 cada 15 minutos por conexión (un código de 6 cifras no se puede adivinar probando).
+- **Si se pierde el móvil:** de momento no hay códigos de recuperación (en Supabase aún son experimentales). La persona sale y escribe al correo de contacto; el equipo puede quitarle la verificación desde Supabase (Authentication → Users → la cuenta → quitar el factor) después de comprobar que es ella.
+- **Comprobado** con `app/e2e/dos-pasos.spec.ts` (copia, cuenta inventada): activarla, código equivocado rechazado, volver a entrar pide el código, sin él no se llega a «Mi cuenta» ni a crear un badulake, **la base de datos rechaza leer el perfil y borrar la cuenta con solo la contraseña** (error 42501), con el código sí, y quitarla vuelve a pedir solo la contraseña. SQL ejecutado primero en la copia y, con todas las pruebas bien (23), en la real (comprobado: el ajuste `pgrst.db_pre_request` está puesto y las dos funciones existen; la web real responde bien).
+
+### 21.2 Datos sensibles y cifrado: se justifica, no se cifra aparte (de momento)
+
+**Qué datos son sensibles en Badulake:** la **dirección exacta** de la casa (la más delicada: dice dónde vive alguien y cuándo hay gente), el correo, quién va a qué badulake y el texto de las denuncias. No se guarda la fecha de nacimiento ni la edad (D-018), ni teléfono, ni nombre real, ni fotos.
+
+**Lo que ya los protege:**
+1. **Cifrados siempre**, sin hacer nada: Supabase guarda toda la base de datos y sus copias **cifradas en el disco (AES-256)** y todo viaja **cifrado (TLS/HTTPS)**, entre la persona y la web y entre la web y la base de datos. Los datos están en Frankfurt (D-024).
+2. **Nadie los ve si no le toca** (reglas RLS revisadas, §1 y §19): la dirección exacta está en otra tabla (`badulakes_direccion`) que solo pueden leer quien organiza y las personas con plaza, nunca quien está en la lista de espera ni nadie más; nadie puede saber qué badulakes organiza otra persona.
+3. **Duran poco:** la dirección exacta **se borra sola un día después** del badulake, y al momento si se cancela (D-024, §20). Un robo de la base de datos solo encontraría las direcciones de los badulakes de los próximos días.
+4. **Las llaves no están en el navegador ni en el repositorio:** la sesión va en cookies que los scripts no pueden leer, y la web real no tiene la clave de administración de Supabase.
+
+**Por qué no se cifran además las direcciones una a una (cifrado «de columna»):** la clave tendría que estar en el mismo sitio que las usa (el servidor de la web, en Vercel), así que solo protegería si alguien se llevara la base de datos **sin** la web. Ese caso ya lo cubren el cifrado del disco y el borrado al día siguiente. A cambio, añade un riesgo serio: si la clave se pierde, se pierden todas las direcciones, y hay que guardarla y cambiarla con cuidado. La herramienta de Supabase para esto (cifrado transparente de columnas, `pgsodium`) está en desuso.
+
+**Propuesta para más adelante:** si la Asesoría o la evaluación de impacto lo piden, cifrar la dirección en el servidor de la web (AES-GCM, clave solo en Vercel) antes de guardarla. Es alrededor de un día de trabajo y no cambia nada para las usuarias.
+
+### 21.3 Copias de seguridad: necesitan el plan de pago (pendiente para OlaIA y Adrián)
+
+- **Hoy no hay copias de los datos:** el plan gratuito de Supabase **no incluye copias de seguridad** (comprobado en Database → Backups de los dos proyectos: «Free Plan does not include project backups»). Lo único recuperable es la **estructura**: todo el SQL está en el repositorio y `supabase/pruebas/juntar-esquema.sh` la vuelve a montar (así se hizo la copia de pruebas).
+- **Qué haría falta:** el **plan Pro de Supabase** en el proyecto real (25 $ al mes; copia diaria guardada 7 días y restaurar con un botón; la recuperación a un minuto concreto es un extra de pago). La copia de pruebas puede seguir en el gratuito.
+- **Prueba de recuperación:** en cuanto haya copias, restaurar la de un día en un proyecto nuevo («Restore to new project») y comprobar que están las tablas y los recuentos; se apuntará aquí. Sin copias no se puede hacer.
+- **Ojo con la privacidad:** las copias guardan 7 días datos que ya se habían borrado (direcciones, cuentas borradas). Hay que decirlo en `/privacidad` cuando se contraten.
+
+### 21.4 Contraseñas que no se adivinan probando y muchos bots a la vez
+
+- **Ya había:** contraseña mínima de 8 en la real (la copia sigue en 6, pendiente para OlaIA), límite propio de intentos (D-023: 10 entradas cada 15 minutos por conexión y por correo; 5 registros y 5 apuntes a la lista de espera por hora y conexión) y el límite de Supabase.
+- **Contraseñas filtradas** («Prevent use of leaked passwords», que rechaza las que ya han salido en robos de otras webs): **solo en el plan Pro** de Supabase (comprobado). Entra con la misma decisión que las copias (21.3).
+- **Muchos bots a la vez (Matías):**
+  - **Crear cuentas:** cada cuenta necesita confirmar el correo, y Supabase no manda más de **100 correos por hora**: aunque mil bots lo intenten, no salen más de 100 cuentas por hora, y sin confirmar no pueden hacer nada.
+  - **Entrar:** el límite propio cuenta por conexión y por correo, así que probar contraseñas de una cuenta desde muchas conexiones también se para en 10 cada 15 minutos.
+  - **Lista de espera:** el límite es por conexión y se guarda en la memoria de cada servidor; muchos bots desde muchas conexiones distintas **sí** podrían llenarla de correos falsos. La solución gratuita es un CAPTCHA invisible (Cloudflare Turnstile, que Supabase ya admite), pero necesita **crear una cuenta en Cloudflare** (pendiente para OlaIA, si se quiere). La lista de espera de la web real está cerrada hasta el lanzamiento.
+- **Hallazgo importante para el lanzamiento:** la web llama a Supabase desde su servidor, así que Supabase ve **la misma conexión para todo el mundo** y su límite «30 entradas o registros cada 5 minutos por conexión» es, en la práctica, **para toda la web**. Con un pico de gente (un programa de televisión), la persona número 31 en 5 minutos no podría entrar. **Antes de abrir las cuentas** hay que subirlo (Authentication → Rate Limits → «sign-ups and sign-ins», por ejemplo a 300) en el proyecto real; el límite propio de la web sigue protegiendo cada cuenta. También el correo: Resend gratis manda **100 correos al día**, que se quedan cortos el día del lanzamiento (plan Pro de Resend, 20 $ al mes, 50.000 al mes). Las dos cosas, pendientes para OlaIA (y Adrián, por el coste).
+
+### 21.5 Correos falsos en nombre de Badulake (SPF, DKIM y DMARC)
+
+Comprobado el 12/12/2026 en los servidores de nombres de `badulake.app` (Azure DNS):
+
+| Registro | Qué hace | Estado |
+|---|---|---|
+| DKIM (`resend._domainkey`) | Firma los correos de Resend: demuestra que salen de Badulake | Bien |
+| SPF de `send.badulake.app` | Dice qué servidores mandan los correos de Resend | Bien |
+| SPF de `badulake.app` | Diría que nadie manda correo con la dirección principal | **No existe** |
+| DMARC (`_dmarc`) | Qué hacer con un correo que dice ser de Badulake y no lo es | **`p=none`: solo mira, no rechaza nada** |
+
+Con `p=none`, cualquiera puede mandar correos que digan ser de `@badulake.app` y los buzones no los rechazan. Como **solo Resend** manda correo de Badulake y está bien firmado, se puede pasar a rechazar los falsos sin riesgo. Petición preparada para Sistemas a través de Iñako (borrador de Gmail, **sin enviar**):
+- `badulake.app` TXT → `v=spf1 -all`
+- `_dmarc.badulake.app` TXT → `v=DMARC1; p=reject; adkim=r; aspf=r;` (en lugar del actual)
+
+Después: comprobar con `dig` y mandar un correo de prueba desde la copia («He olvidado la contraseña») para ver que sigue llegando a la bandeja de entrada.
+
+### 21.6 Revisar la seguridad en cada cambio
+
+Regla pedida para `app/AGENTS.md`: «Cada cambio se revisa también por seguridad: quién puede ver o escribir cada dato (RLS y funciones), qué datos personales entran o salen, claves fuera del código y del navegador, y una prueba automática para cada regla de seguridad nueva». Este chat no tiene permiso para modificar `AGENTS.md` (el control de permisos lo bloqueó), así que queda **pendiente para OlaIA**: pegar esa frase en la lista de reglas de `app/AGENTS.md`. Mientras tanto, cada cambio de esta tanda se revisó así y su prueba está en `app/e2e/`.

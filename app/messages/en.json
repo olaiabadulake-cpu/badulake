@@ -157,7 +157,22 @@
     "pushActive": "Notifications are on for this phone.",
     "pushDenied": "This phone doesn't allow notifications. You can allow them in your browser settings.",
     "pushUnsupported": "This browser can't receive notifications. On iPhone, add Badulake to your home screen first.",
-    "pushError": "Notifications couldn't be turned on. Please try again."
+    "pushError": "Notifications couldn't be turned on. Please try again.",
+    "twoStepTitle": "Two-step verification",
+    "twoStepOff": "Optional: as well as your password, we'll ask for a 6-digit code from a phone app (Google Authenticator, Microsoft Authenticator or another) when you sign in.",
+    "twoStepStart": "Turn it on",
+    "twoStepScan": "Open the app on your phone, scan this QR code (or type the key by hand) and enter the 6-digit code it shows you here.",
+    "twoStepQrAlt": "QR code for the phone app",
+    "twoStepKey": "Key",
+    "code": "6-digit code",
+    "twoStepConfirm": "Confirm",
+    "twoStepOn": "On: when you sign in, we'll ask for the code from your phone app.",
+    "twoStepRemove": "Turn it off",
+    "twoStepRemoved": "Off: when you sign in, we'll only ask for your password.",
+    "codeTitle": "Code from your phone app",
+    "codeIntro": "You have two-step verification on. Open the app on your phone and enter the 6-digit code for Badulake.",
+    "codeWrong": "That code isn't valid. Enter the one the app shows right now and try again.",
+    "codeLost": "Lost your phone? Sign out and write to us at the contact address in the legal notice."
   },
   "Badulake": {
     "newTitle": "Create a badulake",

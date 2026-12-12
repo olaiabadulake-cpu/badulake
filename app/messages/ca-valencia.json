@@ -157,7 +157,22 @@
     "pushActive": "Els avisos estan activats en este mòbil.",
     "pushDenied": "Este mòbil no deixa enviar avisos. Ho pots permetre en la configuració del navegador.",
     "pushUnsupported": "Este navegador no pot rebre avisos. En l'iPhone, afig abans Badulake a la pantalla d'inici.",
-    "pushError": "No s'han pogut activar els avisos. Torna-ho a intentar."
+    "pushError": "No s'han pogut activar els avisos. Torna-ho a intentar.",
+    "twoStepTitle": "Verificació en dos passos",
+    "twoStepOff": "Opcional: a més de la contrasenya, en entrar et demanarem un codi de 6 xifres d'una app del mòbil (Google Authenticator, Microsoft Authenticator o una altra).",
+    "twoStepStart": "Activar-la",
+    "twoStepScan": "Obri l'app del mòbil, escaneja este codi QR (o escriu la clau a mà) i escriu ací el codi de 6 xifres que et mostra.",
+    "twoStepQrAlt": "Codi QR per a l'app del mòbil",
+    "twoStepKey": "Clau",
+    "code": "Codi de 6 xifres",
+    "twoStepConfirm": "Confirmar",
+    "twoStepOn": "Activada: en entrar et demanarem el codi de l'app del mòbil.",
+    "twoStepRemove": "Llevar-la",
+    "twoStepRemoved": "Llevada: en entrar només et demanarem la contrasenya.",
+    "codeTitle": "Codi de l'app del mòbil",
+    "codeIntro": "Tens activada la verificació en dos passos. Obri l'app del mòbil i escriu el codi de 6 xifres de Badulake.",
+    "codeWrong": "Eixe codi no és vàlid. Escriu el que veus ara en l'app i torna-ho a provar.",
+    "codeLost": "Has perdut el mòbil? Ix i escriu-nos al correu de contacte de l'avís legal."
   },
   "Badulake": {
     "newTitle": "Crear un badulake",

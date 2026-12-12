@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { languages } from "@/i18n/languages";
-import { accountsOpen, createSupabase } from "@/lib/supabase/server";
+import { accountsOpen, createSupabase, needsCode } from "@/lib/supabase/server";
 
 // Vuelta de Google (Tarea 4.1, D-039). Con el `code` se abre la sesión. Si la cuenta es nueva,
 // todavía no ha confirmado los 18 años: se la manda a /confirmar-edad antes de nada.
@@ -25,6 +25,9 @@ export async function GET(request: NextRequest) {
     console.error("[google-vuelta]", error.code, error.message);
     return to("/entrar?aviso=google");
   }
+
+  // Con la verificación en dos pasos activada, primero el código de la app del móvil (D-065).
+  if (await needsCode(supabase)) return to("/entrar/codigo");
 
   const { data: pending } = await supabase.rpc("edad_pendiente");
   return to(pending === true ? "/confirmar-edad" : "/badulakes");

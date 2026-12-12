@@ -157,7 +157,22 @@
     "pushActive": "Dieđáhusat leat doaimmas dán telefovnnas.",
     "pushDenied": "Dát telefovdna ii suova dieđáhusaid. Sáhtát daid suovvat neahttalohkki heivehusain.",
     "pushUnsupported": "Dát neahttalohkki ii sáhte vuostáiváldit dieđáhusaid. iPhones lasit vuos Badulake álgošearbmii.",
-    "pushError": "Dieđáhusaid ii sáhttán doaimmahit. Geahččal ođđasit."
+    "pushError": "Dieđáhusaid ii sáhttán doaimmahit. Geahččal ođđasit.",
+    "twoStepTitle": "Guovttelávkkat duođaštus",
+    "twoStepOff": "Eaktodáhtolaš: beassansáni lassin mii jearrat 6-loguin koda telefovnna ápps (Google Authenticator, Microsoft Authenticator dahje eará) go čálát sisa.",
+    "twoStepStart": "Atte vejolašvuođa",
+    "twoStepScan": "Raba ápps telefovnnastat, skánne dán QR-koda (dahje čális čoavdaga gieđain) ja čális dása 6-loguin koda maid ápps čájeha.",
+    "twoStepQrAlt": "QR-kodat telefovnna ápps várás",
+    "twoStepKey": "Čoavdda",
+    "code": "6-loguin kodat",
+    "twoStepConfirm": "Duođaš",
+    "twoStepOn": "Doaimmas: go čálát sisa, mii jearrat koda telefovnna ápps.",
+    "twoStepRemove": "Jaddat",
+    "twoStepRemoved": "Jaddaduvvon: go čálát sisa, mii jearrat dušše beassansáni.",
+    "codeTitle": "Kodat telefovnna ápps",
+    "codeIntro": "Dus lea guovttelávkkat duođaštus doaimmas. Raba ápps telefovnnastat ja čális Badulake 6-loguin koda.",
+    "codeWrong": "Dát kodat ii gusto. Čális dan maid ápps dál čájeha ja geahččal ođđasit.",
+    "codeLost": "Leatgo massán telefovnna? Čálit olggos ja čális midjiide juridihkalaš dieđuid oktavuođačujuhussii."
   },
   "Badulake": {
     "newTitle": "Ráhkat badulake",

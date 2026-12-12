@@ -672,3 +672,14 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - **Botones que no responden:** los botones que envían algo (apuntarme, lista de espera, me borro, publicar, cancelar, denunciar, quiero organizar, salir) cambian en el acto a «Enviando…» y no se pueden pulsar dos veces, aunque la red vaya lenta. Nada que parezca un botón deja de serlo, y ningún enlace lleva a una página que no existe.
   - **Para qué la cuenta:** «Crear cuenta» dice ahora para qué sirve: apuntarse a un badulake y ver su dirección exacta (44 lenguas).
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-065 · Seguridad que faltaba: verificación en dos pasos para las usuarias, datos sensibles, copias, contraseñas y correos falsos
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 8.5; puntos de Ruth del Campo, Laura Lacarra y Matías que la conversación maestra encontró al repasar las grabaciones). Detalle en [seguridad.md §21](seguridad.md):
+  - **Verificación en dos pasos, opcional y gratis** (código de 6 cifras de una app del móvil). La base de datos rechaza cualquier petición de una sesión a la que le falta el código, aunque alguien se salte la web (`supabase/dos-pasos.sql`). Prueba `app/e2e/dos-pasos.spec.ts`. Ejecutado en la copia y después en la real.
+  - **Datos sensibles:** no se cifran aparte. Ya van cifrados en disco y por la red, solo los ve quien le toca y la dirección exacta se borra al día siguiente. Cifrarlos uno a uno no protege mucho más y arriesga perderlos. Queda como propuesta si la Asesoría lo pide.
+  - **Copias de seguridad y contraseñas filtradas:** solo con el plan Pro de Supabase (25 $ al mes). **Pendiente de OlaIA y Adrián.** La prueba de recuperación se hará en cuanto haya copias.
+  - **Antes de abrir las cuentas:** subir en Supabase el límite de entradas y registros (hoy, en la práctica, 30 cada 5 minutos para toda la web) y revisar el límite de Resend (100 correos al día). Pendiente de OlaIA.
+  - **Correos falsos:** DKIM y SPF de Resend bien. Falta rechazar los falsos (SPF `-all` en `badulake.app` y DMARC `p=reject`). Petición preparada para Sistemas a través de Iñako, sin enviar.
+  - **Regla de revisar la seguridad en cada cambio** para `app/AGENTS.md`: redactada; la pega OlaIA (este chat no tiene permiso para tocar ese archivo).
+- **Propusieron:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

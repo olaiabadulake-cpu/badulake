@@ -157,7 +157,22 @@
     "pushActive": "Njoftimet janë aktive në këtë telefon.",
     "pushDenied": "Ky telefon nuk lejon njoftime. Mund t'i lejoni te cilësimet e shfletuesit.",
     "pushUnsupported": "Ky shfletues nuk mund të marrë njoftime. Në iPhone, shtoni më parë Badulake në ekranin bazë.",
-    "pushError": "Njoftimet nuk u aktivizuan dot. Provoni sërish."
+    "pushError": "Njoftimet nuk u aktivizuan dot. Provoni sërish.",
+    "twoStepTitle": "Verifikim me dy hapa",
+    "twoStepOff": "Opsionale: përveç fjalëkalimit, kur hyni do t'ju kërkojmë një kod me 6 shifra nga një aplikacion i telefonit (Google Authenticator, Microsoft Authenticator ose tjetër).",
+    "twoStepStart": "Aktivizoje",
+    "twoStepScan": "Hapni aplikacionin në telefon, skanoni këtë kod QR (ose shkruani çelësin me dorë) dhe shkruani këtu kodin me 6 shifra që ju tregon.",
+    "twoStepQrAlt": "Kod QR për aplikacionin e telefonit",
+    "twoStepKey": "Çelësi",
+    "code": "Kodi me 6 shifra",
+    "twoStepConfirm": "Konfirmo",
+    "twoStepOn": "Aktiv: kur hyni, do t'ju kërkojmë kodin nga aplikacioni i telefonit.",
+    "twoStepRemove": "Çaktivizoje",
+    "twoStepRemoved": "Joaktiv: kur hyni, do t'ju kërkojmë vetëm fjalëkalimin.",
+    "codeTitle": "Kodi nga aplikacioni i telefonit",
+    "codeIntro": "Keni aktivizuar verifikimin me dy hapa. Hapni aplikacionin në telefon dhe shkruani kodin me 6 shifra të Badulake.",
+    "codeWrong": "Ky kod nuk vlen. Shkruani atë që tregon tani aplikacioni dhe provoni përsëri.",
+    "codeLost": "Keni humbur telefonin? Dilni dhe na shkruani në adresën e kontaktit te njoftimi ligjor."
   },
   "Badulake": {
     "newTitle": "Krijoni një badulake",

@@ -157,7 +157,22 @@
     "pushActive": "Upozornění jsou v tomto telefonu zapnutá.",
     "pushDenied": "Tento telefon upozornění nepovoluje. Můžeš je povolit v nastavení prohlížeče.",
     "pushUnsupported": "Tento prohlížeč neumí přijímat upozornění. Na iPhonu si nejdřív přidej Badulake na plochu.",
-    "pushError": "Upozornění se nepodařilo zapnout. Zkus to znovu."
+    "pushError": "Upozornění se nepodařilo zapnout. Zkus to znovu.",
+    "twoStepTitle": "Dvoufázové ověření",
+    "twoStepOff": "Volitelné: kromě hesla se tě při přihlášení zeptáme na šestimístný kód z aplikace v mobilu (Google Authenticator, Microsoft Authenticator nebo jiné).",
+    "twoStepStart": "Zapnout",
+    "twoStepScan": "Otevři aplikaci v mobilu, naskenuj tento QR kód (nebo klíč opiš ručně) a napiš sem šestimístný kód, který ti ukáže.",
+    "twoStepQrAlt": "QR kód pro aplikaci v mobilu",
+    "twoStepKey": "Klíč",
+    "code": "Šestimístný kód",
+    "twoStepConfirm": "Potvrdit",
+    "twoStepOn": "Zapnuto: při přihlášení se tě zeptáme na kód z aplikace v mobilu.",
+    "twoStepRemove": "Vypnout",
+    "twoStepRemoved": "Vypnuto: při přihlášení se tě zeptáme jen na heslo.",
+    "codeTitle": "Kód z aplikace v mobilu",
+    "codeIntro": "Máš zapnuté dvoufázové ověření. Otevři aplikaci v mobilu a napiš šestimístný kód pro Badulake.",
+    "codeWrong": "Tento kód neplatí. Napiš ten, který aplikace ukazuje teď, a zkus to znovu.",
+    "codeLost": "Ztratil se ti mobil? Odhlas se a napiš nám na kontaktní adresu v právních informacích."
   },
   "Badulake": {
     "newTitle": "Vytvořit badulake",

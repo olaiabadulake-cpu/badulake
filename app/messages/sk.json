@@ -157,7 +157,22 @@
     "pushActive": "Upozornenia sú v tomto telefóne zapnuté.",
     "pushDenied": "Tento telefón upozornenia nepovoľuje. Môžeš ich povoliť v nastaveniach prehliadača.",
     "pushUnsupported": "Tento prehliadač nevie prijímať upozornenia. Na iPhone si najprv pridaj Badulake na plochu.",
-    "pushError": "Upozornenia sa nepodarilo zapnúť. Skús to znova."
+    "pushError": "Upozornenia sa nepodarilo zapnúť. Skús to znova.",
+    "twoStepTitle": "Dvojstupňové overenie",
+    "twoStepOff": "Voliteľné: okrem hesla sa ťa pri prihlásení opýtame na šesťmiestny kód z aplikácie v mobile (Google Authenticator, Microsoft Authenticator alebo inej).",
+    "twoStepStart": "Zapnúť",
+    "twoStepScan": "Otvor aplikáciu v mobile, naskenuj tento QR kód (alebo kľúč odpíš ručne) a napíš sem šesťmiestny kód, ktorý ti ukáže.",
+    "twoStepQrAlt": "QR kód pre aplikáciu v mobile",
+    "twoStepKey": "Kľúč",
+    "code": "Šesťmiestny kód",
+    "twoStepConfirm": "Potvrdiť",
+    "twoStepOn": "Zapnuté: pri prihlásení sa ťa opýtame na kód z aplikácie v mobile.",
+    "twoStepRemove": "Vypnúť",
+    "twoStepRemoved": "Vypnuté: pri prihlásení sa ťa opýtame len na heslo.",
+    "codeTitle": "Kód z aplikácie v mobile",
+    "codeIntro": "Máš zapnuté dvojstupňové overenie. Otvor aplikáciu v mobile a napíš šesťmiestny kód pre Badulake.",
+    "codeWrong": "Tento kód neplatí. Napíš ten, ktorý aplikácia ukazuje teraz, a skús to znova.",
+    "codeLost": "Stratil sa ti mobil? Odhlás sa a napíš nám na kontaktnú adresu v právnych informáciách."
   },
   "Badulake": {
     "newTitle": "Vytvoriť badulake",

@@ -204,7 +204,22 @@
     "pushActive": "Los avisos están activados en este móvil.",
     "pushDenied": "Este móvil no deja enviar avisos. Puedes permitirlo en los ajustes del navegador.",
     "pushUnsupported": "Este navegador no puede recibir avisos. En iPhone, añade antes Badulake a la pantalla de inicio.",
-    "pushError": "No se han podido activar los avisos. Inténtalo de nuevo."
+    "pushError": "No se han podido activar los avisos. Inténtalo de nuevo.",
+    "twoStepTitle": "Verificación en dos pasos",
+    "twoStepOff": "Opcional: además de la contraseña, al entrar te pediremos un código de 6 cifras de una app del móvil (Google Authenticator, Microsoft Authenticator u otra).",
+    "twoStepStart": "Activarla",
+    "twoStepScan": "Abre la app del móvil, escanea este código QR (o escribe la clave a mano) y escribe aquí el código de 6 cifras que te enseña.",
+    "twoStepQrAlt": "Código QR para la app del móvil",
+    "twoStepKey": "Clave",
+    "code": "Código de 6 cifras",
+    "twoStepConfirm": "Confirmar",
+    "twoStepOn": "Activada: al entrar te pediremos el código de la app del móvil.",
+    "twoStepRemove": "Quitarla",
+    "twoStepRemoved": "Quitada: al entrar solo te pediremos la contraseña.",
+    "codeTitle": "Código de la app del móvil",
+    "codeIntro": "Tienes activada la verificación en dos pasos. Abre la app del móvil y escribe el código de 6 cifras de Badulake.",
+    "codeWrong": "Ese código no vale. Escribe el que se ve ahora en la app y vuelve a probar.",
+    "codeLost": "¿Has perdido el móvil? Sal y escríbenos al correo de contacto del aviso legal."
   },
   "Badulake": {
     "newTitle": "Crear un badulake",

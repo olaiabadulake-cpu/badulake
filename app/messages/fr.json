@@ -157,7 +157,22 @@
     "pushActive": "Les notifications sont activées sur ce téléphone.",
     "pushDenied": "Ce téléphone n'autorise pas les notifications. Vous pouvez les autoriser dans les réglages du navigateur.",
     "pushUnsupported": "Ce navigateur ne peut pas recevoir de notifications. Sur iPhone, ajoutez d'abord Badulake à l'écran d'accueil.",
-    "pushError": "Impossible d'activer les notifications. Réessayez."
+    "pushError": "Impossible d'activer les notifications. Réessayez.",
+    "twoStepTitle": "Validation en deux étapes",
+    "twoStepOff": "Facultatif : en plus du mot de passe, nous vous demanderons à la connexion un code à 6 chiffres d'une application mobile (Google Authenticator, Microsoft Authenticator ou une autre).",
+    "twoStepStart": "L'activer",
+    "twoStepScan": "Ouvrez l'application sur votre téléphone, scannez ce code QR (ou saisissez la clé à la main) et saisissez ici le code à 6 chiffres qu'elle affiche.",
+    "twoStepQrAlt": "Code QR pour l'application mobile",
+    "twoStepKey": "Clé",
+    "code": "Code à 6 chiffres",
+    "twoStepConfirm": "Confirmer",
+    "twoStepOn": "Activée : à la connexion, nous vous demanderons le code de l'application mobile.",
+    "twoStepRemove": "La désactiver",
+    "twoStepRemoved": "Désactivée : à la connexion, nous ne vous demanderons que le mot de passe.",
+    "codeTitle": "Code de l'application mobile",
+    "codeIntro": "Vous avez activé la validation en deux étapes. Ouvrez l'application sur votre téléphone et saisissez le code à 6 chiffres de Badulake.",
+    "codeWrong": "Ce code n'est pas valable. Saisissez celui qui s'affiche maintenant dans l'application et réessayez.",
+    "codeLost": "Vous avez perdu votre téléphone ? Déconnectez-vous et écrivez-nous à l'adresse de contact des mentions légales."
   },
   "Badulake": {
     "newTitle": "Créer un badulake",

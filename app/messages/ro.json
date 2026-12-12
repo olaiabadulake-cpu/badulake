@@ -157,7 +157,22 @@
     "pushActive": "Notificările sunt activate pe acest telefon.",
     "pushDenied": "Acest telefon nu permite notificări. Le poți permite din setările browserului.",
     "pushUnsupported": "Acest browser nu poate primi notificări. Pe iPhone, adaugă mai întâi Badulake pe ecranul principal.",
-    "pushError": "Notificările nu au putut fi activate. Încearcă din nou."
+    "pushError": "Notificările nu au putut fi activate. Încearcă din nou.",
+    "twoStepTitle": "Verificare în doi pași",
+    "twoStepOff": "Opțional: pe lângă parolă, la intrare îți vom cere un cod de 6 cifre dintr-o aplicație de pe telefon (Google Authenticator, Microsoft Authenticator sau alta).",
+    "twoStepStart": "Activeaz-o",
+    "twoStepScan": "Deschide aplicația de pe telefon, scanează acest cod QR (sau scrie cheia de mână) și scrie aici codul de 6 cifre pe care ți-l arată.",
+    "twoStepQrAlt": "Cod QR pentru aplicația de pe telefon",
+    "twoStepKey": "Cheie",
+    "code": "Cod de 6 cifre",
+    "twoStepConfirm": "Confirmă",
+    "twoStepOn": "Activată: la intrare îți vom cere codul din aplicația de pe telefon.",
+    "twoStepRemove": "Dezactiveaz-o",
+    "twoStepRemoved": "Dezactivată: la intrare îți vom cere doar parola.",
+    "codeTitle": "Codul din aplicația de pe telefon",
+    "codeIntro": "Ai activat verificarea în doi pași. Deschide aplicația de pe telefon și scrie codul de 6 cifre pentru Badulake.",
+    "codeWrong": "Codul nu este valabil. Scrie-l pe cel care apare acum în aplicație și încearcă din nou.",
+    "codeLost": "Ți-ai pierdut telefonul? Ieși și scrie-ne la adresa de contact din nota legală."
   },
   "Badulake": {
     "newTitle": "Creează un badulake",

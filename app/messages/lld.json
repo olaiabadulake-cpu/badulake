@@ -157,7 +157,22 @@
     "pushActive": "I avisc é atis sun chësc telefonin.",
     "pushDenied": "Chësc telefonin ne lascia nia mandé avisc. Te i pos permëte tles impostaziuns dl navigadù.",
     "pushUnsupported": "Chësc navigadù ne po nia ciafé avisc. Sun iPhone, injunta denant Badulake ala videata de partenza.",
-    "pushError": "Ne n'an nia podü ativé i avisc. Proa ciamó n iade."
+    "pushError": "Ne n'an nia podü ativé i avisc. Proa ciamó n iade.",
+    "twoStepTitle": "Verifica te dui passc",
+    "twoStepOff": "Facoltatif: dlongia la password te damanunse canche te vëgnes ite n codesc de 6 cifres da n'app dl telefonin (Google Authenticator, Microsoft Authenticator o n'autra).",
+    "twoStepStart": "La ativé",
+    "twoStepScan": "Giatà l'app sun telefonin, scanerëia chësc codesc QR (o scrí la tlé a man) y scrí ca le codesc de 6 cifres che ara te mostra.",
+    "twoStepQrAlt": "Codesc QR por l'app dl telefonin",
+    "twoStepKey": "Tlé",
+    "code": "Codesc de 6 cifres",
+    "twoStepConfirm": "Confermé",
+    "twoStepOn": "Ativa: canche te vëgnes ite te damanunse le codesc dl'app dl telefonin.",
+    "twoStepRemove": "La desativé",
+    "twoStepRemoved": "Desativa: canche te vëgnes ite te damanunse ma la password.",
+    "codeTitle": "Codesc dl'app dl telefonin",
+    "codeIntro": "T'as ativé la verifica te dui passc. Giatà l'app sun telefonin y scrí le codesc de 6 cifres de Badulake.",
+    "codeWrong": "Chësc codesc ne vá nia. Scrí chël che te vëighes śen tl'app y proa indô.",
+    "codeLost": "T'as pordü le telefonin? Va fora y scriine al indirizz de contat dl'avis legal."
   },
   "Badulake": {
     "newTitle": "Fá n badulake",

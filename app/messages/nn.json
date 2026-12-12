@@ -157,7 +157,22 @@
     "pushActive": "Varsel er slått på på denne mobilen.",
     "pushDenied": "Denne mobilen tillèt ikkje varsel. Du kan tillate dei i nettlesarinnstillingane.",
     "pushUnsupported": "Denne nettlesaren kan ikkje ta imot varsel. På iPhone legg du først Badulake til på Heim-skjermen.",
-    "pushError": "Varsla kunne ikkje slåast på. Prøv igjen."
+    "pushError": "Varsla kunne ikkje slåast på. Prøv igjen.",
+    "twoStepTitle": "Totrinnsstadfesting",
+    "twoStepOff": "Valfritt: I tillegg til passordet ber vi om ein kode på 6 siffer frå ein app på mobilen (Google Authenticator, Microsoft Authenticator eller ein annan) når du loggar inn.",
+    "twoStepStart": "Slå på",
+    "twoStepScan": "Opne appen på mobilen, skann denne QR-koden (eller skriv inn nøkkelen for hand) og skriv her koden på 6 siffer som han viser deg.",
+    "twoStepQrAlt": "QR-kode for appen på mobilen",
+    "twoStepKey": "Nøkkel",
+    "code": "Kode på 6 siffer",
+    "twoStepConfirm": "Stadfest",
+    "twoStepOn": "På: Når du loggar inn, ber vi om koden frå appen på mobilen.",
+    "twoStepRemove": "Slå av",
+    "twoStepRemoved": "Av: Når du loggar inn, ber vi berre om passordet.",
+    "codeTitle": "Kode frå appen på mobilen",
+    "codeIntro": "Du har slått på totrinnsstadfesting. Opne appen på mobilen og skriv koden på 6 siffer for Badulake.",
+    "codeWrong": "Den koden gjeld ikkje. Skriv den appen viser no, og prøv igjen.",
+    "codeLost": "Mista mobilen? Logg ut og skriv til oss på kontaktadressa i den juridiske informasjonen."
   },
   "Badulake": {
     "newTitle": "Opprett ein badulake",

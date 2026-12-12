@@ -2,6 +2,7 @@ import "server-only";
 import { cookies } from "next/headers";
 import { connection } from "next/server";
 import { createServerClient } from "@supabase/ssr";
+import type { User } from "@supabase/supabase-js";
 
 // Las claves vienen de variables de entorno (nunca del código ni NEXT_PUBLIC_*).
 const url = process.env.SUPABASE_URL;
@@ -42,6 +43,29 @@ export async function createSupabase() {
 
 export type CurrentUser = { id: string; email: string; language: string };
 
+type Supabase = Awaited<ReturnType<typeof createSupabase>>;
+
+// Verificación en dos pasos (Tarea 8.5, D-065): quien la tiene activada y ha entrado con la
+// contraseña (o con Google) aún no ha escrito el código de la app del móvil. Hasta entonces, para
+// la web es como si no hubiera entrado, y la base de datos tampoco le deja ver ni escribir nada.
+// Si tiene la verificación activada se pregunta al servidor de cuentas (getUser), porque la sesión
+// guardada en las cookies no trae esa lista; el nivel de la sesión sí sale de la propia sesión.
+export async function needsCode(supabase: Supabase, user?: User | null): Promise<boolean> {
+  const u = user === undefined ? (await supabase.auth.getUser()).data.user : user;
+  if (!u?.factors?.some((f) => f.status === "verified")) return false;
+  const { data } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
+  return data?.currentLevel !== "aal2";
+}
+
+// ¿Hay una sesión a la que le falta el código de la app del móvil? (/entrar la manda a /entrar/codigo)
+export async function codeIsPending(): Promise<boolean> {
+  if (!accountsOpen) return false;
+  const supabase = await createSupabase();
+  const { data } = await supabase.auth.getUser();
+  if (!data.user) return false;
+  return needsCode(supabase, data.user);
+}
+
 // Devuelve la persona que ha iniciado sesión (o null). getUser() pregunta a Supabase,
 // así que una sesión falsificada o cerrada no pasa.
 export async function getCurrentUser(): Promise<CurrentUser | null> {
@@ -49,6 +73,7 @@ export async function getCurrentUser(): Promise<CurrentUser | null> {
   const supabase = await createSupabase();
   const { data } = await supabase.auth.getUser();
   if (!data.user) return null;
+  if (await needsCode(supabase, data.user)) return null;
 
   // RLS: con esta sesión solo se puede leer la fila propia de `perfiles`.
   const { data: profile } = await supabase

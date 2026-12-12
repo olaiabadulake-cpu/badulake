@@ -188,7 +188,22 @@
     "pushActive": "Abisuak aktibatuta daude mugikor honetan.",
     "pushDenied": "Mugikor honek ez du abisurik bidaltzen uzten. Nabigatzailearen ezarpenetan baimendu dezakezu.",
     "pushUnsupported": "Nabigatzaile honek ezin du abisurik jaso. iPhonean, gehitu lehenago Badulake hasierako pantailara.",
-    "pushError": "Ezin izan dira abisuak aktibatu. Saiatu berriro."
+    "pushError": "Ezin izan dira abisuak aktibatu. Saiatu berriro.",
+    "twoStepTitle": "Bi urratseko egiaztapena",
+    "twoStepOff": "Aukerakoa: pasahitzaz gain, sartzean 6 zifrako kode bat eskatuko dizugu, mugikorreko aplikazio batekoa (Google Authenticator, Microsoft Authenticator edo beste bat).",
+    "twoStepStart": "Aktibatu",
+    "twoStepScan": "Ireki mugikorreko aplikazioa, eskaneatu QR kode hau (edo idatzi gakoa eskuz) eta idatzi hemen erakusten dizun 6 zifrako kodea.",
+    "twoStepQrAlt": "Mugikorreko aplikaziorako QR kodea",
+    "twoStepKey": "Gakoa",
+    "code": "6 zifrako kodea",
+    "twoStepConfirm": "Berretsi",
+    "twoStepOn": "Aktibatuta: sartzean mugikorreko aplikazioaren kodea eskatuko dizugu.",
+    "twoStepRemove": "Kendu",
+    "twoStepRemoved": "Kenduta: sartzean pasahitza bakarrik eskatuko dizugu.",
+    "codeTitle": "Mugikorreko aplikazioaren kodea",
+    "codeIntro": "Bi urratseko egiaztapena aktibatuta duzu. Ireki mugikorreko aplikazioa eta idatzi Badulakeren 6 zifrako kodea.",
+    "codeWrong": "Kode horrek ez du balio. Idatzi aplikazioan orain ikusten dena eta saiatu berriro.",
+    "codeLost": "Mugikorra galdu duzu? Irten eta idatzi lege-oharreko harremanetarako helbidera."
   },
   "Badulake": {
     "newTitle": "Badulake bat sortu",

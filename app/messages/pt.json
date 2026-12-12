@@ -157,7 +157,22 @@
     "pushActive": "Os avisos estão ativos neste telemóvel.",
     "pushDenied": "Este telemóvel não permite avisos. Podes permiti-los nas definições do navegador.",
     "pushUnsupported": "Este navegador não pode receber avisos. No iPhone, adiciona primeiro o Badulake ao ecrã principal.",
-    "pushError": "Não foi possível ativar os avisos. Tenta outra vez."
+    "pushError": "Não foi possível ativar os avisos. Tenta outra vez.",
+    "twoStepTitle": "Verificação em dois passos",
+    "twoStepOff": "Opcional: além da palavra-passe, ao entrar pedimos-te um código de 6 algarismos de uma app do telemóvel (Google Authenticator, Microsoft Authenticator ou outra).",
+    "twoStepStart": "Ativar",
+    "twoStepScan": "Abre a app do telemóvel, lê este código QR (ou escreve a chave à mão) e escreve aqui o código de 6 algarismos que ela te mostra.",
+    "twoStepQrAlt": "Código QR para a app do telemóvel",
+    "twoStepKey": "Chave",
+    "code": "Código de 6 algarismos",
+    "twoStepConfirm": "Confirmar",
+    "twoStepOn": "Ativada: ao entrar pedimos-te o código da app do telemóvel.",
+    "twoStepRemove": "Desativar",
+    "twoStepRemoved": "Desativada: ao entrar só te pedimos a palavra-passe.",
+    "codeTitle": "Código da app do telemóvel",
+    "codeIntro": "Tens a verificação em dois passos ativada. Abre a app do telemóvel e escreve o código de 6 algarismos do Badulake.",
+    "codeWrong": "Esse código não é válido. Escreve o que aparece agora na app e tenta de novo.",
+    "codeLost": "Perdeste o telemóvel? Sai e escreve-nos para o endereço de contacto do aviso legal."
   },
   "Badulake": {
     "newTitle": "Criar um badulake",

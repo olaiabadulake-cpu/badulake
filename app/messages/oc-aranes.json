@@ -157,7 +157,22 @@
     "pushActive": "Es avisi son activadi en aguest mobil.",
     "pushDenied": "Aguest mobil non dèishe enviar avisi. Ac pòs permeter ena configuracion deth navegador.",
     "pushUnsupported": "Aguest navegador non pòt recéber avisi. En iPhone, higa abans Badulake ara pantalha d'inici.",
-    "pushError": "Non s'an pogut activar es avisi. Torna-ac a ensajar."
+    "pushError": "Non s'an pogut activar es avisi. Torna-ac a ensajar.",
+    "twoStepTitle": "Verificacion en dus passi",
+    "twoStepOff": "Opcionau: a mès dera contrasenha, en entrar te demanaram un còdi de 6 chifres d'ua aplicacion deth mobil (Google Authenticator, Microsoft Authenticator o ua auta).",
+    "twoStepStart": "Activar-la",
+    "twoStepScan": "Daurís era aplicacion deth mobil, escaneja aguest còdi QR (o escriu era clau a man) e escriu aciu eth còdi de 6 chifres que te mòstre.",
+    "twoStepQrAlt": "Còdi QR entara aplicacion deth mobil",
+    "twoStepKey": "Clau",
+    "code": "Còdi de 6 chifres",
+    "twoStepConfirm": "Confirmar",
+    "twoStepOn": "Activada: en entrar te demanaram eth còdi dera aplicacion deth mobil.",
+    "twoStepRemove": "Treir-la",
+    "twoStepRemoved": "Treita: en entrar sonque te demanaram era contrasenha.",
+    "codeTitle": "Còdi dera aplicacion deth mobil",
+    "codeIntro": "As activada era verificacion en dus passi. Daurís era aplicacion deth mobil e escriu eth còdi de 6 chifres de Badulake.",
+    "codeWrong": "Aguest còdi non vau. Escriu eth que se ve ara ena aplicacion e torna a ensajar.",
+    "codeLost": "As perdut eth mobil? Ges e escriu-mos ath corrèu de contacte der avís legau."
   },
   "Badulake": {
     "newTitle": "Crear un badulake",

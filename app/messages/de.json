@@ -157,7 +157,22 @@
     "pushActive": "Die Benachrichtigungen sind auf diesem Handy eingeschaltet.",
     "pushDenied": "Dieses Handy lässt keine Benachrichtigungen zu. Du kannst sie in den Browser-Einstellungen erlauben.",
     "pushUnsupported": "Dieser Browser kann keine Benachrichtigungen empfangen. Auf dem iPhone füge Badulake zuerst zum Home-Bildschirm hinzu.",
-    "pushError": "Die Benachrichtigungen konnten nicht eingeschaltet werden. Versuch es noch einmal."
+    "pushError": "Die Benachrichtigungen konnten nicht eingeschaltet werden. Versuch es noch einmal.",
+    "twoStepTitle": "Bestätigung in zwei Schritten",
+    "twoStepOff": "Freiwillig: Zusätzlich zum Passwort fragen wir beim Anmelden nach einem 6-stelligen Code aus einer Handy-App (Google Authenticator, Microsoft Authenticator oder eine andere).",
+    "twoStepStart": "Einschalten",
+    "twoStepScan": "Öffne die App auf deinem Handy, scanne diesen QR-Code (oder tippe den Schlüssel ab) und gib hier den 6-stelligen Code ein, den sie dir zeigt.",
+    "twoStepQrAlt": "QR-Code für die Handy-App",
+    "twoStepKey": "Schlüssel",
+    "code": "6-stelliger Code",
+    "twoStepConfirm": "Bestätigen",
+    "twoStepOn": "Eingeschaltet: Beim Anmelden fragen wir nach dem Code aus der Handy-App.",
+    "twoStepRemove": "Ausschalten",
+    "twoStepRemoved": "Ausgeschaltet: Beim Anmelden fragen wir nur nach dem Passwort.",
+    "codeTitle": "Code aus der Handy-App",
+    "codeIntro": "Du hast die Bestätigung in zwei Schritten eingeschaltet. Öffne die App auf deinem Handy und gib den 6-stelligen Code für Badulake ein.",
+    "codeWrong": "Dieser Code gilt nicht. Gib den ein, den die App gerade zeigt, und versuche es noch einmal.",
+    "codeLost": "Handy verloren? Melde dich ab und schreib uns an die Kontaktadresse im Impressum."
   },
   "Badulake": {
     "newTitle": "Ein badulake erstellen",

@@ -157,7 +157,22 @@
     "pushActive": "D'Mitteilunge sìn uf dem Handy ìngschàlte.",
     "pushDenied": "Des Handy làsst keini Mitteilunge züe. Dü kànnsch si in de Iistellunge vum Browser erlàuwe.",
     "pushUnsupported": "Dr Browser kànn keini Mitteilunge empfànge. Uf em iPhone, füeg Badulake züerscht zum Startbildschirm àà.",
-    "pushError": "D'Mitteilunge hàn nit känne ìngschàlte wäre. Prowier's nochemol."
+    "pushError": "D'Mitteilunge hàn nit känne ìngschàlte wäre. Prowier's nochemol.",
+    "twoStepTitle": "Bstätigung ìn zwei Schrìtt",
+    "twoStepOff": "Frejwìllig: Àss Pàsswort frooge mr dìch bim Ïloge nooch eme 6-stellige Code üs ere Handy-App (Google Authenticator, Microsoft Authenticator oder e àndri).",
+    "twoStepStart": "Ïschàlte",
+    "twoStepScan": "Màch d'App uf dim Handy uf, scann dr QR-Code (oder tipp dr Schlìssel àb) ùn gìb do dr 6-stellig Code ï, wo sie dr zeigt.",
+    "twoStepQrAlt": "QR-Code fer d'Handy-App",
+    "twoStepKey": "Schlìssel",
+    "code": "6-stellige Code",
+    "twoStepConfirm": "Bstätige",
+    "twoStepOn": "Ïgschàltet: Bim Ïloge frooge mr nooch em Code üs dr Handy-App.",
+    "twoStepRemove": "Üsschàlte",
+    "twoStepRemoved": "Üsgschàltet: Bim Ïloge frooge mr nùmme nooch em Pàsswort.",
+    "codeTitle": "Code üs dr Handy-App",
+    "codeIntro": "Dü hesch d'Bstätigung ìn zwei Schrìtt ïgschàltet. Màch d'App uf dim Handy uf ùn gìb dr 6-stellig Code fer Badulake ï.",
+    "codeWrong": "Dàà Code gìlt nìt. Gìb dä ï, wo d'App jetz zeigt, ùn probier's nomol.",
+    "codeLost": "Handy verlore? Mäld dìch àb ùn schrïb ùns àn d'Kontàktàdress ìm Impressum."
   },
   "Badulake": {
     "newTitle": "E badulake àleje",

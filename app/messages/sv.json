@@ -157,7 +157,22 @@
     "pushActive": "Aviseringar är på i den här mobilen.",
     "pushDenied": "Den här mobilen tillåter inte aviseringar. Du kan tillåta dem i webbläsarens inställningar.",
     "pushUnsupported": "Den här webbläsaren kan inte ta emot aviseringar. På iPhone lägger du först till Badulake på hemskärmen.",
-    "pushError": "Aviseringarna kunde inte slås på. Försök igen."
+    "pushError": "Aviseringarna kunde inte slås på. Försök igen.",
+    "twoStepTitle": "Tvåstegsverifiering",
+    "twoStepOff": "Frivilligt: Utöver lösenordet ber vi om en kod med 6 siffror från en app i mobilen (Google Authenticator, Microsoft Authenticator eller någon annan) när du loggar in.",
+    "twoStepStart": "Slå på",
+    "twoStepScan": "Öppna appen i mobilen, skanna den här QR-koden (eller skriv in nyckeln för hand) och skriv här koden med 6 siffror som den visar.",
+    "twoStepQrAlt": "QR-kod för appen i mobilen",
+    "twoStepKey": "Nyckel",
+    "code": "Kod med 6 siffror",
+    "twoStepConfirm": "Bekräfta",
+    "twoStepOn": "På: När du loggar in ber vi om koden från appen i mobilen.",
+    "twoStepRemove": "Slå av",
+    "twoStepRemoved": "Av: När du loggar in ber vi bara om ditt lösenord.",
+    "codeTitle": "Kod från appen i mobilen",
+    "codeIntro": "Du har slagit på tvåstegsverifiering. Öppna appen i mobilen och skriv koden med 6 siffror för Badulake.",
+    "codeWrong": "Den koden gäller inte. Skriv den som appen visar just nu och försök igen.",
+    "codeLost": "Har du tappat bort mobilen? Logga ut och skriv till oss på kontaktadressen i den juridiska informationen."
   },
   "Badulake": {
     "newTitle": "Skapa en badulake",

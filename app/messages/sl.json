@@ -157,7 +157,22 @@
     "pushActive": "Obvestila so na tem telefonu vklopljena.",
     "pushDenied": "Ta telefon ne dovoli obvestil. Dovoliš jih lahko v nastavitvah brskalnika.",
     "pushUnsupported": "Ta brskalnik ne more prejemati obvestil. Na iPhonu najprej dodaj Badulake na začetni zaslon.",
-    "pushError": "Obvestil ni bilo mogoče vklopiti. Poskusi znova."
+    "pushError": "Obvestil ni bilo mogoče vklopiti. Poskusi znova.",
+    "twoStepTitle": "Preverjanje v dveh korakih",
+    "twoStepOff": "Neobvezno: poleg gesla te bomo ob prijavi vprašali za 6-mestno kodo iz aplikacije na telefonu (Google Authenticator, Microsoft Authenticator ali druge).",
+    "twoStepStart": "Vklopi",
+    "twoStepScan": "Odpri aplikacijo na telefonu, skeniraj to kodo QR (ali ključ vpiši ročno) in sem vpiši 6-mestno kodo, ki ti jo pokaže.",
+    "twoStepQrAlt": "Koda QR za aplikacijo na telefonu",
+    "twoStepKey": "Ključ",
+    "code": "6-mestna koda",
+    "twoStepConfirm": "Potrdi",
+    "twoStepOn": "Vklopljeno: ob prijavi te bomo vprašali za kodo iz aplikacije na telefonu.",
+    "twoStepRemove": "Izklopi",
+    "twoStepRemoved": "Izklopljeno: ob prijavi te bomo vprašali samo za geslo.",
+    "codeTitle": "Koda iz aplikacije na telefonu",
+    "codeIntro": "Imaš vklopljeno preverjanje v dveh korakih. Odpri aplikacijo na telefonu in vpiši 6-mestno kodo za Badulake.",
+    "codeWrong": "Ta koda ne velja. Vpiši tisto, ki jo aplikacija kaže zdaj, in poskusi znova.",
+    "codeLost": "Si izgubil telefon? Odjavi se in nam piši na kontaktni naslov v pravnem obvestilu."
   },
   "Badulake": {
     "newTitle": "Ustvari badulake",

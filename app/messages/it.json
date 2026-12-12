@@ -157,7 +157,22 @@
     "pushActive": "Gli avvisi sono attivi su questo telefono.",
     "pushDenied": "Questo telefono non permette gli avvisi. Puoi consentirli nelle impostazioni del browser.",
     "pushUnsupported": "Questo browser non può ricevere avvisi. Su iPhone, aggiungi prima Badulake alla schermata Home.",
-    "pushError": "Non è stato possibile attivare gli avvisi. Riprova."
+    "pushError": "Non è stato possibile attivare gli avvisi. Riprova.",
+    "twoStepTitle": "Verifica in due passaggi",
+    "twoStepOff": "Facoltativa: oltre alla password, all'accesso ti chiederemo un codice di 6 cifre da un'app del telefono (Google Authenticator, Microsoft Authenticator o un'altra).",
+    "twoStepStart": "Attivala",
+    "twoStepScan": "Apri l'app sul telefono, scansiona questo codice QR (o scrivi la chiave a mano) e scrivi qui il codice di 6 cifre che ti mostra.",
+    "twoStepQrAlt": "Codice QR per l'app del telefono",
+    "twoStepKey": "Chiave",
+    "code": "Codice di 6 cifre",
+    "twoStepConfirm": "Conferma",
+    "twoStepOn": "Attiva: all'accesso ti chiederemo il codice dell'app del telefono.",
+    "twoStepRemove": "Disattivala",
+    "twoStepRemoved": "Disattivata: all'accesso ti chiederemo solo la password.",
+    "codeTitle": "Codice dell'app del telefono",
+    "codeIntro": "Hai attivato la verifica in due passaggi. Apri l'app sul telefono e scrivi il codice di 6 cifre di Badulake.",
+    "codeWrong": "Questo codice non è valido. Scrivi quello che vedi adesso nell'app e riprova.",
+    "codeLost": "Hai perso il telefono? Esci e scrivici all'indirizzo di contatto delle note legali."
   },
   "Badulake": {
     "newTitle": "Crea un badulake",

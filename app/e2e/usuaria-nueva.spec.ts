@@ -28,6 +28,8 @@ async function primeraPantalla(page: Page) {
 
 test("la portada se entiende sin leer mucho: qué es, en una frase, y un solo botón", async ({ page }) => {
   await page.goto(`${BASE}/es`);
+  // El botón de arriba depende de si hay sesión: se espera a que la página termine de decidirlo.
+  await expect(page.locator("main .boton").getByText(t("Nav.signUp"))).toBeVisible();
   const { palabras, botones } = await primeraPantalla(page);
   expect(palabras, "demasiado texto en la primera pantalla").toBeLessThanOrEqual(30);
   expect(botones, "tiene que haber un solo botón principal a la vista").toHaveLength(1);

@@ -4,10 +4,11 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 import { redirect } from "@/i18n/navigation";
-import { accountsOpen, getCurrentUser } from "@/lib/supabase/server";
+import { accountsOpen, createSupabase, getCurrentUser } from "@/lib/supabase/server";
 import { signOut } from "./actions";
 import { Interest } from "./interest";
 import { ChangePassword, DeleteAccount } from "./security-forms";
+import { TwoStep } from "./dos-pasos";
 import { Avisos } from "./avisos";
 import { MisBadulakes } from "./mis-badulakes";
 import { PushAvisos } from "./push-avisos";
@@ -58,7 +59,15 @@ async function Account({ searchParams }: Pick<PageProps<"/[locale]/cuenta">, "se
       {vapidPublicKey && <PushAvisos publicKey={vapidPublicKey} />}
       <Interest />
       <ChangePassword />
+      <TwoStep on={await twoStepOn()} />
       <DeleteAccount />
     </>
   );
+}
+
+// ¿Tiene activada la verificación en dos pasos? (Tarea 8.5, D-065)
+async function twoStepOn(): Promise<boolean> {
+  const supabase = await createSupabase();
+  const { data } = await supabase.auth.mfa.listFactors();
+  return (data?.totp?.length ?? 0) > 0;
 }

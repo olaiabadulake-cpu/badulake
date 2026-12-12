@@ -157,7 +157,22 @@
     "pushActive": "Beskeder er slået til på denne mobil.",
     "pushDenied": "Denne mobil tillader ikke beskeder. Du kan tillade dem i browserens indstillinger.",
     "pushUnsupported": "Denne browser kan ikke modtage beskeder. På iPhone skal du først føje Badulake til hjemmeskærmen.",
-    "pushError": "Beskederne kunne ikke slås til. Prøv igen."
+    "pushError": "Beskederne kunne ikke slås til. Prøv igen.",
+    "twoStepTitle": "Totrinsbekræftelse",
+    "twoStepOff": "Valgfrit: Ud over adgangskoden beder vi om en kode på 6 cifre fra en app på din telefon (Google Authenticator, Microsoft Authenticator eller en anden), når du logger ind.",
+    "twoStepStart": "Slå den til",
+    "twoStepScan": "Åbn appen på din telefon, scan denne QR-kode (eller skriv nøglen ind i hånden), og skriv her koden på 6 cifre, som den viser dig.",
+    "twoStepQrAlt": "QR-kode til appen på telefonen",
+    "twoStepKey": "Nøgle",
+    "code": "Kode på 6 cifre",
+    "twoStepConfirm": "Bekræft",
+    "twoStepOn": "Slået til: Når du logger ind, beder vi om koden fra appen på din telefon.",
+    "twoStepRemove": "Slå den fra",
+    "twoStepRemoved": "Slået fra: Når du logger ind, beder vi kun om din adgangskode.",
+    "codeTitle": "Kode fra appen på din telefon",
+    "codeIntro": "Du har slået totrinsbekræftelse til. Åbn appen på din telefon, og skriv koden på 6 cifre til Badulake.",
+    "codeWrong": "Den kode gælder ikke. Skriv den, appen viser lige nu, og prøv igen.",
+    "codeLost": "Mistet din telefon? Log ud, og skriv til os på kontaktadressen i de juridiske oplysninger."
   },
   "Badulake": {
     "newTitle": "Opret en badulake",

@@ -157,7 +157,22 @@
     "pushActive": "Gweredekaet eo ar c'hemennoù war ar pellgomzer-mañ.",
     "pushDenied": "Ar pellgomzer-mañ ne ro ket an aotre da gas kemennoù. Gallout a rit e aotren e arventennoù ar merdeer.",
     "pushUnsupported": "Ar merdeer-mañ ne c'hell ket resev kemennoù. War iPhone, ouzhpennit Badulake d'ar skramm degemer da gentañ.",
-    "pushError": "N'eus ket bet gallet gweredekaat ar c'hemennoù. Klaskit en-dro."
+    "pushError": "N'eus ket bet gallet gweredekaat ar c'hemennoù. Klaskit en-dro.",
+    "twoStepTitle": "Gwiriañ e daou bazenn",
+    "twoStepOff": "Diret: ouzhpenn ar ger-tremen, e c'houlennimp ganeoc'h ur c'hod 6 sifr eus un arload pellgomz (Google Authenticator, Microsoft Authenticator pe unan all) pa gevreoc'h.",
+    "twoStepStart": "E weredekaat",
+    "twoStepScan": "Digorit an arload war ho pellgomzer, skanit ar c'hod QR-mañ (pe skrivit an alc'hwez gant an dorn) ha skrivit amañ ar c'hod 6 sifr a ziskouez deoc'h.",
+    "twoStepQrAlt": "Kod QR evit an arload pellgomz",
+    "twoStepKey": "Alc'hwez",
+    "code": "Kod 6 sifr",
+    "twoStepConfirm": "Kadarnaat",
+    "twoStepOn": "Gweredekaet: pa gevreoc'h e c'houlennimp ganeoc'h kod an arload pellgomz.",
+    "twoStepRemove": "E ziweredekaat",
+    "twoStepRemoved": "Diweredekaet: pa gevreoc'h ne c'houlennimp nemet ar ger-tremen.",
+    "codeTitle": "Kod an arload pellgomz",
+    "codeIntro": "Gweredekaet eo ar gwiriañ e daou bazenn ganeoc'h. Digorit an arload war ho pellgomzer ha skrivit kod 6 sifr Badulake.",
+    "codeWrong": "N'eo ket mat ar c'hod-se. Skrivit an hini a weler bremañ en arload hag esaeit en-dro.",
+    "codeLost": "Kollet eo ho pellgomzer? Digevreit ha skrivit deomp d'ar chomlec'h darempred en evezhiadennoù lezennel."
   },
   "Badulake": {
     "newTitle": "Krouiñ ur badulake",

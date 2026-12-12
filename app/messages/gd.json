@@ -157,7 +157,22 @@
     "pushActive": "Tha brathan air an fhòn seo.",
     "pushDenied": "Chan eil am fòn seo a' ceadachadh brathan. Faodaidh tu an ceadachadh ann an roghainnean a' bhrabhsair.",
     "pushUnsupported": "Chan urrainn dhan bhrabhsair seo brathan fhaighinn. Air iPhone, cuir Badulake ris an sgrìn-dachaigh an toiseach.",
-    "pushError": "Cha b' urrainn dhuinn na brathan a chur air. Feuch a-rithist."
+    "pushError": "Cha b' urrainn dhuinn na brathan a chur air. Feuch a-rithist.",
+    "twoStepTitle": "Dearbhadh dà-cheumach",
+    "twoStepOff": "Roghainneil: a bharrachd air an fhacal-fhaire, iarraidh sinn còd 6 àireamhan bho aplacaid air an fhòn agad (Google Authenticator, Microsoft Authenticator no tè eile) nuair a chlàraicheas tu a-steach.",
+    "twoStepStart": "Cuir air e",
+    "twoStepScan": "Fosgail an aplacaid air an fhòn agad, sganaich an còd QR seo (no sgrìobh an iuchair le làimh) agus cuir a-steach an seo an còd 6 àireamhan a sheallas i dhut.",
+    "twoStepQrAlt": "Còd QR airson aplacaid an fhòn",
+    "twoStepKey": "Iuchair",
+    "code": "Còd 6 àireamhan",
+    "twoStepConfirm": "Dearbh",
+    "twoStepOn": "Air: nuair a chlàraicheas tu a-steach, iarraidh sinn an còd bho aplacaid an fhòn.",
+    "twoStepRemove": "Cuir dheth e",
+    "twoStepRemoved": "Dheth: nuair a chlàraicheas tu a-steach, chan iarr sinn ach am facal-faire.",
+    "codeTitle": "Còd bho aplacaid an fhòn",
+    "codeIntro": "Tha dearbhadh dà-cheumach air agad. Fosgail an aplacaid air an fhòn agad agus cuir a-steach an còd 6 àireamhan airson Badulake.",
+    "codeWrong": "Chan eil an còd sin dligheach. Cuir a-steach am fear a tha san aplacaid an-dràsta agus feuch a-rithist.",
+    "codeLost": "Na chaill thu am fòn agad? Clàraich a-mach agus sgrìobh thugainn aig an t-seòladh conaltraidh sa bhrath laghail."
   },
   "Badulake": {
     "newTitle": "Cruthaich badulake",

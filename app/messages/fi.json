@@ -157,7 +157,22 @@
     "pushActive": "Ilmoitukset ovat käytössä tässä puhelimessa.",
     "pushDenied": "Tämä puhelin ei salli ilmoituksia. Voit sallia ne selaimen asetuksista.",
     "pushUnsupported": "Tämä selain ei voi vastaanottaa ilmoituksia. Lisää iPhonessa Badulake ensin kotivalikkoon.",
-    "pushError": "Ilmoituksia ei voitu ottaa käyttöön. Yritä uudelleen."
+    "pushError": "Ilmoituksia ei voitu ottaa käyttöön. Yritä uudelleen.",
+    "twoStepTitle": "Kaksivaiheinen tunnistus",
+    "twoStepOff": "Vapaaehtoinen: salasanan lisäksi kysymme kirjautuessasi 6-numeroisen koodin puhelimen sovelluksesta (Google Authenticator, Microsoft Authenticator tai jokin muu).",
+    "twoStepStart": "Ota käyttöön",
+    "twoStepScan": "Avaa sovellus puhelimessasi, skannaa tämä QR-koodi (tai kirjoita avain käsin) ja kirjoita tähän 6-numeroinen koodi, jonka sovellus näyttää.",
+    "twoStepQrAlt": "QR-koodi puhelimen sovellukselle",
+    "twoStepKey": "Avain",
+    "code": "6-numeroinen koodi",
+    "twoStepConfirm": "Vahvista",
+    "twoStepOn": "Käytössä: kirjautuessasi kysymme koodin puhelimen sovelluksesta.",
+    "twoStepRemove": "Poista käytöstä",
+    "twoStepRemoved": "Poistettu käytöstä: kirjautuessasi kysymme vain salasanan.",
+    "codeTitle": "Koodi puhelimen sovelluksesta",
+    "codeIntro": "Sinulla on kaksivaiheinen tunnistus käytössä. Avaa sovellus puhelimessasi ja kirjoita Badulaken 6-numeroinen koodi.",
+    "codeWrong": "Koodi ei kelpaa. Kirjoita se, jonka sovellus näyttää nyt, ja yritä uudelleen.",
+    "codeLost": "Hävisikö puhelimesi? Kirjaudu ulos ja kirjoita meille oikeudellisten tietojen yhteysosoitteeseen."
   },
   "Badulake": {
     "newTitle": "Luo badulake",

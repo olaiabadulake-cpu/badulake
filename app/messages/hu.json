@@ -157,7 +157,22 @@
     "pushActive": "Az értesítések be vannak kapcsolva ezen a telefonon.",
     "pushDenied": "Ez a telefon nem engedi az értesítéseket. A böngésző beállításaiban engedélyezheted.",
     "pushUnsupported": "Ez a böngésző nem tud értesítéseket fogadni. iPhone-on előbb tedd ki a Badulake-ot a kezdőképernyőre.",
-    "pushError": "Nem sikerült bekapcsolni az értesítéseket. Próbáld újra."
+    "pushError": "Nem sikerült bekapcsolni az értesítéseket. Próbáld újra.",
+    "twoStepTitle": "Kétlépcsős azonosítás",
+    "twoStepOff": "Nem kötelező: a jelszó mellett belépéskor kérünk egy 6 jegyű kódot egy telefonos alkalmazásból (Google Authenticator, Microsoft Authenticator vagy más).",
+    "twoStepStart": "Bekapcsolás",
+    "twoStepScan": "Nyisd meg az alkalmazást a telefonodon, olvasd be ezt a QR-kódot (vagy írd be kézzel a kulcsot), és írd ide a 6 jegyű kódot, amit mutat.",
+    "twoStepQrAlt": "QR-kód a telefonos alkalmazáshoz",
+    "twoStepKey": "Kulcs",
+    "code": "6 jegyű kód",
+    "twoStepConfirm": "Megerősítés",
+    "twoStepOn": "Bekapcsolva: belépéskor kérjük a kódot a telefonos alkalmazásból.",
+    "twoStepRemove": "Kikapcsolás",
+    "twoStepRemoved": "Kikapcsolva: belépéskor csak a jelszót kérjük.",
+    "codeTitle": "Kód a telefonos alkalmazásból",
+    "codeIntro": "Be van kapcsolva a kétlépcsős azonosítás. Nyisd meg az alkalmazást a telefonodon, és írd be a Badulake 6 jegyű kódját.",
+    "codeWrong": "Ez a kód nem jó. Írd be azt, amit az alkalmazás most mutat, és próbáld újra.",
+    "codeLost": "Elvesztetted a telefonodat? Lépj ki, és írj nekünk a jogi nyilatkozatban szereplő kapcsolattartási címre."
   },
   "Badulake": {
     "newTitle": "Badulake létrehozása",

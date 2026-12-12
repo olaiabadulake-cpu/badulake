@@ -157,7 +157,22 @@
     "pushActive": "L'avisi sò attivati nant'à stu telefuninu.",
     "pushDenied": "Stu telefuninu ùn lascia mandà avisi. U poi permette in i paràmetri di u navigatore.",
     "pushUnsupported": "Stu navigatore ùn pò riceve avisi. Nant'à iPhone, aghjunghje prima Badulake à u screnu d'accolta.",
-    "pushError": "Ùn s'hè pussutu attivà l'avisi. Prova torna."
+    "pushError": "Ùn s'hè pussutu attivà l'avisi. Prova torna.",
+    "twoStepTitle": "Verificazione in dui passi",
+    "twoStepOff": "Facultativu: in più di a parolla d'intesa, à l'entrata ti dumanderemu un codice di 6 cifre da un'appiecazione di u telefuninu (Google Authenticator, Microsoft Authenticator o un'altra).",
+    "twoStepStart": "Attivalla",
+    "twoStepScan": "Apri l'appiecazione di u telefuninu, scanneghja stu codice QR (o scrivi a chjave à manu) è scrivi quì u codice di 6 cifre ch'ella ti mostra.",
+    "twoStepQrAlt": "Codice QR per l'appiecazione di u telefuninu",
+    "twoStepKey": "Chjave",
+    "code": "Codice di 6 cifre",
+    "twoStepConfirm": "Cunfirmà",
+    "twoStepOn": "Attivata: à l'entrata ti dumanderemu u codice di l'appiecazione di u telefuninu.",
+    "twoStepRemove": "Toglila",
+    "twoStepRemoved": "Tolta: à l'entrata ti dumanderemu solu a parolla d'intesa.",
+    "codeTitle": "Codice di l'appiecazione di u telefuninu",
+    "codeIntro": "Hai attivatu a verificazione in dui passi. Apri l'appiecazione di u telefuninu è scrivi u codice di 6 cifre di Badulake.",
+    "codeWrong": "Stu codice ùn vale micca. Scrivi quellu chì si vede avà in l'appiecazione è torna à pruvà.",
+    "codeLost": "Hai persu u telefuninu? Esci è scrivici à l'indirizzu di cuntattu di l'avisu legale."
   },
   "Badulake": {
     "newTitle": "Creà un badulake",

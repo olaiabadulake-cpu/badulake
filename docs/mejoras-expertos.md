@@ -19,12 +19,36 @@ La conversación maestra repartió cada mejora en una subtarea, siguiendo la num
 | 9 | **19.1 Lógica al código** | Pasar al código de la app la lógica de cupo, lista de espera, fechas, inscripciones y cancelaciones. En la base de datos quedan las reglas de seguridad y un último candado para el cupo (la prueba de 120 personas a la vez) | Rafa, Javi | Opus 5.5 · high | Las pruebas de la 22.1 tienen que estar hechas antes |
 | 10 | **7.2 Recorrido de la usuaria** | Daniel no hizo ningún informe escrito: el «informe de cinco pasos» solo se menciona en la grabación. Por eso, cuando estén hechas la 14.2 y la 11.2, Claude repasa el recorrido con lo que Daniel dijo en la grabación (la gente no lee, no entendían qué es Badulake, botones que no responden, cuándo y para qué necesita la app). Para comprobarlo, simula a usuarias nuevas que entran desde la portada, como propuso Rafa | Daniel Torres Burriel, Rafa | Opus 5.5 · medium | Después de la 14.2 y la 11.2 |
 
+## Puntos añadidos tras repasar las grabaciones (12/12/2026, noche)
+
+La conversación maestra volvió a repasar todas las transcripciones de Riverside y encontró puntos que no estaban en la lista. Van en la subtarea que les toca, sin números nuevos. El estado de cada uno está en la columna de la derecha.
+
+| Subtarea | Punto | Quién lo pidió | Estado |
+|---|---|---|---|
+| 8.5 | Datos sensibles cifrados (por ejemplo, la dirección de las casas), o justificar por escrito por qué basta con lo que hay | Ruth del Campo, Laura Lacarra | Justificado en `seguridad.md` §21.2 (D-065); cifrar la dirección queda como propuesta |
+| 8.5 | Verificación en dos pasos para las cuentas de las usuarias, si Supabase lo permite sin cuenta nueva ni pago | Ruth del Campo, Laura Lacarra | Hecho, gratis (D-065) |
+| 8.5 | Copias de seguridad de las dos bases de datos y una prueba de recuperación en la copia | Laura Lacarra, Ruth del Campo | Necesita el plan Pro de Supabase: pendiente de OlaIA y Adrián (§21.3) |
+| 8.5 | Contraseñas que no se adivinen probando: límite de intentos y rechazar contraseñas filtradas («leaked password protection») si es gratis. Comprobar que el límite de D-023 cubre registro y lista de espera ante muchos bots a la vez | Ruth del Campo, Matías | Revisado (§21.4): las filtradas, solo con Pro; lista de espera ante bots, CAPTCHA con cuenta de Cloudflare (pendiente); subir el límite de Supabase antes de abrir |
+| 8.5 | Que nadie mande correos haciéndose pasar por Badulake: SPF, DKIM y DMARC de badulake.app (D-054) | Ruth del Campo | Revisado (§21.5): faltan SPF `-all` y DMARC `p=reject`; petición para Sistemas preparada, sin enviar |
+| 8.5 | Regla en `AGENTS.md`: revisar la seguridad en cada cambio | Conversación maestra | Redactada (§21.6); la pega OlaIA |
+| 12.1 (con la Tarea 13) | Filtro de tacos e insultos antes de publicar, en los textos que escriben las usuarias (badulakes y perfil), en las lenguas principales | David Pardo | En curso |
+| 12.1 (con la 11.2) | Aviso corto de privacidad junto al botón de registro y de lista de espera: qué datos, para qué, dónde se guardan, a quién se mandan, con enlace a la política | Laura Melón, Laura Lacarra | En curso |
+| 12.1 | Nombrar en las condiciones la ley de consumidores y usuarios | Laura Melón | En curso |
+| 14.2 | Selector de idioma más discreto en la cabecera y fácil de usar entre más de 40 lenguas | Javi, Adrián | En curso |
+| 14.2 | Derechos de las imágenes, dibujos y letras de la app, con la licencia de cada uno en los docs | David Pardo | En curso |
+| 11.2 | Sacar al sistema de traducciones todos los textos escritos directamente en el código | Rafa | En curso |
+| 15.2 | Además de «intercambio de ropa», frases de búsqueda sociales como «plan con amigas» | Ana García | En curso |
+| 16.2 | Prueba de que la app aguanta si crece mucho (carga en la copia, apoyada en `docs/carga.md`) | Laura Lacarra, Ruth del Campo | En curso |
+
 ## Para más adelante (no entran ahora)
 
 - Testimonios y fotos de badulakes reales en la portada, cuando los haya (Ana García).
 - Revisión del código por otra IA (ChatGPT o Gemini). Usar una IA nueva necesita la aprobación de Jon Telletxea. Mientras tanto, la revisión la hace Claude en un chat aparte (Matías, Rafa).
 - Sugerencias de combinaciones de ropa con IA, quizá de pago (Rafa, Javi).
 - Registro de la marca en cada país si Badulake sale de España (Laura Melón).
+- Página de opiniones en Trustpilot y un espacio para vídeos de influencers, con su permiso (Ana García).
+- Contrastar también el diseño con otra IA; como cualquier IA nueva, necesita la aprobación de Jon Telletxea (Cristina Miquel).
+- Que las ideas de ropa con IA cumplan la ley europea de IA, y no atar la app solo a la ropa (Matías).
 
 ## Lo que no se cambia
 

@@ -157,7 +157,22 @@
     "pushActive": "Meldingen staan aan op deze telefoon.",
     "pushDenied": "Deze telefoon staat geen meldingen toe. Je kunt ze toestaan in de browserinstellingen.",
     "pushUnsupported": "Deze browser kan geen meldingen ontvangen. Zet op een iPhone eerst Badulake op het beginscherm.",
-    "pushError": "De meldingen konden niet worden aangezet. Probeer het opnieuw."
+    "pushError": "De meldingen konden niet worden aangezet. Probeer het opnieuw.",
+    "twoStepTitle": "Verificatie in twee stappen",
+    "twoStepOff": "Optioneel: naast je wachtwoord vragen we bij het inloggen om een code van 6 cijfers uit een app op je telefoon (Google Authenticator, Microsoft Authenticator of een andere).",
+    "twoStepStart": "Aanzetten",
+    "twoStepScan": "Open de app op je telefoon, scan deze QR-code (of typ de sleutel over) en vul hier de code van 6 cijfers in die de app laat zien.",
+    "twoStepQrAlt": "QR-code voor de app op je telefoon",
+    "twoStepKey": "Sleutel",
+    "code": "Code van 6 cijfers",
+    "twoStepConfirm": "Bevestigen",
+    "twoStepOn": "Aan: bij het inloggen vragen we om de code uit de app op je telefoon.",
+    "twoStepRemove": "Uitzetten",
+    "twoStepRemoved": "Uit: bij het inloggen vragen we alleen om je wachtwoord.",
+    "codeTitle": "Code uit de app op je telefoon",
+    "codeIntro": "Je hebt verificatie in twee stappen aangezet. Open de app op je telefoon en vul de code van 6 cijfers voor Badulake in.",
+    "codeWrong": "Die code klopt niet. Vul de code in die de app nu laat zien en probeer het opnieuw.",
+    "codeLost": "Telefoon kwijt? Log uit en schrijf ons op het contactadres in de juridische informatie."
   },
   "Badulake": {
     "newTitle": "Een badulake aanmaken",
