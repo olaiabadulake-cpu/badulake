@@ -43,9 +43,9 @@ Al acabar no queda nada en la copia (comprobado el 12/12/2026: 0 cuentas y 0 bad
 2. **En GitHub** (`.github/workflows/pruebas.yml`) en cada cambio que llega a `main` y en cada propuesta de cambio: si algo falla, el cambio sale en rojo con el informe.
 3. **A mano:** en `app/`, `npm run comprobar` (todo) o `npm test` (solo las pequeñas).
 
-## Pendiente para OlaIA (tres cosas que solo puede hacer ella)
+## Hecho por OlaIA (12/12/2026): tres cosas que solo podía hacer ella
 
-El sistema de permisos de Claude no le deja hacer estas tres, porque cambian la configuración de GitHub y de Git o las instrucciones de las IA. Las dos primeras son copiar y pegar una vez en la Terminal:
+El sistema de permisos de Claude no le deja hacer estas tres, porque cambian la configuración de GitHub y de Git o las instrucciones de las IA. **Las tres están hechas el 12/12/2026** (commits 31285a9 y el de las reglas en `AGENTS.md`); se dejan aquí por si hay que repetirlas en otro ordenador:
 
 1. **Activar el aviso antes de cada commit en el Mac** (una sola vez):
    ```bash
