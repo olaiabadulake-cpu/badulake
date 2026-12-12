@@ -627,3 +627,13 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - Los textos de la app (`Legal.*` de `es.json`, solo en castellano como hasta ahora) se rehacen desde los `.md`.
 - **Se mantiene:** son **borradores** hasta que hable la Asesoría Jurídica. En la web real siguen apagados `PRIVACY_NOTICE_READY` y `CUENTAS_ABIERTAS`.
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-061 · Que la encuentren: buscadores y embudo sin cookies
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 15.2; lo pidieron Ana García y Javi):
+  - **Buscadores:** `robots.txt` y `sitemap.xml`. Salen la portada y «Qué es un badulake» en las 44 lenguas, cada una con sus versiones en las demás (y «x-default» en castellano), y los textos legales solo en castellano. **Nunca** salen las fichas de los badulakes (llevan zona y hora de una quedada en una casa; además llevan «noindex»), ni la cuenta, el equipo, los enlaces compartidos o los QR. La copia de pruebas sigue fuera de todos (robots.txt lo cierra entero).
+  - **Títulos y descripciones** con lo que busca la gente («intercambio de ropa sin dinero», «quedada»), por página e idioma, y vista previa al compartir. La descripción de la portada ya no dice «Apúntate a la lista de espera» (está cerrada hasta el lanzamiento).
+  - **Datos estructurados** (schema.org, «WebSite») en la portada.
+  - **Embudo sin cookies:** las visitas, en Vercel Web Analytics (como ya estaba, D-029); el resto, en la base de datos, solo números por mes: cuentas nuevas, apuntes y personas que van por primera vez a un badulake (`supabase/embudo.sql`). Como las inscripciones se borran a los 30 días (D-024), se cuentan al crearse. Lo ve solo el equipo, en su panel. Ejecutado en la copia y en la real (en la real, vacío mientras las cuentas sigan cerradas).
+- **Se mantiene:** nada de cookies de medición ni banner. Las páginas de la web real siguen sin cuentas ni lista de espera.
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

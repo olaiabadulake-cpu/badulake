@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Cseretalálkozók pénz nélkül",
-    "description": "Találkozók, ahol elcserélheted a ruháidat és azokat a holmikat, amelyeket már nem használsz. Pénz nélkül. Iratkozz fel a várólistára!"
+    "description": "Találkozók, ahol elcserélheted a ruháidat és azokat a holmikat, amelyeket már nem használsz. Pénz nélkül.",
+    "whatIsTitle": "Mi az a badulake: ruhacsere pénz nélkül",
+    "whatIsDescription": "A badulake 5–10 fős találkozó, ahol pénz nélkül cserélnek ruhát és tárgyakat. Hogyan működik, ki jöhet el és mit érdemes vinni."
   },
   "Home": {
     "tagline": "Találkozók, ahol elcserélheted a ruháidat és azokat a holmikat, amelyeket már nem használsz. Pénz nélkül.",

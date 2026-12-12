@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Quedaes pa intercambiar ensin perres",
-    "description": "Quedaes pa intercambiar ropa y coses que yá nun uses. Ensin perres. Apúntate na llista d'espera."
+    "description": "Quedaes pa intercambiar ropa y coses que yá nun uses. Ensin perres.",
+    "whatIsTitle": "Qué ye un badulake: intercambiu de ropa ensin perres",
+    "whatIsDescription": "Un badulake ye una quedada de 5 a 10 persones pa intercambiar ropa y oxetos ensin perres. Cómo funciona, quién pue dir y qué llevar."
   },
   "Home": {
     "tagline": "Quedaes pa intercambiar ropa y coses que yá nun uses. Ensin perres.",

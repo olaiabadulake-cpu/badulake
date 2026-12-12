@@ -9,6 +9,28 @@ import { Pegatina, Wordmark } from "./logo";
 import { WaitlistForm } from "./waitlist-form";
 import { WhatIs } from "./what-is";
 import { getImpacto } from "@/lib/impacto";
+import type { Metadata } from "next";
+import { lenguasDe, origen } from "@/lib/seo";
+
+// Que la encuentren (Tarea 15.2, D-061): la portada en cada lengua, con sus versiones en las demás.
+export async function generateMetadata(): Promise<Metadata> {
+  return { alternates: lenguasDe("", await getLocale()) };
+}
+
+// Datos estructurados para los buscadores (schema.org): qué es esta web, en qué lengua y de qué trata.
+async function DatosEstructurados() {
+  const meta = await getTranslations("Meta");
+  const locale = await getLocale();
+  const datos = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Badulake",
+    url: `${origen()}/${locale}`,
+    inLanguage: locale,
+    description: meta("description"),
+  };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datos).replace(/</g, "\\u003c") }} />;
+}
 
 export default async function Home({ searchParams }: PageProps<"/[locale]">) {
   const t = await getTranslations("Home");
@@ -17,6 +39,7 @@ export default async function Home({ searchParams }: PageProps<"/[locale]">) {
 
   return (
     <>
+    <DatosEstructurados />
     {/* Portada (Tarea 14.2, D-056): una sola idea y un solo botón arriba; lo demás, más abajo. */}
     <div className="pagina !gap-7 !pb-10">
       {accountsOpen && (

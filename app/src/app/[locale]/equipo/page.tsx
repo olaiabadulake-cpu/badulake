@@ -33,6 +33,7 @@ async function Panel({ searchParams }: Pick<PageProps<"/[locale]/equipo">, "sear
   return (
     <>
       <Counter />
+      <Funnel />
       <h2 className="titulo-2">{t("reportsTitle")}</h2>
       <Suspense fallback={<p>{t("loading")}</p>}>
         <Reports searchParams={searchParams} />
@@ -77,6 +78,46 @@ async function Counter() {
         ))}
       </dl>
       <p className="ayuda">{t("stats.note")}</p>
+    </section>
+  );
+}
+
+// Embudo por mes (Tarea 15.2, D-061): cuentas → apuntes → han ido. Solo números, sin personas.
+// Las visitas no están aquí: las cuenta Vercel Web Analytics, sin cookies.
+async function Funnel() {
+  const supabase = await createSupabase();
+  const t = await getTranslations("Team");
+  const locale = await getLocale();
+  const { data, error } = await supabase.rpc("equipo_embudo");
+  if (error || !Array.isArray(data)) return null;
+  const filas = data as { mes: string; cuentas: number; apuntes: number; han_ido: number }[];
+  const mes = new Intl.DateTimeFormat(locale, { month: "long", year: "numeric", timeZone: "UTC" });
+  return (
+    <section aria-labelledby="embudo" className="flex flex-col gap-3">
+      <h2 id="embudo" className="titulo-2">{t("funnel.title")}</h2>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left">
+          <thead>
+            <tr>
+              <th scope="col" className="py-1 pr-3">{t("funnel.month")}</th>
+              <th scope="col" className="py-1 pr-3">{t("funnel.accounts")}</th>
+              <th scope="col" className="py-1 pr-3">{t("funnel.signups")}</th>
+              <th scope="col" className="py-1">{t("funnel.went")}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {filas.map((f) => (
+              <tr key={f.mes} className="border-t">
+                <th scope="row" className="py-1 pr-3 font-medium">{mes.format(new Date(f.mes))}</th>
+                <td className="py-1 pr-3">{f.cuentas}</td>
+                <td className="py-1 pr-3">{f.apuntes}</td>
+                <td className="py-1">{f.han_ido}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="ayuda">{t("funnel.note")}</p>
     </section>
   );
 }

@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Cyfarfodydd cyfnewid heb arian",
-    "description": "Cyfarfodydd i gyfnewid dillad a phethau nad wyt ti'n eu defnyddio mwyach. Heb arian. Ymuna â'r rhestr aros."
+    "description": "Cyfarfodydd i gyfnewid dillad a phethau nad wyt ti'n eu defnyddio mwyach. Heb arian.",
+    "whatIsTitle": "Beth yw badulake: cyfnewid dillad heb arian",
+    "whatIsDescription": "Cyfarfod o 5 i 10 o bobl i gyfnewid dillad a phethau heb arian yw badulake. Sut mae'n gweithio, pwy all ddod a beth i'w ddod."
   },
   "Home": {
     "tagline": "Cyfarfodydd i gyfnewid dillad a phethau nad wyt ti'n eu defnyddio mwyach. Heb arian.",

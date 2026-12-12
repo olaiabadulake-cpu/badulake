@@ -8,6 +8,7 @@ import { contentLang } from "@/i18n/content-lang";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { Analytics } from "@vercel/analytics/next";
+import { origen } from "@/lib/seo";
 import { Suspense } from "react";
 import { PegatinaDefs } from "./logo";
 import { InstallHint } from "./install-hint";
@@ -36,8 +37,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Meta");
   const locale = await rootLocale();
   return {
+    // Que la encuentren (Tarea 15.2, D-061): dirección base para los enlaces de cada lengua y la vista previa al compartir.
+    metadataBase: new URL(origen()),
     title: t("title"),
     description: t("description"),
+    openGraph: { siteName: "Badulake", type: "website", locale, title: t("title"), description: t("description") },
     // App instalable (Tarea 16, D-030): manifiesto del idioma, icono de iPhone y nombre al añadir a la pantalla de inicio.
     // La copia de pruebas nunca sale en buscadores (Tarea 22, D-035).
     ...(copiaDePruebas ? { robots: { index: false, follow: false } } : {}),

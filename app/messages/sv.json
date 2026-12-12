@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Bytesträffar helt utan pengar",
-    "description": "Träffar där ni byter kläder och saker som ni inte längre använder. Helt utan pengar. Skriv upp dig på väntelistan."
+    "description": "Träffar där ni byter kläder och saker som ni inte längre använder. Helt utan pengar.",
+    "whatIsTitle": "Vad är en badulake: klädbyte utan pengar",
+    "whatIsDescription": "En badulake är en träff för 5 till 10 personer som byter kläder och saker utan pengar. Hur det fungerar, vem som kan komma och vad man tar med."
   },
   "Home": {
     "tagline": "Träffar där ni byter kläder och saker som ni inte längre använder. Helt utan pengar.",

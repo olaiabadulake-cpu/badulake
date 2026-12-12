@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Emgavioù eskemm hep arc'hant",
-    "description": "Emgavioù evit eskemm dilhad ha traoù na implijit ket ken. Hep arc'hant. En em enskrivit war ar roll gortoz."
+    "description": "Emgavioù evit eskemm dilhad ha traoù na implijit ket ken. Hep arc'hant.",
+    "whatIsTitle": "Petra eo ur badulake: eskemm dilhad hep arc'hant",
+    "whatIsDescription": "Ur badulake a zo un emgav etre 5 ha 10 den evit eskemm dilhad ha traoù hep arc'hant. Penaos e ya en-dro, piv a c'hall dont ha petra kas."
   },
   "Home": {
     "tagline": "Emgavioù evit eskemm dilhad ha traoù na implijit ket ken. Hep arc'hant.",

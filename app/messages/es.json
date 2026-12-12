@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Quedadas para intercambiar sin dinero",
-    "description": "Quedadas para intercambiar ropa y cosas que ya no usas. Sin dinero. Apúntate a la lista de espera."
+    "description": "Quedadas de 5 a 10 personas para intercambiar ropa y cosas que ya no usas, cerca de casa. Sin dinero y gratis.",
+    "whatIsTitle": "Qué es un badulake: intercambio de ropa sin dinero",
+    "whatIsDescription": "Un badulake es una quedada de 5 a 10 personas para intercambiar ropa y objetos sin dinero. Cómo funciona, quién puede ir y qué llevar."
   },
   "Home": {
     "tagline": "Quedadas para intercambiar ropa y cosas que ya no usas. Sin dinero.",
@@ -576,6 +578,14 @@
       "item": "Lo pide desde el {date} · idioma: {lang}",
       "give": "Dar permiso",
       "dismiss": "Descartar"
+    },
+    "funnel": {
+      "title": "Embudo por mes",
+      "month": "Mes",
+      "accounts": "Cuentas nuevas",
+      "signups": "Apuntes",
+      "went": "Han ido por primera vez",
+      "note": "Solo números. Las visitas a la web están en Vercel Web Analytics (sin cookies). «Apuntes» cuenta cada vez que alguien se apunta a un badulake; «Han ido» cuenta a las personas que fueron a su primer badulake ese mes."
     }
   },
   "NotFound": {

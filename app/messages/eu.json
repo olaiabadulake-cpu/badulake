@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Dirurik gabe trukatzeko topaketak",
-    "description": "Jada erabiltzen ez dituzun arropa eta gauzak trukatzeko topaketak. Dirurik gabe. Eman izena itxaron-zerrendan."
+    "description": "Jada erabiltzen ez dituzun arropa eta gauzak etxetik gertu trukatzeko 5-10 laguneko topaketak. Dirurik gabe eta doan.",
+    "whatIsTitle": "Zer da badulake bat: arropa dirurik gabe trukatzea",
+    "whatIsDescription": "Badulake bat 5-10 laguneko topaketa bat da, arropa eta gauzak dirurik gabe trukatzeko. Nola dabilen, nor joan daitekeen eta zer eraman."
   },
   "Home": {
     "tagline": "Jada erabiltzen ez dituzun arropa eta gauzak trukatzeko topaketak. Dirurik gabe.",
@@ -434,6 +436,14 @@
       "item": "Noiztik eskatzen du: {date} · hizkuntza: {lang}",
       "give": "Baimena eman",
       "dismiss": "Baztertu"
+    },
+    "funnel": {
+      "title": "Inbutua hilabeteka",
+      "month": "Hilabetea",
+      "accounts": "Kontu berriak",
+      "signups": "Izen-emateak",
+      "went": "Lehen aldiz joan dira",
+      "note": "Zenbakiak bakarrik. Webgunerako bisitak Vercel Web Analytics-en daude (cookierik gabe). «Izen-emateak»: norbaitek badulake batean izena ematen duen aldi bakoitza; «Joan dira»: hilabete horretan beren lehen badulakera joan diren pertsonak."
     }
   },
   "NotFound": {

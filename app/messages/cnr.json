@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Susreti za razmjenu bez novca",
-    "description": "Susreti za razmjenu odjeće i stvari koje više ne koristite. Bez novca. Prijavite se na listu čekanja."
+    "description": "Susreti za razmjenu odjeće i stvari koje više ne koristite. Bez novca.",
+    "whatIsTitle": "Šta je badulake: razmjena odjeće bez novca",
+    "whatIsDescription": "Badulake je susret 5 do 10 osoba za razmjenu odjeće i stvari bez novca. Kako funkcioniše, ko može doći i šta ponijeti."
   },
   "Home": {
     "tagline": "Susreti za razmjenu odjeće i stvari koje više ne koristite. Bez novca.",

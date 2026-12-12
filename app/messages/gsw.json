@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Tüschtreff ohne Gald",
-    "description": "Treffe, wo m'r Kleider un Sàche tüscht, wo d'nimm bruchsch. Ohne Gald. Trag di in d'Warteliss ïn."
+    "description": "Treffe, wo m'r Kleider un Sàche tüscht, wo d'nimm bruchsch. Ohne Gald.",
+    "whatIsTitle": "Was isch e badulake: Kleidertüsch ohne Gald",
+    "whatIsDescription": "E badulake isch e Treffe vo 5 bis 10 Litt, wo Kleider un Sàche ohne Gald tüsche. Wie's funktioniert, wer cha cho un was m'r mitbringt."
   },
   "Home": {
     "tagline": "Treffe, wo m'r Kleider un Sàche tüscht, wo d'nimm bruchsch. Ohne Gald.",

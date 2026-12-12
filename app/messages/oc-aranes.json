@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Trobades entà escambiar sense sòs",
-    "description": "Trobades entà escambiar ròba e causes que ja non utilizes. Sense sòs. Inscriu-te ena lista d'espèra."
+    "description": "Trobades entà escambiar ròba e causes que ja non utilizes. Sense sòs.",
+    "whatIsTitle": "Qué ei un badulake: escambi de ròba sense sòs",
+    "whatIsDescription": "Un badulake ei ua trobada de 5 a 10 persones entà escambiar ròba e objèctes sense sòs. Com fonciona, qui i pòt anar e qué portar."
   },
   "Home": {
     "tagline": "Trobades entà escambiar ròba e causes que ja non utilizes. Sense sòs.",

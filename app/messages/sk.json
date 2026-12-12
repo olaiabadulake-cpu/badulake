@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Stretnutia na výmenu bez peňazí",
-    "description": "Stretnutia, kde si vymeníš oblečenie a veci, ktoré už nepoužívaš. Bez peňazí. Zapíš sa do poradovníka."
+    "description": "Stretnutia, kde si vymeníš oblečenie a veci, ktoré už nepoužívaš. Bez peňazí.",
+    "whatIsTitle": "Čo je badulake: výmena oblečenia bez peňazí",
+    "whatIsDescription": "Badulake je stretnutie 5 až 10 ľudí, ktorí si bez peňazí vymieňajú oblečenie a veci. Ako to funguje, kto môže prísť a čo priniesť."
   },
   "Home": {
     "tagline": "Stretnutia, kde si vymeníš oblečenie a veci, ktoré už nepoužívaš. Bez peňazí.",

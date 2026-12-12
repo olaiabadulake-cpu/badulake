@@ -1,7 +1,9 @@
 {
   "Meta": {
     "title": "Badulake · Setkání na výměnu bez peněz",
-    "description": "Setkání, kde si vyměníš oblečení a věci, které už nepoužíváš. Bez peněz. Zapiš se na čekací listinu."
+    "description": "Setkání, kde si vyměníš oblečení a věci, které už nepoužíváš. Bez peněz.",
+    "whatIsTitle": "Co je badulake: výměna oblečení bez peněz",
+    "whatIsDescription": "Badulake je setkání 5 až 10 lidí, kteří si bez peněz vyměňují oblečení a věci. Jak to funguje, kdo může přijít a co přinést."
   },
   "Home": {
     "tagline": "Setkání, kde si vyměníš oblečení a věci, které už nepoužíváš. Bez peněz.",

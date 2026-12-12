@@ -17,7 +17,8 @@ import { ShareButton } from "./share-button";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Badulake");
-  return { title: `${t("detailTitle")} · Badulake` };
+  // Las fichas nunca salen en los buscadores (Tarea 15.2, D-061).
+  return { title: `${t("detailTitle")} · Badulake`, robots: { index: false, follow: false } };
 }
 
 export default async function BadulakePage({ params, searchParams }: PageProps<"/[locale]/badulakes/[id]">) {
