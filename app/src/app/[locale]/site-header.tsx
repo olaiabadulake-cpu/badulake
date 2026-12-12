@@ -28,7 +28,7 @@ export async function SiteHeader() {
 
   return (
     <header lang={await contentLang()}>
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-3 px-4 py-3 sm:px-8">
+      <div className="relative mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-3 px-4 py-3 sm:px-8">
         <Link href="/" aria-label={t("home")} className="rounded-full">
           <LogoB />
         </Link>

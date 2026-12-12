@@ -25,6 +25,7 @@ Todo se graba y se documenta aquí: el código, cada decisión, las herramientas
 | Herramientas que usamos | [docs/herramientas.md](docs/herramientas.md) |
 | Recorridos de la app y menú | [docs/recorridos.md](docs/recorridos.md) |
 | Diseño visual y sistema de estilos | [docs/diseno.md](docs/diseno.md) |
+| Licencias de letras, dibujos e iconos | [docs/licencias.md](docs/licencias.md) |
 | Borradores de textos legales (para la Asesoría Jurídica) | [docs/legal/](docs/legal/README.md) |
 | La app publicada | [badulake.vercel.app](https://badulake.vercel.app) |
 | El código de la app (Next.js) | carpeta [`app/`](app/) |

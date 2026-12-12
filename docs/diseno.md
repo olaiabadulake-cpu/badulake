@@ -39,7 +39,7 @@ Unbounded (títulos, ancha, en mayúsculas) y Roboto (texto; cubre latino, cirí
 
 ## Logo e icono
 
-Logotipo: «BADULAKE» en Unbounded 900 dentro de una pastilla rosa, girada 3° (como en la careta). Símbolo: la «ë» en rosa con dos puntos lima sobre índigo; es el icono de la app (`app/src/app/icon.svg` y los PNG de `public/iconos/`, generados con ese dibujo). Las pegatinas de la portada son dibujos propios sencillos, no las ilustraciones originales de la careta.
+Logotipo: «BADULAKE» en Unbounded 900 dentro de una pastilla rosa, girada 3° (como en la careta). Símbolo: la «ë» en rosa con dos puntos lima sobre índigo; es el icono de la app (`app/src/app/icon.svg` y los PNG de `public/iconos/`, generados con ese dibujo). Las pegatinas de la portada son dibujos propios sencillos, no las ilustraciones originales de la careta. Licencias de todo (letras, dibujos e iconos): [licencias.md](licencias.md).
 
 ## Reglas
 
@@ -60,3 +60,7 @@ Lo que pidieron los expertos, sin perder la personalidad:
 - **Jerarquía:** un solo `h1` por página; títulos en Unbounded y texto en Roboto de 17 px; nunca texto encima de dibujos.
 - **Portada:** «¿Te sobra algo? ¿Te falta algo? BADULAKE», una frase y un solo botón; lo demás, debajo.
 - **Fotos:** hueco preparado en la portada (`FotoPortada`, en `app/src/app/[locale]/page.tsx`). Solo fotos de badulakes reales con derechos de imagen; nunca de stock ni de IA que parezcan reales.
+
+## Selector de lengua (Tarea 14.2, D-067)
+
+En la cabecera, solo el globo y el código corto de la lengua («ES», «EU», «VAL», «ARA»), en blanco y sin pastilla, con 44 × 44 px para tocarlo. El nombre entero está en el panel, para lectores de pantalla y al pasar el ratón. En el móvil el panel se alinea con el borde derecho de la cabecera para no salirse de la pantalla.

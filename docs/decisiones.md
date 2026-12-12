@@ -694,3 +694,10 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Comprobado** con las pruebas de siempre (`npm test`) y con `e2e/recorridos.spec.ts` en la copia: con un taco en la descripción, el badulake no se publica y sale el mensaje; al quitarlo, se publica. El aviso de la lista de espera aparece junto al botón.
 - **Por qué:** quitar lo más evidente antes de que lo vea nadie protege a las usuarias y quita trabajo al equipo. El RGPD (art. 13) pide informar en el momento de recoger los datos, no solo con un enlace.
 - **Propusieron:** David Pardo, Laura Melón y Laura Lacarra · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-067 · Selector de lengua discreto y licencias de imágenes, dibujos y letras
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 14.2; lo pidieron Javi y Adrián, y David Pardo las licencias):
+  - **Selector de lengua:** en la cabecera queda solo el globo y el código corto de la lengua («ES», «EU», «VAL», «ARA»…), sin la pastilla blanca con el nombre entero. Con 44 lenguas, nombres como «Davvisámegiella» ocupaban media cabecera en el móvil. Los lectores de pantalla leen el nombre completo («Idioma: Castellano») y también sale al pasar el ratón. Al pulsarlo se abre el mismo panel con buscador (D-049), ahora siempre dentro de la pantalla del móvil. Comprobado en el móvil (375 px) y en el ordenador: buscar «alem» deja solo «Deutsch».
+  - **Licencias:** nueva [licencias.md](licencias.md). Las tipografías son libres (OFL), los dibujos e iconos son propios y no hay fotos ni bancos de imágenes. Solo es de terceros la «G» de Google, que se usa tal cual en su botón. **Pendiente:** cuando LIN3S entregue la identidad, confirmar con EITB por escrito la cesión de derechos del logo.
+- **Propusieron:** Javi, Adrián y David Pardo · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
