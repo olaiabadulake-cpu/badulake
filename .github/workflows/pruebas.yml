@@ -36,7 +36,7 @@ jobs:
           cache-dependency-path: app/package-lock.json
       - run: npm ci
       - name: Revisión del código
-        run: npx eslint . && npx tsc --noEmit
+        run: npx eslint . && npx next typegen && npx tsc --noEmit
       - name: Lógica y textos de las 44 lenguas
         run: npm test
       - name: Aviso si faltan los secretos de la copia

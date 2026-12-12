@@ -9,7 +9,7 @@
     "lint": "eslint",
     "test": "node --test tests/*.test.ts && node --conditions=react-server scripts/comprobar-pruebas.mjs",
     "test:recorridos": "playwright test",
-    "comprobar": "npm run lint && tsc --noEmit && npm test && npm run test:recorridos"
+    "comprobar": "npm run lint && next typegen && tsc --noEmit && npm test && npm run test:recorridos"
   },
   "dependencies": {
     "@sentry/nextjs": "^11.16.0",

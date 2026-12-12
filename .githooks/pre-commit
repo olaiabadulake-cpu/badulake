@@ -12,7 +12,7 @@ fi
 
 echo "Pruebas · revisión del código (lint y tipos)…"
 npx eslint . >/dev/null 2>&1 || { npx eslint . 2>&1 | grep -v AwaitExpression | tail -30; echo "✖ Lint con errores: commit parado." >&2; exit 1; }
-npx tsc --noEmit || { echo "✖ Errores de tipos: commit parado." >&2; exit 1; }
+npx next typegen >/dev/null 2>&1; npx tsc --noEmit || { echo "✖ Errores de tipos: commit parado." >&2; exit 1; }
 
 echo "Pruebas · lógica y textos de las 44 lenguas…"
 npm test --silent >/dev/null 2>&1 || { npm test; echo "✖ Pruebas pequeñas con fallos: commit parado." >&2; exit 1; }
