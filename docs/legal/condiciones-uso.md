@@ -1,17 +1,18 @@
 # Condiciones de uso
 
 > **BORRADOR para revisión de la Asesoría Jurídica de EITB — no es un texto definitivo.**
-> Redactado el 19/11/2026 (Tarea 12) en castellano claro, a partir de cómo funciona la app hoy y de las decisiones D-010, D-012, D-019 a D-021. Los huecos **[A COMPLETAR POR ASESORÍA]** son datos que Claude no conoce con certeza.
+> Redactado el 19/11/2026 (Tarea 12) en castellano claro, a partir de cómo funciona la app hoy y de las decisiones D-010, D-012, D-019 a D-021. **Completado el 12/12/2026 (Tarea 12.1, D-060):** cómo funciona la app de principio a fin, fotos e imágenes, y canal de denuncias y moderación según el Reglamento de Servicios Digitales. Los huecos **[A COMPLETAR POR ASESORÍA]** son datos que Claude no conoce con certeza.
 
 ## Dudas para la Asesoría
 
 - Responsabilidad de EITB como plataforma que solo pone en contacto a particulares (apartado 8): ¿basta la redacción propuesta? ¿Hace falta un seguro o una cláusula especial porque los badulakes suelen celebrarse en casas particulares?
 - Pensada para mujeres, abierta a todas las personas (D-010): ¿puede quien organiza limitar su badulake a mujeres? Esta versión **no** lo permite expresamente; la Asesoría debe decidir cómo redactarlo (igualdad y no discriminación).
-- Denuncias y suspensión (apartado 10): la Tarea 13 construye el botón de denunciar y el panel del equipo. ¿Qué garantías (aviso, motivación, recurso) hay que dar a quien es suspendida? ¿Plazo para responder?
+- Canal de denuncias y moderación (apartado 11, Reglamento de Servicios Digitales): el botón de denunciar y el panel del equipo ya existen (Tarea 13). ¿Qué obligaciones del Reglamento aplican a Badulake (servicio gratuito y pequeño; ¿plataforma en línea?, ¿microempresa exenta de algunas?)? ¿Cómo y en qué plazo hay que darle los motivos a la persona suspendida (hoy la app no le escribe), y en qué plazo se responde una reclamación? ¿Hace falta el informe anual de transparencia?
+- Fotos e imágenes (apartado 10): ¿es suficiente? Modelo de autorización de imagen si EITB graba en un badulake.
 - Contenidos prohibidos (apartado 7): ¿falta algo, o sobra? En especial, ropa interior usada, cosméticos abiertos, alimentos, animales y medicamentos.
 - «Sin dinero»: si dos personas acuerdan intercambiar con compensación económica, ¿tiene alguna consecuencia fiscal o de consumo para EITB? (D-012: pagos reales, si llegan, se estudian con la Asesoría.)
 - Si EITB graba o fotografía badulakes para la docuserie, hará falta un aviso y consentimiento específicos de imagen; no está en este texto.
-- Cambio de las condiciones (apartado 12): ¿qué antelación y qué forma de aviso se exigen para cambios importantes?
+- Cambio de las condiciones (apartado 13): ¿qué antelación y qué forma de aviso se exigen para cambios importantes?
 - Plazo y forma de baja y de borrado de cuentas suspendidas.
 
 ## 1. Qué es Badulake
@@ -33,15 +34,20 @@ Al crear una cuenta o usar la app aceptas estas condiciones, el [Aviso legal](av
 
 - Los datos que das al registrarte deben ser verdaderos.
 - Eres responsable de lo que se haga con tu cuenta.
-- Puedes dejar de usar Badulake y borrar tu cuenta cuando quieras (pronto desde la propia app; mientras tanto, pidiéndolo por correo).
-- Podemos suspender o cerrar una cuenta si incumple estas condiciones (apartado 10).
+- Puedes dejar de usar Badulake y borrar tu cuenta cuando quieras, con el botón «Borrar mi cuenta» de «Tu cuenta». Se borra al momento con tus datos; si organizabas un badulake con gente apuntada, se cancela y se les avisa.
+- Podemos suspender o cerrar una cuenta si incumple estas condiciones (apartado 11).
 
 ## 4. Cómo funcionan los badulakes
 
-- **Organizar.** Para organizar hay que haber ido antes a un badulake (el equipo puede dar permiso a las primeras personas). Quien organiza crea el badulake con barrio, ciudad y provincia (el título es siempre el lugar, no un tema), descripción, fecha y hora, plazas (de 5 a 10) y dirección exacta. Puede guardarlo como borrador o publicarlo. Es quien decide dónde y cuándo se celebra y quien se responsabiliza de que sea un lugar adecuado.
-- **Apuntarse.** Las personas con cuenta ven los badulakes publicados (sin dirección y sin saber quién los organiza) y se apuntan si quedan plazas. Quien se apunta ve la dirección exacta y puede añadir la cita al calendario. La organizadora ve cuántas personas se han apuntado, no quiénes.
-- **Cancelar.** Si no puedes ir, bórrate del badulake cuanto antes para dejar la plaza a otra persona. Si organizas y no puedes celebrarlo, avisa por los medios que ofrezca la app.
-- Los datos del badulake se borran solos: la dirección al día siguiente, el resto a los 30 días (ver Política de privacidad).
+- **Buscar.** Con tu cuenta ves los badulakes publicados que aún no se han celebrado: lugar (barrio, ciudad y provincia), día y hora, descripción y plazas libres. Puedes buscar por ciudad, pueblo o provincia, o por cercanía («Cerca de mí»: tu ubicación se usa en ese momento y no se guarda). **No ves la dirección exacta ni quién organiza.**
+- **Antes de apuntarte** ves cuántas personas van (contando a quien organiza) y si quien organiza ya ha ido a otro badulake o tiene permiso del equipo de Badulake. Nunca quiénes son.
+- **Apuntarte.** Si quedan plazas, te apuntas con un botón y en ese momento ves la dirección exacta. Puedes añadir la cita a tu calendario. Si no quedan plazas, puedes ponerte en la **lista de espera**: si alguien se borra, la plaza pasa sola a la primera de la lista, por orden de llegada, y verás la dirección.
+- **Plazas y confirmación.** Cada badulake tiene de 5 a 10 plazas, contando a quien organiza. Está **confirmado** cuando son al menos 5. Si 24 horas antes no llega a 5, **se cancela solo** y se avisa a quien estaba apuntada.
+- **Borrarte.** Si no puedes ir, bórrate cuanto antes para dejar la plaza a otra persona.
+- **Organizar.** Para organizar hay que haber ido antes a un badulake, para conocer cómo funciona (el equipo de Badulake puede dar permiso a las primeras personas). Quien organiza indica barrio, ciudad y provincia (el título es siempre el lugar), descripción, día y hora (con al menos 48 horas de antelación), plazas y dirección exacta. Puede guardarlo como borrador o publicarlo, y cancelarlo antes de que empiece: se avisa a quien estaba apuntada. Quien organiza ve cuántas personas van, no quiénes.
+- **El día del badulake.** Quien organiza puede usar el «Modo badulake»: apunta quién ha venido (con el nombre o apodo que cada una quiera decir en ese momento), cuenta los objetos por tipo y **sortea el orden** para enseñar y para elegir. Cada persona ve en su móvil solo su turno. Si alguien no viene, quien organiza puede marcarlo, y no contará como haber ido.
+- **Después.** Quien fue a un badulake ya puede organizar el suyo. La dirección exacta se borra al día siguiente y el resto de datos del badulake a los 30 días (ver Política de privacidad).
+- **Cambios en la app.** Badulake puede añadir, cambiar o quitar funciones. Las normas de este apartado describen cómo funciona hoy.
 
 ## 5. Intercambio sin dinero
 
@@ -90,7 +96,7 @@ Tampoco puedes:
 - **Cada persona es responsable de lo que lleva y de lo que se lleva.** Los objetos se entregan tal cual, sin garantía, y quien los entrega responde de que sean suyos y de que estén como dijo. Entre particulares no hay devoluciones ni garantía de comercio.
 - **EITB no es parte del intercambio.** No responde de la calidad, el estado, el origen ni la seguridad de los objetos, ni de los daños o pérdidas que ocurran en una quedada, ni del comportamiento de las personas, salvo cuando la ley no permita excluirlo.
 - **Quien organiza responde de la casa o el lugar** que pone a disposición: que sea seguro y adecuado, y que tenga el permiso de quien deba dárselo (propietaria, comunidad, etc.). EITB no revisa los lugares.
-- Podemos retirar un badulake o una cuenta (apartado 10) pero no estamos obligados a vigilar lo que pasa en las quedadas.
+- Podemos retirar un badulake o una cuenta (apartado 11) pero no estamos obligados a vigilar lo que pasa en las quedadas.
 - Nada de esto limita derechos que la ley no permita limitar, ni la responsabilidad de EITB por su propia actuación.
 
 ## 9. Lo que tú escribes
@@ -99,23 +105,40 @@ Tampoco puedes:
 - Nos das permiso, gratuito y limitado a lo necesario, para mostrarlo en Badulake mientras el badulake exista (ver Aviso legal).
 - Podemos retirar un contenido que incumpla estas condiciones o la ley, con o sin aviso previo según el caso.
 
-## 10. Denuncias y suspensión de cuentas
+## 10. Fotos e imágenes
 
-- **Denunciar.** Si ves un badulake o una conducta que incumple estas condiciones (dinero, acoso, contenido prohibido, menores, suplantación…), puedes denunciarlo con el botón de denunciar de la app **[A CONFIRMAR: disponible cuando se publique la Tarea 13]**. Si no está disponible, escribe al correo de contacto: **[A COMPLETAR POR ASESORÍA]**.
-- **Qué hace el equipo.** Revisaremos la denuncia, y según su gravedad podemos: retirar el contenido, avisar a quien lo publicó, **suspender** temporalmente la cuenta o **cerrarla** definitivamente. Evitaremos revelar tu identidad a la persona denunciada.
-- **Cuándo.** Sobre todo ante: contenidos prohibidos, peticiones de dinero, acoso o amenazas, mentir sobre la edad, suplantación, abuso del servicio o repetición de incumplimientos. En casos graves, sin aviso previo.
-- **Si te suspenden** y crees que es un error, escribe al correo de contacto explicando tu caso; revisaremos la decisión. **[A COMPLETAR POR ASESORÍA: plazo y procedimiento]**
-- Cuando una ley lo exija, comunicaremos los hechos a las autoridades. En una emergencia llama primero al 112.
+- **En la app no se suben fotos.** Badulake no permite subir imágenes de personas, casas ni objetos.
+- **En el badulake**, nadie hace fotos ni vídeos de otras personas, ni de la casa o el lugar, sin su permiso expreso. Si alguien te pide que no la fotografíes, se respeta. Antes de publicar una foto en redes, pregunta a quien salga en ella; las fotos de menores no se publican nunca.
+- **Si compartes fotos de tus propios objetos** (por ejemplo, para enseñar qué llevarás), que sean tuyas o tengas permiso para usarlas, y que no muestren a otras personas, direcciones, matrículas ni documentos.
+- **Imágenes hechas con inteligencia artificial:** no se presentan como si fueran reales. Si una imagen está hecha o retocada con IA de forma que pueda confundir, hay que decirlo claramente junto a ella.
+- **Las imágenes que publica Badulake** (web, redes, campañas) tienen los derechos de uso y el permiso de las personas que aparecen. Badulake no usa fotos de banco de imágenes ni imágenes de IA que parezcan reales. Si apareces en una imagen de Badulake y quieres que se retire, escribe al correo de contacto.
+- Si EITB graba o fotografía un badulake (por ejemplo, para su serie documental), lo dirá antes y pedirá permiso por escrito a cada persona que salga. **[A COMPLETAR POR ASESORÍA: modelo de autorización de imagen]**
 
-## 11. Gratuidad, disponibilidad y cambios en la app
+## 11. Canal de denuncias y moderación
+
+Este apartado cumple con el Reglamento (UE) 2022/2065 de Servicios Digitales. **[A CONFIRMAR POR ASESORÍA: obligaciones concretas para un servicio como Badulake]**
+
+- **Cómo denunciar.** En cada badulake hay un botón **«Denunciar»**. Eliges un motivo (parece una estafa o piden dinero; contenido ofensivo o discriminatorio; enseña datos personales de alguien; algo ilegal o peligroso; es publicidad o está repetido; otro motivo) y, si quieres, explicas qué pasa en un texto corto. No hace falta dar tus datos: la denuncia va unida a tu cuenta, pero **nunca se le dice a la persona denunciada quién la ha hecho**. También puedes escribir al correo de contacto **[DATO DE EITB — PENDIENTE: correo de contacto]**, sobre todo si lo que quieres denunciar no es un badulake (por ejemplo, lo que pasó en una quedada).
+- **Contenido ilegal.** Si crees que algo es ilegal, dilo en la denuncia y explica por qué. Lo revisaremos con prioridad.
+- **Quién lo revisa.** Las denuncias las revisan **personas del equipo de Badulake**, no una máquina. No usamos sistemas automáticos para decidir sobre contenidos ni cuentas.
+- **Qué puede hacer el equipo**, según la gravedad: no hacer nada (si no incumple nada), **ocultar** el badulake (nadie más lo ve, no admite apuntes y su dirección deja de verse) o **suspender** la cuenta de quien lo organiza (no puede entrar y sus badulakes se ocultan). En casos graves, sin aviso previo.
+- **Cuándo.** Sobre todo ante: contenidos prohibidos (apartado 7), peticiones de dinero, acoso o amenazas, mentir sobre la edad, suplantación, abuso del servicio o repetición de incumplimientos.
+- **Si se toma una medida contra ti** te lo diremos y te explicaremos por qué: qué contenido o conducta, qué norma incumple y qué medida se toma. Quien organiza ve en su badulake oculto el aviso «El equipo de Badulake ha ocultado este badulake». **[A COMPLETAR POR ASESORÍA: forma y plazo del aviso con los motivos a la persona suspendida]**
+- **Reclamar.** Si crees que la decisión es un error, escribe al correo de contacto en los **6 meses** siguientes explicando tu caso. Otra persona del equipo la revisará y te responderemos **[A COMPLETAR POR ASESORÍA: plazo]**. Si no estás de acuerdo con la respuesta, puedes acudir a un órgano de resolución extrajudicial certificado o a los tribunales.
+- **Abusos del canal.** Si alguien denuncia una y otra vez cosas que claramente no incumplen nada, podemos dejar de atender sus denuncias durante un tiempo, después de avisarle.
+- **Autoridades.** Cuando una ley lo exija, comunicaremos los hechos a las autoridades. Si hay un peligro para la vida o la seguridad de alguien, avisaremos enseguida. En una emergencia llama primero al 112.
+- **Transparencia.** Publicaremos una vez al año cuántas denuncias hemos recibido, por qué motivos y qué medidas se tomaron, sin datos de nadie. **[A CONFIRMAR POR ASESORÍA: si es obligatorio para Badulake]**
+- **Punto de contacto** para autoridades y para quien use Badulake: **[DATO DE EITB — PENDIENTE: correo de contacto]**, en castellano y en euskera.
+
+## 12. Gratuidad, disponibilidad y cambios en la app
 
 - Badulake es **gratuita** y se ofrece tal cual: puede tener fallos o cortes, y puede cambiar o dejar de existir. Intentaremos avisar con tiempo y borrar los datos conforme a la Política de privacidad.
 - Si algún día añadimos funciones nuevas o de pago, lo diremos antes.
 
-## 12. Cambios en estas condiciones
+## 13. Cambios en estas condiciones
 
 Podemos cambiar estas condiciones. Los cambios importantes se avisarán en la web (y por correo si afectan a tu cuenta) **[A COMPLETAR POR ASESORÍA: antelación]**. Si sigues usando Badulake después, aceptas la nueva versión; si no estás de acuerdo, puedes borrar tu cuenta. Siempre estará publicada la versión vigente, con su fecha: **[A COMPLETAR POR ASESORÍA]**.
 
-## 13. Ley aplicable y contacto
+## 14. Ley aplicable y contacto
 
-Estas condiciones se rigen por la ley española. Para cualquier duda o reclamación escribe a **[A COMPLETAR POR ASESORÍA: correo]**. Los conflictos se someterán a los juzgados y tribunales que indica el Aviso legal, y si eres consumidora, a los de tu domicilio cuando la ley así lo establezca.
+Estas condiciones se rigen por la ley española. Para cualquier duda o reclamación escribe a **[DATO DE EITB — PENDIENTE: correo de contacto]**. Los conflictos se someterán a los juzgados y tribunales que indica el Aviso legal, y si eres consumidora, a los de tu domicilio cuando la ley así lo establezca.

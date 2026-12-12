@@ -616,3 +616,14 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - Lista de proveedores con su empresa (UE o EE. UU.) en `privacidad.md` §3. Datos que se piden: no sobra ninguno.
 - **Pendiente para OlaIA:** verificación en dos pasos en Vercel; contraseña mínima de 8 en la copia; y, antes del lanzamiento, probar con un correo real que la contraseña nueva solo se pueda poner desde el enlace del correo (propuesta en `seguridad.md` §19).
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-060 · Textos legales completos (borradores hasta que hable la Asesoría)
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 12.1; lo pidió Laura Melón):
+  - **Aviso legal:** los datos del titular (razón social, NIF, dirección, registro, correo y teléfono) llevan el marcador **[DATO DE EITB — PENDIENTE]**. Los da EITB: el correo a Iñako queda en borradores del Gmail del proyecto para que OlaIA lo envíe.
+  - **Condiciones de uso serias:** cómo funciona la app de principio a fin (buscar, apuntarse, lista de espera, confirmación a 5, cancelación automática, organizar, Modo badulake), un apartado nuevo de **fotos e imágenes** y el **canal de denuncias y moderación** según el Reglamento (UE) 2022/2065 de Servicios Digitales: cómo denunciar, revisión por personas, medidas, motivos a quien se le aplica una medida, reclamación en 6 meses, abusos del canal, autoridades, transparencia y punto de contacto. Se apoya en lo que ya hace la Tarea 13.
+  - **Cookies revisadas contra el código:** se añaden la cookie `badulake-volver` (1 día, enlaces compartidos), la de «Continuar con Google» (solo copia) y lo que se guarda en el navegador sin ser cookie (aviso de idioma, cambios del Modo badulake sin conexión y la página «sin conexión»). Siguen siendo solo técnicas: sin banner.
+  - **Normas de fotos** (`docs/legal/normas-fotos.md`): solo fotos con derechos y permiso de quien sale, sin fotos de banco ni imágenes de IA que parezcan reales, y las de IA marcadas.
+  - Los textos de la app (`Legal.*` de `es.json`, solo en castellano como hasta ahora) se rehacen desde los `.md`.
+- **Se mantiene:** son **borradores** hasta que hable la Asesoría Jurídica. En la web real siguen apagados `PRIVACY_NOTICE_READY` y `CUENTAS_ABIERTAS`.
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
