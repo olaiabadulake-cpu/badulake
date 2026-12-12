@@ -304,7 +304,8 @@
     "bring4": "Nëse askush nuk merr diçka tuajën, mund ta merrni përsëri ose ta lini për dhurim.",
     "trustTitle": "Para se të shkoni",
     "goingCount": "{count, plural, one {Shkon # person} other {Shkojnë # veta}}, përfshirë organizatorin.",
-    "organizerExperience": "{kind, select, ha_ido {Organizatori ka qenë tashmë në një badulake tjetër: i njeh rregullat.} other {Organizatori ka leje nga ekipi i Badulake për ta organizuar.}}"
+    "organizerExperience": "{kind, select, ha_ido {Organizatori ka qenë tashmë në një badulake tjetër: i njeh rregullat.} other {Organizatori ka leje nga ekipi i Badulake për ta organizuar.}}",
+    "listMore": "Këtu janë {count} badulake-t më të afërt, por ka më shumë. Kërkoni qytetin ose provincën tuaj për të parë ato në zonën tuaj."
   },
   "Nav": {
     "label": "Menuja kryesore",

@@ -304,7 +304,8 @@
     "bring4": "Jeśli nikt nie weźmie twojej rzeczy, możesz ją zabrać z powrotem albo zostawić do przekazania.",
     "trustTitle": "Zanim pójdziesz",
     "goingCount": "{count, plural, one {Idzie # osoba} few {Idą # osoby} many {Idzie # osób} other {Idzie # osoby}}, łącznie z osobą, która go organizuje.",
-    "organizerExperience": "{kind, select, ha_ido {Osoba, która go organizuje, była już na innym badulake – zna zasady.} other {Osoba, która go organizuje, ma zgodę zespołu Badulake.}}"
+    "organizerExperience": "{kind, select, ha_ido {Osoba, która go organizuje, była już na innym badulake – zna zasady.} other {Osoba, która go organizuje, ma zgodę zespołu Badulake.}}",
+    "listMore": "Tu jest {count} najbliższych badulake, ale jest ich więcej. Wyszukaj swoje miasto lub prowincję, żeby zobaczyć te w okolicy."
   },
   "Nav": {
     "label": "Menu główne",

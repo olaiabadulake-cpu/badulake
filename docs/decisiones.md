@@ -718,3 +718,13 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Comprobado:** `e2e/encontrar.spec.ts` en la copia (cada página sigue diciendo su título, su lengua y sus versiones) y la descripción nueva en el código de la página.
 - **Para más adelante:** medir con Search Console, cuando la web real esté abierta, qué frases traen visitas, y ajustar.
 - **Propuso:** Ana García · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-070 · Prueba de crecimiento: la lista de badulakes aguanta miles (y no fallaba solo con pocos)
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 16.2; lo pidieron Laura Lacarra y Ruth del Campo): prueba de carga en la copia con **3.000 badulakes** y hasta **200 personas cargando la lista en el mismo segundo** (`app/scripts/carga-crecer.mjs`, resultados en [carga.md §3.c](carga.md)).
+  - **Fallo encontrado:** con 3.000 la lista **fallaba siempre**, porque mandaba todos los identificadores en la dirección. Además, a partir de 1.000 no salían los demás, porque Supabase no devuelve más filas.
+  - **Arreglo:** la base de datos busca por zona y devuelve los **200 más próximos** (`supabase/lista.sql`: `lista_badulakes` con los permisos de quien llama, `sin_tildes` e índice por fecha). Si hay más, la página pide buscar por ciudad o provincia (44 lenguas). La consulta está en `app/src/lib/lista.ts`, para medirla igual que la hace la página.
+  - **Resultado:** 0 errores en todas las pruebas; 0,2 s para una persona y 0,9 s de mediana con 20 a la vez, con 3.000 badulakes. Con 200 a la vez no falla, pero tarda unos 10 s, por la máquina pequeña del plan gratuito de Supabase.
+  - SQL ejecutado en la copia y, con todas las pruebas bien, en la real. Los 3.000 de la copia, borrados.
+- **Pendiente para OlaIA y Adrián:** si se espera un pico grande (después de la tele), pasar el proyecto real al plan Pro de Supabase. Es la misma decisión que las copias de seguridad (D-065).
+- **Propusieron:** Laura Lacarra y Ruth del Campo · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

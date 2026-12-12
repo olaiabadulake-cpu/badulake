@@ -304,7 +304,8 @@
     "bring4": "Dacă nimeni nu ia ceva de-al tău, îl poți lua înapoi sau îl poți lăsa pentru donație.",
     "trustTitle": "Înainte să mergi",
     "goingCount": "{count, plural, one {Merge # persoană} few {Merg # persoane} other {Merg # de persoane}}, inclusiv cine îl organizează.",
-    "organizerExperience": "{kind, select, ha_ido {Cine îl organizează a mai fost la un alt badulake: cunoaște regulile.} other {Cine îl organizează are permisiunea echipei Badulake.}}"
+    "organizerExperience": "{kind, select, ha_ido {Cine îl organizează a mai fost la un alt badulake: cunoaște regulile.} other {Cine îl organizează are permisiunea echipei Badulake.}}",
+    "listMore": "Aici apar următoarele {count} badulakes, dar sunt mai multe. Caută orașul sau provincia ta ca să le vezi pe cele din zona ta."
   },
   "Nav": {
     "label": "Meniu principal",

@@ -60,6 +60,34 @@ Traducido: igual de seguro que antes (nadie se pasa del cupo ni recibe un error)
 
 - **Límite de Supabase al crear cuentas:** unas 30 cada 5 minutos por conexión, así que preparar las 121 tardó 18 minutos (el programa espera solo). Es un límite de la prueba, no de apuntarse.
 
+## 3.c ¿Y si crece mucho? Miles de badulakes y mucha gente mirando (Tarea 16.2, 12/12/2026, D-070)
+
+Lo pidieron Laura Lacarra y Ruth del Campo: no basta con el día de Sant Boi; hay que saber qué pasa si Badulake se hace grande. Se probó **en la copia de pruebas** (D-011) con `app/scripts/carga-crecer.mjs`: una cuenta inventada, **3.000 badulakes publicados** de 10 provincias metidos con SQL solo en la copia, y la misma consulta que hace la página «Próximos badulakes» (`app/src/lib/lista.ts`), la mitad de las veces buscando «Bizkaia».
+
+**Lo que se encontró (antes de cambiar nada):** con 3.000 badulakes **la lista fallaba siempre** (200 de 200 intentos). La página pedía todos los badulakes futuros y luego preguntaba «¿en cuáles estoy apuntada?» mandando todos sus identificadores dentro de la dirección, que se hacía demasiado larga. Y aunque no hubiera fallado, Supabase nunca devuelve más de 1.000 filas, así que a partir del 1.001 no salían, sin avisar. Con los pocos badulakes de hoy no se notaba.
+
+**Arreglo** (`supabase/lista.sql`, ejecutado en la copia y después en la real):
+- La base de datos busca la zona (sin tildes ni mayúsculas, como antes) y devuelve **solo los 200 más próximos**; si hay más, la página lo dice y pide buscar por ciudad o provincia (`Badulake.listMore`, 44 lenguas).
+- «¿En cuáles estoy apuntada?» ya no manda identificadores: las reglas de acceso solo dejan leer las inscripciones propias.
+- Índice por fecha, para ordenar sin recorrer toda la tabla.
+
+**Resultados con 3.000 badulakes, después del arreglo** (tiempo de la consulta completa de la lista, desde el Mac a Frankfurt):
+
+| Personas cargando la lista en el mismo segundo | Listas bien | Errores | Mediana | El 95 % en menos de |
+|---|---|---|---|---|
+| 1 | 5 de 5 | 0 | 0,2 s | 0,25 s |
+| 20 | 100 de 100 | 0 | 0,9 s | 2,1 s |
+| 50 | 200 de 200 | 0 | 2,1 s | 10,4 s |
+| 200 | 600 de 600 | 0 | 9,2 s | 11,4 s |
+
+La página entera en el navegador (copia, con 3.000): lista en 0,7 s, búsqueda por provincia en 0,7 s, búsqueda por ciudad en 0,6 s (60 resultados) y «coruna» encuentra «A Coruña».
+
+**Qué quiere decir:** el tamaño ya no importa. Con 3.000 badulakes la lista tarda lo mismo que con 3, y nunca falla. Lo que limita es **cuánta gente pulsa en el mismo segundo**: el plan gratuito de Supabase tiene una máquina muy pequeña y compartida. 20 personas a la vez van bien. 200 a la vez no fallan, pero esperan unos 10 segundos. Para hacerse una idea, 200 personas en el mismo segundo serían 12.000 por minuto: un pico así solo llegaría justo después de salir en la tele.
+- **Si Badulake crece de verdad:** pasar el proyecto real al **plan Pro de Supabase** (25 $ al mes, máquina más grande y copias de seguridad, ver seguridad.md §21.3), y **antes de abrir las cuentas** subir el límite de entradas de Supabase (§21.4). Es la misma decisión pendiente para OlaIA y Adrián.
+- Lo que no se probó: crear miles de cuentas (Supabase solo deja unas 30 cada 5 minutos desde una conexión, ver §5) ni la web publicada (Vercel pide avisar antes de una prueba de carga, ver §1).
+
+**Para repetirla** (desde `app/`, solo contra la copia): `node scripts/carga-crecer.mjs crear`, meter los badulakes con `supabase/pruebas/relleno-crecer.sql` (cambiando el correo por el de la cuenta creada), `node scripts/carga-crecer.mjs medir 50 4` y `node scripts/carga-crecer.mjs borrar` (se borra la cuenta y sus 3.000 badulakes).
+
 ## 4. Web publicada (comprobación suave)
 
 Tras publicar (commit `c604bda`), 100 visitas en total (25 por página, 5 a la vez) a la web de verdad:

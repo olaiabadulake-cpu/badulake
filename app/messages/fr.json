@@ -304,7 +304,8 @@
     "bring4": "Si personne ne prend un de vos objets, vous pouvez le reprendre ou le laisser pour un don.",
     "trustTitle": "Avant d'y aller",
     "goingCount": "{count, plural, one {# personne y va} other {# personnes y vont}}, en comptant la personne qui l'organise.",
-    "organizerExperience": "{kind, select, ha_ido {La personne qui l'organise a déjà participé à un autre badulake : elle en connaît les règles.} other {La personne qui l'organise a l'autorisation de l'équipe Badulake.}}"
+    "organizerExperience": "{kind, select, ha_ido {La personne qui l'organise a déjà participé à un autre badulake : elle en connaît les règles.} other {La personne qui l'organise a l'autorisation de l'équipe Badulake.}}",
+    "listMore": "Voici les {count} prochains badulakes, mais il y en a d'autres. Cherchez votre ville ou votre province pour voir ceux de votre coin."
   },
   "Nav": {
     "label": "Menu principal",

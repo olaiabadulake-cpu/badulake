@@ -4,7 +4,8 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link, redirect } from "@/i18n/navigation";
-import { accountsOpen, createSupabase, getCurrentUser, idsOf } from "@/lib/supabase/server";
+import { accountsOpen, createSupabase, getCurrentUser } from "@/lib/supabase/server";
+import { LIMITE_LISTA, consultaLista } from "@/lib/lista";
 import { PROVINCIAS, normalize } from "@/lib/provincias";
 import { NearMe } from "./near-me";
 import { estadoVisible, plazasLibres } from "@/lib/reglas";
@@ -38,39 +39,6 @@ async function List({ searchParams }: Pick<PageProps<"/[locale]/badulakes">, "se
   const nav = await getTranslations("Nav");
   const supabase = await createSupabase();
   const now = new Date();
-  // RLS: se ven los publicados y mis borradores (para poder encontrarlos, docs/recorridos.md).
-  // Quién organiza cada uno no se puede leer (D-024): solo sé cuáles son míos.
-  const [{ data: rows }, { data: ownIds }] = await Promise.all([
-    supabase
-      .from("badulakes")
-      .select("id, titulo, fecha_hora, zona, plazas, estado")
-      .gt("fecha_hora", now.toISOString())
-      .order("fecha_hora", { ascending: true }),
-    supabase.rpc("mis_badulakes"),
-  ]);
-  const own = new Set(idsOf(ownIds));
-  const ids = (rows ?? []).map((r) => r.id);
-  // Solo el número de plazas ocupadas de cada badulake (supabase/seguridad.sql).
-  type Count = { badulake_id: string; ocupadas: number };
-  const counts: Count[] = ids.length
-    ? ((await supabase.rpc("plazas_ocupadas", { p_ids: ids })).data as Count[] | null) ?? []
-    : [];
-  const taken = new Map((counts ?? []).map((c) => [c.badulake_id, c.ocupadas ?? 0]));
-  // RLS: solo se leen mis propias inscripciones.
-  const { data: mine } = ids.length
-    ? await supabase.from("inscripciones").select("badulake_id").in("badulake_id", ids)
-    : { data: [] };
-  const joined = new Set((mine ?? []).map((m) => m.badulake_id));
-  // Mi puesto en las listas de espera (solo los míos, Tarea 20).
-  type Wait = { badulake_id: string; puesto: number };
-  const waits: Wait[] = ids.length
-    ? ((await supabase.rpc("mi_espera", { p_ids: ids })).data as Wait[] | null) ?? []
-    : [];
-  const waiting = new Map(waits.map((w) => [w.badulake_id, w.puesto]));
-  // Los cancelados solo se enseñan a quien tenía que ver con ellos (para que vea el aviso).
-  const visible = (rows ?? []).filter(
-    (b) => b.estado !== "cancelado" || own.has(b.id) || joined.has(b.id) || waiting.has(b.id),
-  );
   // Buscar por zona (Tarea 6.2, D-043): ciudad, pueblo, barrio o provincia, sin tildes ni
   // mayúsculas, sobre el título (que es el lugar, D-037) y el barrio. «Cerca de mí» llega como
   // código de provincia y busca cualquiera de sus nombres (Bizkaia o Vizcaya…).
@@ -79,12 +47,10 @@ async function List({ searchParams }: Pick<PageProps<"/[locale]/badulakes">, "se
   const province = typeof prov === "string" ? PROVINCIAS.find((p) => p.code === prov) : undefined;
   const words = province ? province.names.map(normalize) : query ? [normalize(query)] : [];
   const place = province ? province.names[0] : query;
-  const shown = words.length
-    ? visible.filter((b) => {
-        const hay = normalize(`${b.titulo} ${b.zona}`);
-        return words.some((w) => hay.includes(w));
-      })
-    : visible;
+  // La búsqueda la hace la base de datos y solo vuelven los próximos (Tarea 16.2, D-070):
+  // con miles de badulakes, la lista sigue cargando igual de rápido (lib/lista.ts).
+  // RLS: se ven los publicados y mis borradores; quién organiza no se puede leer (D-024).
+  const { rows: shown, hayMas, own, taken, joined, waiting } = await consultaLista(supabase, words);
   const fmt = new Intl.DateTimeFormat(await contentLang(), {
     dateStyle: "full", timeStyle: "short", timeZone: "Europe/Madrid",
   });
@@ -111,7 +77,7 @@ async function List({ searchParams }: Pick<PageProps<"/[locale]/badulakes">, "se
     </section>
   );
 
-  if (visible.length === 0) {
+  if (shown.length === 0 && words.length === 0) {
     return (
       <>
         <p role="status" className="text-lg">{t("listEmpty")}</p>
@@ -168,6 +134,7 @@ async function List({ searchParams }: Pick<PageProps<"/[locale]/badulakes">, "se
         );
       })}
     </ul>
+    {hayMas && <p role="status" className="ayuda">{t("listMore", { count: LIMITE_LISTA })}</p>}
     </>
   );
 }

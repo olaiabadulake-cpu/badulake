@@ -304,7 +304,8 @@
     "bring4": "Mura dtógann duine ar bith rud de do chuid, is féidir leat é a thabhairt abhaile nó é a fhágáil le bronnadh.",
     "trustTitle": "Sula dtéann tú",
     "goingCount": "{count, plural, one {Tá # duine ag dul} two {Tá # dhuine ag dul} few {Tá # dhuine ag dul} many {Tá # nduine ag dul} other {Tá # duine ag dul}}, an t-eagraí san áireamh.",
-    "organizerExperience": "{kind, select, ha_ido {Bhí an t-eagraí ag badulake eile cheana: tá na rialacha ar eolas aige.} other {Tá cead ag an eagraí ó fhoireann Badulake é a eagrú.}}"
+    "organizerExperience": "{kind, select, ha_ido {Bhí an t-eagraí ag badulake eile cheana: tá na rialacha ar eolas aige.} other {Tá cead ag an eagraí ó fhoireann Badulake é a eagrú.}}",
+    "listMore": "Seo na {count} badulake is gaire, ach tá tuilleadh ann. Cuardaigh do bhaile nó do chúige chun na cinn i do cheantar a fheiceáil."
   },
   "Nav": {
     "label": "Príomh-roghchlár",

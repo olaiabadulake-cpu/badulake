@@ -304,7 +304,8 @@
     "bring4": "Če kakšne tvoje stvari nihče ne vzame, jo lahko odneseš nazaj ali jo pustiš za darovanje.",
     "trustTitle": "Preden greš",
     "goingCount": "{count, plural, one {Gre # oseba} two {Gresta # osebi} few {Gredo # osebe} other {Gre # oseb}}, vključno z osebo, ki srečanje organizira.",
-    "organizerExperience": "{kind, select, ha_ido {Oseba, ki srečanje organizira, je že bila na drugem badulaku: pozna pravila.} other {Oseba, ki srečanje organizira, ima dovoljenje ekipe Badulake.}}"
+    "organizerExperience": "{kind, select, ha_ido {Oseba, ki srečanje organizira, je že bila na drugem badulaku: pozna pravila.} other {Oseba, ki srečanje organizira, ima dovoljenje ekipe Badulake.}}",
+    "listMore": "Tukaj je {count} najbližjih badulakov, a jih je več. Poišči svoje mesto ali provinco, da vidiš tiste v svoji okolici."
   },
   "Nav": {
     "label": "Glavni meni",

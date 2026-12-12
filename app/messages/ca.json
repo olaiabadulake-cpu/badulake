@@ -304,7 +304,8 @@
     "bring4": "Si alguna cosa teva no se l'endu ningú, la pots tornar a endur-te o deixar-la per donar-la.",
     "trustTitle": "Abans d'anar-hi",
     "goingCount": "{count, plural, one {Hi va # persona} other {Hi van # persones}}, comptant qui l'organitza.",
-    "organizerExperience": "{kind, select, ha_ido {Qui l'organitza ja ha anat a un altre badulake: en coneix les regles.} other {Qui l'organitza té permís de l'equip de Badulake per organitzar.}}"
+    "organizerExperience": "{kind, select, ha_ido {Qui l'organitza ja ha anat a un altre badulake: en coneix les regles.} other {Qui l'organitza té permís de l'equip de Badulake per organitzar.}}",
+    "listMore": "Aquí surten els {count} badulakes més propers, però n'hi ha més. Cerca la teva ciutat o província per veure els de la teva zona."
   },
   "Nav": {
     "label": "Menú principal",

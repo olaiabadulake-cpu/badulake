@@ -304,7 +304,8 @@
     "bring4": "Se algo teu non o leva ninguén, podes volver levalo ou deixalo para doar.",
     "trustTitle": "Antes de ir",
     "goingCount": "{count, plural, one {Vai # persoa} other {Van # persoas}}, contando a quen o organiza.",
-    "organizerExperience": "{kind, select, ha_ido {Quen o organiza xa foi a outro badulake: coñece as regras.} other {Quen o organiza ten permiso do equipo de Badulake para organizar.}}"
+    "organizerExperience": "{kind, select, ha_ido {Quen o organiza xa foi a outro badulake: coñece as regras.} other {Quen o organiza ten permiso do equipo de Badulake para organizar.}}",
+    "listMore": "Aquí saen os {count} badulakes máis próximos, pero hai máis. Busca a túa cidade ou provincia para ver os da túa zona."
   },
   "Nav": {
     "label": "Menú principal",

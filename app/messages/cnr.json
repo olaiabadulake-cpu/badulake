@@ -304,7 +304,8 @@
     "bring4": "Ako nešto vaše niko ne uzme, možete to vratiti kući ili ostaviti za doniranje.",
     "trustTitle": "Prije nego odete",
     "goingCount": "{count, plural, one {Ide # osoba} few {Idu # osobe} other {Ide # osoba}}, uključujući osobu koja organizuje.",
-    "organizerExperience": "{kind, select, ha_ido {Osoba koja organizuje već je bila na drugom badulakeu: zna pravila.} other {Osoba koja organizuje ima dozvolu tima Badulakea za organizovanje.}}"
+    "organizerExperience": "{kind, select, ha_ido {Osoba koja organizuje već je bila na drugom badulakeu: zna pravila.} other {Osoba koja organizuje ima dozvolu tima Badulakea za organizovanje.}}",
+    "listMore": "Ovdje je narednih {count} badulakea, ali ih ima više. Potražite svoj grad ili pokrajinu da vidite one u svojoj blizini."
   },
   "Nav": {
     "label": "Glavni meni",

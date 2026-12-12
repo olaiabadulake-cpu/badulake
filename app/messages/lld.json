@@ -304,7 +304,8 @@
     "bring4": "Sc'ël é valch de tü che degügn ne tol, pos-te le tó dô o le lascè por le donè.",
     "trustTitle": "Dant che jí",
     "goingCount": "{count, plural, one {Va # porsona} other {Va # porsones}}, cun chël che l'organisea.",
-    "organizerExperience": "{kind, select, ha_ido {Chël che l'organisea é bele stat pro n auter badulake: al conësc la regoles.} other {Chël che l'organisea à le permís dl grup de Badulake.}}"
+    "organizerExperience": "{kind, select, ha_ido {Chël che l'organisea é bele stat pro n auter badulake: al conësc la regoles.} other {Chël che l'organisea à le permís dl grup de Badulake.}}",
+    "listMore": "Chilò él i {count} badulakes plü dlungia, mo al n'é deplü. Chir tua cité o provinzia por odëi chi de tua zona."
   },
   "Nav": {
     "label": "Menü prinzipal",

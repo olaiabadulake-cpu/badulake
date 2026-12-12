@@ -304,7 +304,8 @@
     "bring4": "Jos kukaan ei ota jotain tavaraasi, voit viedä sen takaisin tai jättää lahjoitettavaksi.",
     "trustTitle": "Ennen kuin menet",
     "goingCount": "{count, plural, one {Mukana on # henki} other {Mukana on # henkeä}}, järjestäjä mukaan lukien.",
-    "organizerExperience": "{kind, select, ha_ido {Järjestäjä on jo käynyt toisessa badulakessa: säännöt ovat tuttuja.} other {Järjestäjällä on Badulake-tiimin lupa järjestää.}}"
+    "organizerExperience": "{kind, select, ha_ido {Järjestäjä on jo käynyt toisessa badulakessa: säännöt ovat tuttuja.} other {Järjestäjällä on Badulake-tiimin lupa järjestää.}}",
+    "listMore": "Tässä ovat seuraavat {count} badulakea, mutta niitä on enemmän. Hae kaupunkisi tai maakuntasi nimellä nähdäksesi lähialueesi badulaket."
   },
   "Nav": {
     "label": "Päävalikko",

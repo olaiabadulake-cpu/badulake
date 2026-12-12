@@ -304,7 +304,8 @@
     "bring4": "Hvis ingen tar noe av ditt, kan du ta det med hjem igjen eller la det bli gitt bort.",
     "trustTitle": "Før du drar",
     "goingCount": "{count, plural, one {# person skal dit} other {# personer skal dit}}, inkludert arrangøren.",
-    "organizerExperience": "{kind, select, ha_ido {Arrangøren har allerede vært på en annen badulake: Vedkommende kjenner reglene.} other {Arrangøren har tillatelse fra Badulake-teamet til å arrangere.}}"
+    "organizerExperience": "{kind, select, ha_ido {Arrangøren har allerede vært på en annen badulake: Vedkommende kjenner reglene.} other {Arrangøren har tillatelse fra Badulake-teamet til å arrangere.}}",
+    "listMore": "Her er de neste {count} badulakes, men det finnes flere. Søk etter byen eller provinsen din for å se dem i ditt område."
   },
   "Nav": {
     "label": "Hovedmeny",

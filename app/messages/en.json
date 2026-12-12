@@ -304,7 +304,8 @@
     "bring4": "If nobody takes any of your things, you can take them back home or leave them to be donated.",
     "trustTitle": "Before you go",
     "goingCount": "{count, plural, one {# person is going} other {# people are going}}, including the organiser.",
-    "organizerExperience": "{kind, select, ha_ido {The organiser has already been to another badulake, so they know the rules.} other {The organiser has permission from the Badulake team to organise.}}"
+    "organizerExperience": "{kind, select, ha_ido {The organiser has already been to another badulake, so they know the rules.} other {The organiser has permission from the Badulake team to organise.}}",
+    "listMore": "Here are the next {count} badulakes, but there are more. Search for your town or province to see the ones near you."
   },
   "Nav": {
     "label": "Main menu",

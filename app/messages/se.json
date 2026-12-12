@@ -304,7 +304,8 @@
     "bring4": "Jus ii oktage váldde du diŋgga, de sáhtát váldit dan ruovttoluotta dahje guođđit dan skeŋkemii.",
     "trustTitle": "Ovdal go manat",
     "goingCount": "{count, plural, one {# olmmoš boahtá} two {# olbmo bohtiba} other {# olbmo bohtet}}, lágideaddji maid.",
-    "organizerExperience": "{kind, select, ha_ido {Lágideaddji lea juo leamaš eará badulakes: son dovdá njuolggadusaid.} other {Lágideaddjis lea Badulake-joavkku lohpi lágidit.}}"
+    "organizerExperience": "{kind, select, ha_ido {Lágideaddji lea juo leamaš eará badulakes: son dovdá njuolggadusaid.} other {Lágideaddjis lea Badulake-joavkku lohpi lágidit.}}",
+    "listMore": "Dás leat boahtte {count} badulake, muhto leat eambbo. Oza iežat gávpoga dahje provinssa vai oainnát du guovllu badulakeid."
   },
   "Nav": {
     "label": "Váldofállu",

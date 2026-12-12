@@ -304,7 +304,8 @@
     "bring4": "Se arrés non s'emporte quauquarren tòn, pòs tornar-te'n o deishar-lo entà dar-lo.",
     "trustTitle": "Abans d'anar-i",
     "goingCount": "{count, plural, one {I va # persona} other {I van # persones}}, comptant a qui l'organize.",
-    "organizerExperience": "{kind, select, ha_ido {Qui l'organize ja a anat a un aute badulake: ne coneish es règles.} other {Qui l'organize a permís der equip de Badulake entà organizar.}}"
+    "organizerExperience": "{kind, select, ha_ido {Qui l'organize ja a anat a un aute badulake: ne coneish es règles.} other {Qui l'organize a permís der equip de Badulake entà organizar.}}",
+    "listMore": "Aciu gessen es {count} badulakes mès pròches, mès n'i a mès. Cerca era tua ciutat o província entà veir es dera tua zòna."
   },
   "Nav": {
     "label": "Menú principau",

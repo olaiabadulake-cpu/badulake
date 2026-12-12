@@ -72,3 +72,5 @@ Opcional, más adelante: en Vercel se puede hacer que la web no se publique hast
 ## Coste
 
 **0 €.** GitHub Actions es gratis en repositorios públicos; Playwright y la herramienta de pruebas de Node son libres.
+
+**Prueba de crecimiento (Tarea 16.2, D-070):** no va en la tanda automática porque necesita meter 3.000 badulakes en la copia con SQL. Se repite a mano con `app/scripts/carga-crecer.mjs` y `supabase/pruebas/relleno-crecer.sql`; pasos y resultados en [carga.md §3.c](carga.md).

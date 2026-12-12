@@ -304,7 +304,8 @@
     "bring4": "Wenn niemer ebbis vun dir mìtnìmmt, kànnsch's widder mìtnamme oder zum Spände do lonn.",
     "trustTitle": "Bevor dü hìgohsch",
     "goingCount": "{count, plural, one {S'chunnt # Person} other {S'chömme # Litt}}, mìt dr Person, wo's organisiert.",
-    "organizerExperience": "{kind, select, ha_ido {D'Person, wo's organisiert, isch scho bi eme àndere badulake gsi: Sie kennt d'Regle.} other {D'Person, wo's organisiert, hett d'Erlaubnis vum Badulake-Team.}}"
+    "organizerExperience": "{kind, select, ha_ido {D'Person, wo's organisiert, isch scho bi eme àndere badulake gsi: Sie kennt d'Regle.} other {D'Person, wo's organisiert, hett d'Erlaubnis vum Badulake-Team.}}",
+    "listMore": "Do sìn di nächschte {count} Badulakes, àwer's gìtt meh. Suech dini Stàdt oder Provinz, fer die ìn dinere Gegend z'sahn."
   },
   "Nav": {
     "label": "Hauptmenü",

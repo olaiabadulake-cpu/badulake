@@ -304,7 +304,8 @@
     "bring4": "As nimmen wat fan dy meinimt, kinst it wer meinimme of efterlitte om te skinken.",
     "trustTitle": "Foardatst giest",
     "goingCount": "{count, plural, one {Der giet # persoan} other {Der geane # persoanen}}, de organisator meirekkene.",
-    "organizerExperience": "{kind, select, ha_ido {De organisator hat al by in oare badulake west: dy ken de regels.} other {De organisator hat tastimming fan it Badulake-team om te organisearjen.}}"
+    "organizerExperience": "{kind, select, ha_ido {De organisator hat al by in oare badulake west: dy ken de regels.} other {De organisator hat tastimming fan it Badulake-team om te organisearjen.}}",
+    "listMore": "Hjir steane de earstfolgjende {count} badulakes, mar der binne mear. Siik op dyn stêd of provinsje om dy by dy yn 'e buert te sjen."
   },
   "Nav": {
     "label": "Haadmenu",

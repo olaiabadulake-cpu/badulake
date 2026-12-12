@@ -304,7 +304,8 @@
     "bring4": "Ak si nejakú tvoju vec nikto nevezme, môžeš si ju vziať späť alebo ju nechať na darovanie.",
     "trustTitle": "Skôr než pôjdeš",
     "goingCount": "{count, plural, one {Ide # človek} few {Idú # ľudia} other {Ide # ľudí}}, vrátane toho, kto stretnutie organizuje.",
-    "organizerExperience": "{kind, select, ha_ido {Ten, kto stretnutie organizuje, už bol na inom badulaku: pozná pravidlá.} other {Ten, kto stretnutie organizuje, má od tímu Badulake povolenie ho organizovať.}}"
+    "organizerExperience": "{kind, select, ha_ido {Ten, kto stretnutie organizuje, už bol na inom badulaku: pozná pravidlá.} other {Ten, kto stretnutie organizuje, má od tímu Badulake povolenie ho organizovať.}}",
+    "listMore": "Tu je {count} najbližších badulakov, ale je ich viac. Vyhľadaj svoje mesto alebo provinciu a uvidíš tie vo svojom okolí."
   },
   "Nav": {
     "label": "Hlavné menu",

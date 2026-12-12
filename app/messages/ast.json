@@ -304,7 +304,8 @@
     "bring4": "Si daqué tuyo nun se lo lleva naide, pues volver llevalo o dexalo pa donar.",
     "trustTitle": "Enantes dir",
     "goingCount": "{count, plural, one {Va # persona} other {Van # persones}}, contando a quien lu organiza.",
-    "organizerExperience": "{kind, select, ha_ido {Quien lu organiza yá foi a otru badulake: conoz les regles.} other {Quien lu organiza tien permisu del equipu de Badulake pa organizar.}}"
+    "organizerExperience": "{kind, select, ha_ido {Quien lu organiza yá foi a otru badulake: conoz les regles.} other {Quien lu organiza tien permisu del equipu de Badulake pa organizar.}}",
+    "listMore": "Equí salen los {count} badulakes más cercanos, pero hai más. Busca la to ciudá o provincia pa ver los de la to zona."
   },
   "Nav": {
     "label": "Menú principal",

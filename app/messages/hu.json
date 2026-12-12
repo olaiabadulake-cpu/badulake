@@ -304,7 +304,8 @@
     "bring4": "Ha a holmidat senki sem viszi el, hazaviheted, vagy itt hagyhatod adományozásra.",
     "trustTitle": "Mielőtt elmész",
     "goingCount": "{count, plural, other {# ember megy}}, a szervezővel együtt.",
-    "organizerExperience": "{kind, select, ha_ido {A szervező már volt másik badulakén: ismeri a szabályokat.} other {A szervezőnek a Badulake csapata engedélyt adott a szervezésre.}}"
+    "organizerExperience": "{kind, select, ha_ido {A szervező már volt másik badulakén: ismeri a szabályokat.} other {A szervezőnek a Badulake csapata engedélyt adott a szervezésre.}}",
+    "listMore": "Itt a következő {count} badulake látható, de több is van. Keress rá a városodra vagy tartományodra, hogy lásd a környékbelieket."
   },
   "Nav": {
     "label": "Főmenü",

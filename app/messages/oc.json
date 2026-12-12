@@ -304,7 +304,8 @@
     "bring4": "Se degun pren pas una causa tieuna, la pòdes tornar emportar o la daissar per la donar.",
     "trustTitle": "Abans d'i anar",
     "goingCount": "{count, plural, one {I va # persona} other {I van # personas}}, en comptant la persona que l'organiza.",
-    "organizerExperience": "{kind, select, ha_ido {La persona que l'organiza es ja anada a un autre badulake: ne coneis las règlas.} other {La persona que l'organiza a la permission de l'equipa de Badulake.}}"
+    "organizerExperience": "{kind, select, ha_ido {La persona que l'organiza es ja anada a un autre badulake: ne coneis las règlas.} other {La persona que l'organiza a la permission de l'equipa de Badulake.}}",
+    "listMore": "Aicí i a los {count} badulakes mai pròches, mas n'i a mai. Cèrca ta vila o ta província per veire los de ton airal."
   },
   "Nav": {
     "label": "Menut principal",

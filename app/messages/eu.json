@@ -335,7 +335,8 @@
     "bring4": "Zure gauzaren bat inork eramaten ez badu, berriro eraman dezakezu edo dohaintzan emateko utzi.",
     "trustTitle": "Joan aurretik",
     "goingCount": "{count, plural, one {Pertsona bat doa} other {# pertsona doaz}}, antolatzailea barne.",
-    "organizerExperience": "{kind, select, ha_ido {Antolatzailea beste badulake batean egon da jada: arauak ezagutzen ditu.} other {Antolatzaileak Badulake taldearen baimena du antolatzeko.}}"
+    "organizerExperience": "{kind, select, ha_ido {Antolatzailea beste badulake batean egon da jada: arauak ezagutzen ditu.} other {Antolatzaileak Badulake taldearen baimena du antolatzeko.}}",
+    "listMore": "Hemen hurbilen dauden {count} badulakeak ageri dira, baina gehiago daude. Bilatu zure hiria edo probintzia zure ingurukoak ikusteko."
   },
   "Nav": {
     "label": "Menu nagusia",
