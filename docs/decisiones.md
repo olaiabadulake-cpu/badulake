@@ -646,3 +646,20 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - **Después** (misma medida): ~330 KB, el contenido se ve en ~0,8 s y todo está cargado en ~2 s en todas las páginas medidas (portada, «Qué es», condiciones, entrar, registro, búlgaro).
   - Una prueba automática nueva vigila que siga así (menos de 2,5 s para verse y de 450 KB).
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-063 · Lógica al código: las reglas en la app, la seguridad y el candado en la base de datos
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 19.1; lo pidieron Rafa y Javi):
+  - **Las reglas, en la app** (`app/src/lib/reglas.ts`, con 9 pruebas en `app/tests/reglas.test.ts`): cupo (quien organiza cuenta como una persona más), cuándo hay plaza y cuándo se va a la lista de espera, orden de la lista, estado que se enseña (confirmado con 5, terminado 2 horas después), cuándo se cancela solo, quién puede cancelar o borrarse, y el formulario de crear (de 5 a 10 plazas, 48 horas de margen **exactas en hora de Madrid**, con su horario de verano; antes era aproximado). Las pantallas y las acciones solo las usan.
+  - **En la base de datos solo queda** (`supabase/logica-al-codigo.sql`):
+    - la seguridad: cada persona solo escribe lo suyo, y solo donde puede;
+    - el último candado del cupo: bloquea el badulake, cuenta y responde «lleno»;
+    - lo que no puede esperar a que alguien abra la app: que entre la primera de la lista al borrarse alguien, la cancelación automática cada 10 minutos y el borrado de datos caducados.
+    - Se borran `apuntarme()` y `cancelar_mi_badulake()`, que lo decidían todo dentro.
+  - **Apuntarse ahora:** la app decide «plaza» o «lista de espera» y escribe. Si mientras tanto alguien coge la última plaza (o se libera una), el candado responde y la app vuelve a intentarlo.
+  - **Los mismos números en los dos sitios:** una prueba lee los `.sql` y avisa si alguien cambia 48 h, 24 h, el mínimo de 5 o las plazas en un sitio y no en el otro.
+- **Comprobado:**
+  - En la copia, con pruebas que se saltan la app y escriben directamente (`app/e2e/candado.spec.ts`): nadie apunta a otra persona, ni se cuela en un borrador o en uno cancelado, ni en lo suyo; nadie pasa del cupo; nadie va a la lista con plazas libres; nadie se cuela en la lista; solo quien organiza cancela; la dirección se borra.
+  - La prueba de 120 personas a la vez: ver [carga.md](carga.md).
+  - Ejecutado primero en la copia y, con todo bien, en la real.
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

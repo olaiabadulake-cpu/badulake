@@ -1,7 +1,9 @@
-// Estado «terminado» (Tarea 6.1): no se guarda, se calcula, igual que «confirmado» (D-032).
-// Un badulake publicado está terminado 2 horas después de empezar (lo que dura en el calendario).
-export const DURATION_MS = 2 * 3600_000;
+// Estado «terminado» (Tarea 6.1). Desde la Tarea 19.1 (D-063) las reglas viven en reglas.ts;
+// esto se queda como atajo para las pantallas que ya lo usaban.
+import { DURACION_H, haTerminado } from "./reglas";
+
+export const DURATION_MS = DURACION_H * 3600_000;
 
 export function isFinished(fechaHora: string, now: Date): boolean {
-  return new Date(fechaHora).getTime() + DURATION_MS <= now.getTime();
+  return haTerminado({ fecha_hora: fechaHora }, now);
 }

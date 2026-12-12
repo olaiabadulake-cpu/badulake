@@ -1,6 +1,6 @@
 # ¿Aguanta Badulake el día de Sant Boi? (Tarea 18)
 
-**Resumen:** sí. La parte pública (portada, «Qué es un badulake» y la página del QR) aguanta de sobra a 200 personas entrando a la vez. La parte con cuenta también: 120 personas apuntándose a la vez a un badulake de 10 plazas dieron exactamente 10 dentro, 110 en lista con puestos del 1 al 110 y 0 errores.
+**Resumen:** sí (repetido el 12/12/2026 con la lógica en la app, ver 3.b). La parte pública (portada, «Qué es un badulake» y la página del QR) aguanta de sobra a 200 personas entrando a la vez. La parte con cuenta también: 120 personas apuntándose a la vez a un badulake de 10 plazas dieron exactamente 10 dentro, 110 en lista con puestos del 1 al 110 y 0 errores.
 
 ## 1. Lo que NO se hizo, y por qué
 
@@ -42,6 +42,23 @@ Traducido: aunque 120 personas pulsen en el mismo segundo, entran justo las plaz
 - **Límite de Supabase al probar:** las entradas de cuenta (iniciar sesión) están limitadas por conexión (tras las primeras 30, unas 10 más cada 20 segundos), así que preparar las 120 sesiones tardó unos 5 minutos. **Es un límite de la prueba, no de apuntarse:** el día de Sant Boi la gente entra poco a poco. Para registrarse a la vez (crear cuentas) rige además el límite de correos de Supabase hasta tener el correo propio (Tarea 10).
 - **Borrado:** al acabar se borraron las cuentas, el badulake y todo lo demás. Comprobado: cuentas, perfiles, badulakes, direcciones, inscripciones y lista de espera **a 0**.
 - **No se probó** la salida a la vez de varias personas con otras entrando (la Tarea 20 ya lo comprobó con 3 bajas a la vez y 15 cuentas).
+
+### 3.b Repetida con la lógica en la app (Tarea 19.1, 12/12/2026, D-063)
+
+Desde la 19.1 quien decide «plaza» o «lista de espera» es la app, y la base de datos solo pone el último candado (bloquea el badulake, cuenta y dice «lleno» si ya no cabe nadie). Se repitió la prueba **en la copia de pruebas** (nunca en la real, D-011) con el programa `app/scripts/carga-apuntarse.mjs`, que se niega a funcionar fuera de la copia: crea 121 cuentas `auto-carga…@pruebas.badulake.app`, la cuenta del equipo da permiso para organizar, se publica un badulake de **10 plazas** (con quien organiza dentro, D-040: caben 9 más) y las 120 pulsan «Apuntarme» **a la vez**, siguiendo exactamente los pasos de la app (leer, decidir, escribir y, si el candado dice «lleno», volver a intentarlo). Al acabar borra las cuentas.
+
+| Resultado | Esperado | Obtenido |
+|---|---|---|
+| Entran con plaza | 9 | **9** (y 9 inscripciones en la base de datos) |
+| En lista de espera | 111 | **111** |
+| Errores | 0 | **0** |
+| Puestos de la lista | del 1 al 111, sin saltos | **del 1 al 111 exactos** |
+| Personas que tuvieron que reintentar (alguien cogió la última plaza a la vez) | | 17, todas bien colocadas |
+| Tiempo de cada una | | mediana **3,0 s**, la más lenta **3,2 s** |
+
+Traducido: igual de seguro que antes (nadie se pasa del cupo ni recibe un error); algo más lento (3 s en vez de 1,4 s) porque ahora la app hace varias preguntas cortas a la base de datos en vez de una sola, y la copia está en el plan gratuito. Para 120 personas pulsando en el mismo segundo es aceptable; el día de Sant Boi la gente llega poco a poco.
+
+- **Límite de Supabase al crear cuentas:** unas 30 cada 5 minutos por conexión, así que preparar las 121 tardó 18 minutos (el programa espera solo). Es un límite de la prueba, no de apuntarse.
 
 ## 4. Web publicada (comprobación suave)
 

@@ -148,8 +148,9 @@ test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, bo
     creadas.unshift(correo(rol));
     const sb = await cuentaDeRelleno(rol);
     relleno.push(sb);
-    const { data } = await sb.rpc("apuntarme", { p_badulake: id });
-    expect(data).toBe("ok");
+    // Como hace la app (Tarea 19.1, D-063): se inserta la inscripción; la base de datos pone el candado.
+    const { error } = await sb.from("inscripciones").insert({ badulake_id: id });
+    expect(error, error?.message).toBeNull();
   }
 
   // 6. Ane se apunta desde la web (4 de 5) y ve la dirección exacta.
@@ -168,7 +169,7 @@ test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, bo
   // 7. Otra persona de relleno llena el badulake (5 de 5).
   creadas.unshift(correo("r3"));
   const r3 = await cuentaDeRelleno("r3");
-  expect((await r3.rpc("apuntarme", { p_badulake: id })).data).toBe("ok");
+  expect((await r3.from("inscripciones").insert({ badulake_id: id })).error).toBeNull();
 
   // 8. Mikel llega tarde: el botón es «Ponerme en lista de espera» y queda la 1.ª.
   creadas.unshift(correo("mikel"));

@@ -11,9 +11,10 @@ import {
   cancelBadulake, joinBadulake, leaveBadulake, leaveWaitlist, publishBadulake, reportBadulake,
 } from "../actions";
 import { fallos } from "@/lib/pruebas";
-import { isFinished } from "@/lib/badulake-estado";
+import { MINIMO_PARA_CONFIRMAR, enUltimas24h, estadoVisible, haEmpezado, personas, plazasLibres } from "@/lib/reglas";
 import { ApuntarseConfuso, AsistentesAlaVista } from "./pruebas-fallos";
 import { ShareButton } from "./share-button";
+import { BotonEnviar } from "../../boton-enviar";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Badulake");
@@ -83,19 +84,19 @@ async function Details({
   const joined = Boolean(mine);
   const position = wait?.puesto ?? null;
   const taken = count?.ocupadas ?? 0;
-  // La organizadora cuenta como una persona más (Tarea 20.1, D-040): «plazas» es el total, con ella.
-  const people = taken + 1;
-  const free = Math.max(0, b.plazas - people);
-  const start = new Date(b.fecha_hora);
+  // Las reglas están en lib/reglas.ts (Tarea 19.1, D-063). La organizadora cuenta como una persona
+  // más (D-040): «plazas» es el total, con ella.
+  const people = personas(taken);
+  const free = plazasLibres(b, taken);
   const now = new Date();
-  const upcoming = start > now;
+  const upcoming = !haEmpezado(b, now);
   // En las últimas 24 horas ya no se cancela solo (pasó la comprobación): no se avisa de eso.
-  const last24h = start.getTime() - now.getTime() <= 24 * 3600_000;
-  const cancelled = b.estado === "cancelado";
-  // «Confirmado» no se guarda: es publicado con 5 personas o más, contando a la organizadora (D-032, D-040).
-  const confirmed = b.estado === "publicado" && people >= 5;
-  // «Terminado» (Tarea 6.1): publicado y ya pasado; no se guarda, se calcula.
-  const finished = b.estado === "publicado" && isFinished(b.fecha_hora, now);
+  const last24h = enUltimas24h(b, now);
+  const estado = estadoVisible(b, taken, now);
+  const cancelled = estado === "cancelado";
+  // «Confirmado» y «terminado» no se guardan: se calculan (D-032, Tarea 6.1).
+  const confirmed = estado === "confirmado";
+  const finished = estado === "terminado";
   // Quien fue (apuntada y sin «No ha venido») ve si ya puede organizar el suyo (D-038).
   const wentThere = finished && !isOrganizer && joined && turn?.presente !== false;
   const { data: canOrganize } = wentThere ? await supabase.rpc("puedo_organizar") : { data: false };
@@ -163,7 +164,7 @@ async function Details({
       )}
       {!cancelled && b.estado === "publicado" && upcoming && (confirmed || !last24h) && (
         <p className={confirmed ? "aviso" : "ayuda"}>
-          {confirmed ? t("statusConfirmed") : t("statusNeeds", { count: 5 - people })}
+          {confirmed ? t("statusConfirmed") : t("statusNeeds", { count: MINIMO_PARA_CONFIRMAR - people })}
         </p>
       )}
       {!isOrganizer && !cancelled && b.estado === "publicado" && upcoming && (
@@ -229,7 +230,7 @@ async function Details({
         <form action={publishBadulake}>
           <input type="hidden" name="locale" value={locale} />
           <input type="hidden" name="id" value={b.id} />
-          <button type="submit" className={button}>{t("publish")}</button>
+          <BotonEnviar className={button}>{t("publish")}</BotonEnviar>
         </form>
       )}
       {isOrganizer && b.estado === "publicado" && upcoming && calendar}
@@ -240,7 +241,7 @@ async function Details({
             <input type="hidden" name="locale" value={locale} />
             <input type="hidden" name="id" value={b.id} />
             <p>{t("cancelExplain")}</p>
-            <button type="submit" className="boton-2 sm:self-start">{t("cancelConfirm")}</button>
+            <BotonEnviar className="boton-2 sm:self-start">{t("cancelConfirm")}</BotonEnviar>
           </form>
         </details>
       )}
@@ -255,12 +256,9 @@ async function Details({
           <form action={leaveBadulake}>
             <input type="hidden" name="locale" value={locale} />
             <input type="hidden" name="id" value={b.id} />
-            <button
-              type="submit"
-              className="boton-2"
-            >
+            <BotonEnviar className="boton-2">
               {fallos.botonesConfusos ? "Aceptar" : t("leave")}
-            </button>
+            </BotonEnviar>
           </form>
         </>
       )}
@@ -272,7 +270,7 @@ async function Details({
           <form action={leaveWaitlist}>
             <input type="hidden" name="locale" value={locale} />
             <input type="hidden" name="id" value={b.id} />
-            <button type="submit" className="boton-2">{t("leaveWaitlist")}</button>
+            <BotonEnviar className="boton-2">{t("leaveWaitlist")}</BotonEnviar>
           </form>
         </>
       )}
@@ -286,7 +284,7 @@ async function Details({
               <form action={joinBadulake} className="barra-pulgar">
                 <input type="hidden" name="locale" value={locale} />
                 <input type="hidden" name="id" value={b.id} />
-                <button type="submit" className={button}>{t("join")}</button>
+                <BotonEnviar className={button}>{t("join")}</BotonEnviar>
               </form>
             )}
           </>
@@ -297,7 +295,7 @@ async function Details({
             <form action={joinBadulake} className="barra-pulgar">
               <input type="hidden" name="locale" value={locale} />
               <input type="hidden" name="id" value={b.id} />
-              <button type="submit" className={button}>{t("joinWaitlist")}</button>
+              <BotonEnviar className={button}>{t("joinWaitlist")}</BotonEnviar>
             </form>
           </>
         )
@@ -326,12 +324,9 @@ async function Details({
               />
               <p id="note-hint" className="ayuda">{tr("noteHint")}</p>
             </div>
-            <button
-              type="submit"
-              className="boton-2 sm:self-start"
-            >
+            <BotonEnviar className="boton-2 sm:self-start">
               {tr("send")}
-            </button>
+            </BotonEnviar>
           </form>
         </details>
       )}

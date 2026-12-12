@@ -7,6 +7,7 @@ import { Link, redirect } from "@/i18n/navigation";
 import { accountsOpen, createSupabase, getCurrentUser, idsOf } from "@/lib/supabase/server";
 import { PROVINCIAS, normalize } from "@/lib/provincias";
 import { NearMe } from "./near-me";
+import { estadoVisible, plazasLibres } from "@/lib/reglas";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("Badulake");
@@ -36,13 +37,14 @@ async function List({ searchParams }: Pick<PageProps<"/[locale]/badulakes">, "se
   const t = await getTranslations("Badulake");
   const nav = await getTranslations("Nav");
   const supabase = await createSupabase();
+  const now = new Date();
   // RLS: se ven los publicados y mis borradores (para poder encontrarlos, docs/recorridos.md).
   // Quién organiza cada uno no se puede leer (D-024): solo sé cuáles son míos.
   const [{ data: rows }, { data: ownIds }] = await Promise.all([
     supabase
       .from("badulakes")
       .select("id, titulo, fecha_hora, zona, plazas, estado")
-      .gt("fecha_hora", new Date().toISOString())
+      .gt("fecha_hora", now.toISOString())
       .order("fecha_hora", { ascending: true }),
     supabase.rpc("mis_badulakes"),
   ]);
@@ -131,10 +133,11 @@ async function List({ searchParams }: Pick<PageProps<"/[locale]/badulakes">, "se
     <ul className="flex flex-col gap-4">
       {shown.map((b) => {
         const count = taken.get(b.id) ?? 0;
-        // La organizadora cuenta como una persona más (Tarea 20.1, D-040).
-        const free = Math.max(0, b.plazas - 1 - count);
-        const cancelled = b.estado === "cancelado";
-        const confirmed = b.estado === "publicado" && count + 1 >= 5;
+        // Reglas en lib/reglas.ts (Tarea 19.1, D-063); la organizadora cuenta como una persona más (D-040).
+        const free = plazasLibres(b, count);
+        const estado = estadoVisible(b, count, now);
+        const cancelled = estado === "cancelado";
+        const confirmed = estado === "confirmado";
         const position = waiting.get(b.id);
         return (
           <li key={b.id}>

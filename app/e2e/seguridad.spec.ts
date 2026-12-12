@@ -43,7 +43,7 @@ test("sin sesión no se lee ninguna tabla ni se llama a ninguna función", async
   }
   const uuid = "00000000-0000-0000-0000-000000000000";
   for (const [fn, args] of [
-    ["apuntarme", { p_badulake: uuid }], ["plazas_ocupadas", { p_ids: [uuid] }],
+    ["se_puede_apuntar", { p_badulake: uuid }], ["plazas_ocupadas", { p_ids: [uuid] }],
     ["experiencia_organizadora", { p_badulake: uuid }], ["mis_badulakes", {}], ["puedo_organizar", {}],
     ["borrar_mi_cuenta", {}], ["equipo_permiso_organizar", { p_correo: "x@y.z", p_dar: true }],
   ] as const) {
@@ -78,8 +78,8 @@ test("con sesión nadie ve el correo, la cuenta ni las inscripciones de otra per
 
   // Antes de apuntarse, la dirección no se ve.
   expect((await filas(mikel, "badulakes_direccion")) ?? []).toHaveLength(0);
-  expect((await ane.rpc("apuntarme", { p_badulake: id })).error).toBeNull();
-  expect((await mikel.rpc("apuntarme", { p_badulake: id })).error).toBeNull();
+  expect((await ane.from("inscripciones").insert({ badulake_id: id })).error).toBeNull();
+  expect((await mikel.from("inscripciones").insert({ badulake_id: id })).error).toBeNull();
 
   // Quién organiza no se puede pedir (D-024).
   expect(await filas(mikel, "badulakes", "organizadora"), "se ve quién organiza").toBeNull();
