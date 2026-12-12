@@ -605,3 +605,14 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
   - 3 textos nuevos (`Badulake.trustTitle`, `Badulake.goingCount`, `Badulake.organizerExperience`) en las 44 lenguas.
 - **Por qué:** ir a casa o a un local de alguien que no conoces da reparo; saber que no vas sola y que quien organiza ya conoce cómo funciona da confianza sin enseñar datos de nadie.
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-059 · Repaso de seguridad: las quejas de los expertos como pruebas automáticas
+- **Fecha:** 12/12/2026
+- **Alternativas:** repetir a mano la prueba de ataque del 19/11 (descartado: no se repetiría en cada cambio); auditoría con otra IA externa (descartado: necesita el visto bueno de Jon Telletxea y una cuenta nueva); «Security Review» de Vercel (descartado: es de pago, plan Pro).
+- **Decisión** (Tarea 8.5; lo pidieron David Pardo, Laura Lacarra, Ruth del Campo, Rafa y Javi):
+  - **Cada queja de David Pardo es una prueba automática** (`app/e2e/seguridad.spec.ts`): datos de más, contraseñas por defecto, HTTPS, correos verificados, correos ajenos, indexación, letra ampliable, contraste (con axe, gratis y sin cuenta) y texto en imágenes. Se ejecuta con las demás antes de cada commit y en GitHub.
+  - **Arreglado** lo que salió: la portada se salía de lado con la letra al doble; y lo leve de la auditoría (marca de la base de datos real para que los scripts de la copia no puedan borrar nada allí, funciones futuras cerradas de verdad, badulakes sin organizadora, cookies de sesión que la página no puede leer, avisos solo a servicios conocidos y el punto y coma del calendario). SQL primero en la copia y, con todas las pruebas pasadas, en la real.
+  - **La auditora externa es Claude en un subagente aparte**, que solo ve el código. Nada grave.
+  - Lista de proveedores con su empresa (UE o EE. UU.) en `privacidad.md` §3. Datos que se piden: no sobra ninguno.
+- **Pendiente para OlaIA:** verificación en dos pasos en Vercel; contraseña mínima de 8 en la copia; y, antes del lanzamiento, probar con un correo real que la contraseña nueva solo se pueda poner desde el enlace del correo (propuesta en `seguridad.md` §19).
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

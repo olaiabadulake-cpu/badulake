@@ -30,7 +30,7 @@ Coste: **0 €** (Supabase Free permite 2 proyectos activos por organización; V
 
 1. **Supabase:** crear el proyecto `badulake-pruebas` (Frankfurt). Dejar **desmarcado** «Grant API access to new tables automatically».
 2. **Esquema:** `LC_ALL=en_US.UTF-8 sh supabase/pruebas/juntar-esquema.sh | pbcopy` y pegar en *SQL Editor → Run* (confirmar el aviso de «operaciones destructivas»). Junta los `supabase/*.sql` en su orden, más `hora_actual` (tarea 2) y una `rls_auto_enable` vacía que en el proyecto real creó Supabase. Si aparecen letras raras (`√∫`), faltó `LC_ALL`.
-3. **Marca de copia y fallo de datos:** pegar y ejecutar `supabase/pruebas/01-fallos.sql`.
+3. **Marca de copia y fallo de datos:** pegar y ejecutar `supabase/pruebas/01-fallos.sql`. Desde la Tarea 8.5 (D-059), los tres scripts de `pruebas/` se niegan a correr si encuentran la marca de la base de datos real (`es_produccion`, de `supabase/marca-real.sql`, que solo existe en la real): así no se pueden borrar las cuentas reales por error.
 3b. **Pruebas automáticas (Tarea 22.1, D-055):** pegar y ejecutar `supabase/pruebas/03-pruebas-automaticas.sql` (ayudas solo para las cuentas `auto-…`, ver [pruebas.md](pruebas.md)). «Confirm email» tiene que quedar **apagado** para que pasen.
 4. **Datos inventados:** pegar y ejecutar `supabase/pruebas/02-datos.sql`. Se puede **volver a ejecutar las veces que haga falta**: borra todo y lo deja como al principio. Se niega a correr si no existe la marca del paso 3.
 5. **Vercel:** proyecto nuevo `badulake-pruebas` desde este repositorio (*Import* con GitHub), carpeta raíz `app`, rama `main`. Variables de entorno (todas solo ahí):

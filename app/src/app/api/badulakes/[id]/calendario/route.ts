@@ -5,7 +5,7 @@ import { languages } from "@/i18n/languages";
 import { DURATION_MS } from "@/lib/badulake-estado";
 
 const escape = (s: string) =>
-  s.replace(/\\/g, "\\\\").replace(/;/g, "\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+  s.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
 const stamp = (d: Date) => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
 
 // Las líneas de un .ics no pueden pasar de 75 bytes: se parten y la continuación empieza con un

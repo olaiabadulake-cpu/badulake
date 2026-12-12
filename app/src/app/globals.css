@@ -169,6 +169,7 @@ body {
     letter-spacing: 0.02em;
     line-height: 1;
     padding: 0.4rem 1rem;
+    max-width: 100%;
     transform: rotate(-3deg);
   }
   /* Pegatina: dibujo con borde blanco (el filtro vive en logo.tsx) */

@@ -25,14 +25,15 @@ export default async function Home({ searchParams }: PageProps<"/[locale]">) {
         </Suspense>
       )}
 
-      <div className="grid items-center gap-6 sm:grid-cols-[1fr_auto]">
+      <div className="grid grid-cols-1 items-center gap-6 sm:grid-cols-[1fr_auto]">
         <header className="flex flex-col gap-5 pt-2">
           <h1 className="flex flex-col items-start gap-3">
             <span className="titulo-1 !normal-case !text-[2rem] !leading-[1.05] min-[400px]:!text-[2.4rem] sm:!text-[2.75rem]">
               <span className="block">{t("heroSobra")}</span>
               <span className="block">{t("heroFalta")}</span>
             </span>
-            <span className="text-3xl min-[400px]:text-4xl sm:text-5xl"><Wordmark /></span>
+            {/* Con la letra muy grande, la palabra puede partirse antes que salirse de la pantalla (Tarea 8.5). */}
+            <span className="max-w-full text-3xl [overflow-wrap:anywhere] min-[400px]:text-4xl sm:text-5xl"><Wordmark /></span>
           </h1>
           <p className="max-w-[30ch] text-xl font-medium sm:text-2xl">{t("tagline")}</p>
         </header>

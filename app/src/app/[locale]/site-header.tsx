@@ -35,7 +35,7 @@ export async function SiteHeader() {
         <nav aria-label={t("label")} className="hidden flex-1 sm:block">
           <ul className="flex flex-wrap gap-x-1 font-semibold">{links(false)}</ul>
         </nav>
-        <div className="ml-auto flex items-center gap-2 sm:ml-0">
+        <div className="ml-auto flex min-w-0 flex-wrap items-center justify-end gap-2 sm:ml-0">
           <Suspense fallback={<LanguageSwitchFallback labels={languageLabels} />}>
             <LanguageSwitch labels={languageLabels} />
           </Suspense>

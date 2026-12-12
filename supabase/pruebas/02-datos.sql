@@ -10,6 +10,10 @@ begin
   if to_regclass('public.es_copia_de_pruebas') is null then
     raise exception 'Esto no es la copia de pruebas: no se hace nada.';
   end if;
+  -- Tarea 8.5 (D-059): doble candado, la real lleva la marca es_produccion.
+  if to_regclass('public.es_produccion') is not null then
+    raise exception 'Esta es la base de datos REAL: no se borra nada.';
+  end if;
 end $$;
 
 -- 1. Limpiar (borrar las cuentas arrastra perfiles, badulakes, direcciones, inscripciones y esperas).

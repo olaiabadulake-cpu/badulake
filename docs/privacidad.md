@@ -167,19 +167,21 @@ Al pulsar «Cerca de mí», el navegador pide permiso para la ubicación una sol
 
 ## 3. Dónde se guarda y quién interviene (encargados del tratamiento)
 
-| Proveedor | Qué hace | Dónde | Notas para la Asesoría |
-|---|---|---|---|
-| **Supabase** (Supabase Inc., EE. UU.) | Base de datos y cuentas | **Frankfurt** (`eu-central-1`, UE) | Plan gratuito. Empresa de EE. UU.: revisar su acuerdo de tratamiento (DPA) y garantías (cláusulas tipo / Marco de Privacidad UE-EE. UU.). |
-| **Vercel** (Vercel Inc., EE. UU.) | Publica la web y ejecuta la parte del servidor (formularios, sesiones) | **Frankfurt** (`fra1`) desde esta tarea; la red que sirve las páginas está repartida por el mundo y atiende desde el punto más cercano | Plan gratuito (Hobby). Antes de esta tarea la parte del servidor se ejecutaba en Washington (EE. UU.); corregido en `app/vercel.json`. Revisar su DPA y si el plan gratuito es adecuado para un servicio de EITB. |
-| **Google** (Google Ireland Ltd. / Google LLC, EE. UU.) | Solo si la persona elige «Continuar con Google»: comprueba quién es y nos da su correo (D-039) | Servicios de Google | Gratis (Google Cloud, sin facturación). No es encargado nuestro: lo más probable es que sea responsable independiente del inicio de sesión. Confirmar con la Asesoría. |
-| **Vercel Web Analytics** (misma empresa) | Mide visitas y de dónde vienen, sin cookies | Red global de Vercel | Incluido en Hobby (50.000 eventos/mes). Sin cookies ni IP guardada (según Vercel): confirmar con la Asesoría que no hace falta banner. |
-| **GitHub** (Microsoft) | Guarda el código | — | **No guarda datos de personas.** El repositorio es público y no contiene claves ni datos. |
+Lista completa revisada en el repaso de seguridad (Tarea 8.5, D-059, 12/12/2026). **Ninguna empresa es europea:** todas son de EE. UU., aunque los datos de la app se guardan y se procesan en la UE.
+
+| Proveedor | Empresa de | Qué hace | Dónde están los datos | ¿Ve datos de personas? | Notas para la Asesoría |
+|---|---|---|---|---|---|
+| **Supabase** (Supabase Inc.) | EE. UU. | Base de datos y cuentas | **Frankfurt** (`eu-central-1`, UE) | Sí: correo, inscripciones, lista de espera | Plan gratuito. Revisar su acuerdo de tratamiento (DPA) y garantías (cláusulas tipo / Marco de Privacidad UE-EE. UU.). |
+| **Vercel** (Vercel Inc.) | EE. UU. | Publica la web y ejecuta la parte del servidor (formularios, sesiones) | **Frankfurt** (`fra1`); la red que sirve las páginas está repartida por el mundo y atiende desde el punto más cercano | Sí, de paso (formularios y sesión); no guarda nada | Plan gratuito (Hobby). Antes la parte del servidor se ejecutaba en Washington (EE. UU.); corregido en `app/vercel.json`. Revisar su DPA y si el plan gratuito es adecuado para un servicio de EITB. |
+| **Vercel Web Analytics** (misma empresa) | EE. UU. | Mide visitas y de dónde vienen, sin cookies | Red global de Vercel | No (sin cookies ni IP guardada, según Vercel) | Incluido en Hobby (50.000 eventos/mes). Confirmar que no hace falta banner. |
+| **Resend** (Plus Five Five Inc.) | EE. UU. | Envía los correos de la cuenta (confirmar el registro y cambiar la contraseña) desde no-responder@badulake.app (Tarea 10, D-054) | **UE (Irlanda)** | Sí: el correo y el enlace del mensaje | Plan gratuito, sin seguimiento de aperturas ni clics. Hay que añadirlo como encargado. |
+| **Google** (Google Ireland Ltd. / Google LLC) | EE. UU. | Solo si la persona elige «Continuar con Google»: comprueba quién es y nos da su correo (D-039). Hoy solo en la copia | Servicios de Google | Sí: el correo | Gratis. Lo más probable es que sea responsable independiente del inicio de sesión, no encargado nuestro. Confirmar. |
+| **Sentry** (Functional Software Inc.), **pendiente de activar** (Tarea 8.4, D-051) | EE. UU. | Recibiría los fallos técnicos de la web | **UE (Frankfurt)** | No: sin IP, sin cookies, sin usuario y con los correos tapados | Si se activa, añadirlo como encargado. |
+| **GitHub** (Microsoft) | EE. UU. | Guarda el código y pasa las pruebas automáticas (Tarea 22.1) | — | **No.** El repositorio es público, sin claves ni datos; las pruebas usan cuentas inventadas en la copia | — |
+
+Herramientas del equipo que **no tocan datos de quien usa la app** (por eso no son encargados): DeepL Pro (DeepL SE, **Alemania**, la única europea: traduce los textos de la web), Riverside (graba el making-of), Google Drive (documentación interna), Notion y las IA de desarrollo (Claude).
 
 **No intervienen:** analítica, publicidad, redes sociales, mapas, fuentes ni scripts de otras empresas. Las letras (Google Fonts) se descargan al compilar y se sirven desde la propia web: el navegador de la persona no contacta con Google.
-
-**Resend (Tarea 10, D-054):** envía los correos de la cuenta (confirmar el registro y cambiar la contraseña) desde no-responder@badulake.app. Ve el correo de la persona y el contenido del mensaje (el enlace). Región **UE (Irlanda)**; empresa de EE. UU. (Plus Five Five Inc.). Plan gratuito, sin seguimiento de aperturas ni clics. Hay que añadirlo como encargado.
-
-**Sentry (Tarea 8.4, D-051), pendiente de activar:** si se activa, recibirá los fallos técnicos de la web (qué falló y en qué página, sin la parte `?…`), sin IP, sin cookies, sin usuario y con los correos tapados. Datos en la UE (Frankfurt). Habrá que añadirlo como encargado.
 
 ## 4. Minimización: qué se revisó en esta tarea
 
@@ -191,6 +193,7 @@ Al pulsar «Cerca de mí», el navegador pide permiso para la ubicación una sol
 | Registros del servidor | Solo se apuntan códigos de error, nunca correos ni direcciones. | Comprobado. Los registros de Vercel (plan gratuito) se guardan muy poco tiempo. |
 | Registro de accesos de Supabase Auth | Puede guardar la IP de cada acceso. Hoy está vacío. | Se borra solo a los 30 días. |
 | Analítica | No hay ninguna. | Sin cambios (la analítica es la Tarea 15 y tendrá que respetar esto). |
+| Datos que se piden (repaso de la Tarea 8.5, 12/12/2026) | Registro: correo, contraseña y fecha de nacimiento. Lista de espera: correo, zona, idioma y consentimiento. | Todo hace falta y nada sobra: la fecha solo comprueba los 18 años y no se guarda; la zona dice dónde abrir badulakes. No se quita nada. |
 | Dónde se procesa | La parte del servidor de la web corría en EE. UU. | Pasa a Frankfurt. |
 
 ## 5. Plazos de conservación (decididos por OlaIA el 19/11/2026)

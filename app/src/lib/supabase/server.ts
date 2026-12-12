@@ -25,6 +25,8 @@ export async function createSupabase() {
   const store = await cookies();
 
   return createServerClient(url, key, {
+    // El navegador nunca usa Supabase: la sesión va en cookies que los scripts de la página no pueden leer (Tarea 8.5).
+    cookieOptions: { httpOnly: true, secure: true, sameSite: "lax" },
     cookies: {
       getAll: () => store.getAll(),
       setAll(list) {

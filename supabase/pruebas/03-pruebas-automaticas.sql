@@ -8,6 +8,14 @@
 --   2. pruebas_auto_limpiar: si una prueba se corta a medias, borra lo que quedó de cuentas automáticas antiguas.
 -- Las dos se niegan a hacer nada si no existe la marca de la copia (01-fallos.sql) y solo tocan cuentas «auto-».
 
+do $$
+begin
+  -- Tarea 8.5 (D-059): la base de datos real lleva la marca es_produccion (supabase/marca-real.sql).
+  if to_regclass('public.es_produccion') is not null then
+    raise exception 'Esta es la base de datos REAL: los scripts de pruebas no se ejecutan aquí.';
+  end if;
+end $$;
+
 create or replace function public.pruebas_auto_es_cuenta(p uuid) returns boolean
 language sql stable security definer set search_path = '' as $$
   select exists (select 1 from public.es_copia_de_pruebas)

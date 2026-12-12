@@ -31,7 +31,7 @@ Revisión hecha el 19/11/2026 (Tarea 8 del plan maestro, decisión D-023; privac
 **Además:**
 
 - Un borrador con la fecha ya pasada no se puede publicar.
-- Lo que se cree en el futuro en la base de datos empieza **cerrado**: sin ningún permiso hasta que un script lo dé expresamente.
+- Lo que se cree en el futuro en la base de datos empieza **cerrado**: sin ningún permiso hasta que un script lo dé expresamente. (Para las funciones, el cierre «para cualquiera» no funcionaba de verdad hasta la Tarea 8.5: ver el apartado 19.)
 
 **Prueba de ataque** con la clave pública y dos cuentas inventadas (`prueba-seguridad1` y `2`, del dominio badulake.app; borradas al acabar, D-011). Todo correcto:
 
@@ -215,3 +215,43 @@ Script `supabase/cupo.sql`, ejecutado por Claude en Supabase el 19/11/2026.
 
 - `Permissions-Policy: geolocation=(self)` (antes `()`): solo la propia web puede pedir la ubicación, y solo cuando la persona pulsa «Cerca de mí». La ubicación no se envía al servidor: el móvil calcula la provincia y solo manda su código.
 - El texto que se busca (`?donde=`) se recorta a 60 letras y solo se compara; no se guarda ni se manda a la base de datos.
+
+## 19. Repaso de seguridad de los expertos (Tarea 8.5, D-059, 12/12/2026)
+
+**Cada queja de David Pardo es ahora una prueba automática** (`app/e2e/seguridad.spec.ts`, ver [pruebas.md](pruebas.md)) que se repite antes de cada commit y en GitHub. Todas pasan:
+
+| Queja | Cómo se comprueba | Resultado |
+|---|---|---|
+| Datos de más en las respuestas | Sin sesión, las 20 tablas y las funciones; con sesión, una persona apuntada mira cada tabla y la página entera que le manda la web | Nada de otra persona: ni correos, ni identificadores, ni quién organiza |
+| Contraseñas por defecto | Se intenta entrar con contraseñas típicas y crear una cuenta con 7 letras | No hay ninguna; las de menos de 8 se rechazan |
+| HTTPS | Se pide la web real con http | Siempre redirige a https (y HSTS de dos años) |
+| Correos verificados | Ajustes públicos del Supabase real | Verificación obligatoria; altas cerradas hasta el lanzamiento |
+| Correos ajenos visibles | Igual que «datos de más» | No se ven (el fallo del guion solo existe en la copia) |
+| Indexación en Google | Etiquetas de la copia y de las páginas privadas | La copia y las fichas no se indexan. Falta `robots.txt` y `sitemap.xml`: es la Tarea 15.2 |
+| Letra ampliable | Zoom y letra al doble en un móvil de 375 px | Zoom permitido. **Arreglado:** con la letra al doble la portada se salía 170 px de lado (cabecera y título); ahora se recoloca |
+| Contraste | axe (revisor de accesibilidad WCAG AA) en 7 páginas públicas | 0 fallos |
+| Texto en imágenes | Imágenes de las páginas públicas | No hay fotos; todo el texto es texto |
+
+**Claves expuestas:** ninguna en el código ni en los 115 cambios del historial (revisado por la IA auditora). En GitHub están encendidos el escaneo de claves y el bloqueo al subir una clave; 0 avisos. `npm audit`: 2 avisos en herramientas de desarrollo (no en la web), actualizados; ahora 0.
+
+**Datos que se piden:** revisados, no sobra nada ([privacidad.md](privacidad.md) §4). **Proveedores:** lista con la empresa (UE o EE. UU.) en [privacidad.md](privacidad.md) §3.
+
+**Auditoría externa con IA:** la hizo Claude en un subagente aparte, sin ver estas conclusiones (no hace falta otra IA externa, que necesitaría el visto bueno de Jon Telletxea). **Nada grave.** Arreglado lo leve (`supabase/endurecer.sql`, ejecutado en la copia y en la real; `supabase/marca-real.sql`, solo en la real):
+
+1. **Scripts de la copia en la real por error:** `02-datos.sql` borra todas las cuentas. Ahora la base de datos real lleva la marca `es_produccion` y los tres scripts de `pruebas/` se niegan a correr si la ven. Comprobado que en la real no existe nada de la copia. La función del fallo del guion también mira la marca de la copia.
+2. **Funciones futuras:** el cierre «para cualquiera» de las funciones nuevas no funcionaba (corregido el apartado 1: decía que sí). Ahora sí; las de hoy ya estaban cerradas una a una.
+3. **Badulake sin organizadora** (si se borra una cuenta desde el panel de Supabase): cualquiera podía cancelarlo o abrir su Modo badulake. Arreglado.
+4. **Cookies de sesión:** ahora los scripts de la página no las pueden leer (`httpOnly`), por si algún día se colara código.
+5. **Avisos en el móvil** (solo copia): solo se aceptan los servicios de avisos de Google, Mozilla, Apple y Microsoft.
+6. **Calendario (.ics):** el punto y coma seguía sin escaparse (el apartado 2 lo daba por arreglado). Ahora sí.
+
+**Propuestas (no hechas):**
+
+- **Contraseña nueva tras «He olvidado mi contraseña»:** hoy se puede cambiar con cualquier sesión abierta sin pedir la actual. Lo correcto es exigir que la sesión venga del enlace del correo, pero eso solo se puede probar recibiendo un correo de verdad; si se hace mal, nadie podría recuperar su contraseña. Hacerlo con una prueba de correo real antes del lanzamiento.
+- **Cuentas reales en la copia:** la contraseña de las cuentas inventadas de la copia es pública. En la copia no debe haber cuentas de personas reales (por ejemplo, de probar «Entrar con Google»): borrarlas después de cada prueba.
+- **La copia acepta contraseñas de 7 letras** si se salta la web (el Supabase real no, desde el 19/11). Igualarlo en la copia: Authentication → Sign In / Providers → Email → longitud mínima 8 (lo hace OlaIA).
+
+**Vercel:**
+- Revisado: los despliegues de prueba piden entrar con Vercel; el código y los registros están protegidos; los cambios de otras personas no se publican sin permiso. En la web real solo hay dos variables, ninguna secreta.
+- La «Security Review» automática de Vercel es de pago (plan Pro, 20 $/mes por persona): no se activa.
+- **Pendiente para OlaIA:** la cuenta de Vercel **no tiene verificación en dos pasos**. Encenderla en vercel.com → Account Settings → Authentication.

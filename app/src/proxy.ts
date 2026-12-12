@@ -38,6 +38,8 @@ export default async function proxy(request: NextRequest) {
   if (!hasSession) return guard ? await anonymous(request, response, guard) : response;
 
   const supabase = createServerClient(url!, key!, {
+    // El navegador nunca usa Supabase: la sesión va en cookies que los scripts de la página no pueden leer (Tarea 8.5).
+    cookieOptions: { httpOnly: true, secure: true, sameSite: "lax" },
     cookies: {
       getAll: () => request.cookies.getAll(),
       setAll(list, headers) {

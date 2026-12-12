@@ -70,7 +70,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
             {nav("skip")}
           </a>
           <SiteHeader />
-          <main id="contenido" tabIndex={-1} className="flex-1 focus:outline-none">{children}</main>
+          <main id="contenido" tabIndex={-1} className="flex-1 overflow-x-clip focus:outline-none">{children}</main>
           <footer className="bg-noche text-white">
             <div className="mx-auto flex max-w-2xl flex-col gap-2 px-4 py-6 text-[0.9375rem] sm:px-8">
             <p className="font-display font-bold">{t("project")}</p>
