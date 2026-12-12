@@ -42,3 +42,8 @@ next-env.d.ts
 
 # local data (waitlist entries in development)
 /.data
+
+# pruebas automáticas (Tarea 22.1)
+/.next-pruebas/
+/test-results/
+/playwright-report/

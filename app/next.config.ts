@@ -52,6 +52,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
+  // Las pruebas automáticas (Tarea 22.1) compilan en su propia carpeta para no pisar la de `npm run dev`.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   // 404 propia, con la marca, para direcciones que no existen en ninguna lengua (Tarea 14).
   experimental: { globalNotFound: true },
   async headers() {

@@ -552,3 +552,17 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Para la Asesoría:** Resend (Plus Five Five Inc., EE. UU.) es un encargado nuevo: ve el correo de la persona y el enlace del mensaje. Añadido en [privacidad.md](privacidad.md) §3 y §9 y en el borrador de la política.
 - **Por qué:** con el servidor de pruebas de Supabase no se pueden abrir las cuentas; con un remitente @badulake.app y los registros del dominio, los correos no caen en spam.
 - **Propuso:** Claude (plan de infraestructura) · **Decidió:** OlaIA · **Hizo:** OlaIA (crear la cuenta), Sistemas de EITB (registros DNS, 01/12/2026) y Claude (lo demás)
+
+### D-055 · Pruebas automáticas antes de cada commit y en GitHub
+- **Fecha:** 12/12/2026
+- **Alternativas:** seguir comprobando a mano después de cada cambio; probar contra la web publicada; montar una base de datos propia en el Mac (necesita Docker).
+- **Decisión** (Tarea 22.1, lo pidieron Rafa y Javi):
+  - **Pruebas pequeñas** con la herramienta que ya trae Node (sin instalar nada): lógica sin base de datos y que las 44 lenguas tengan todos los textos.
+  - **Recorridos de una usuaria** con Playwright (un Chrome automático): registrarse, crear y publicar, apuntarse, lista de espera, borrarse, Modo badulake y borrar la cuenta. La web se arranca en el ordenador conectada a la **copia de pruebas**, con cuentas inventadas `auto-…` que se borran al acabar.
+  - Dos ayudas **solo en la copia** (`supabase/pruebas/03-pruebas-automaticas.sql`): mover a hoy un badulake de prueba (el Modo badulake solo funciona ese día) y limpiar restos. Si la función no existe, la prueba se para: así nunca toca la real.
+  - Se ejecutan **antes de cada commit** (`.githooks/pre-commit`; los recorridos, cuando se toca la app o la base de datos) y **en GitHub** (`.github/workflows/pruebas.yml`). Si fallan, el commit no se hace o sale en rojo.
+  - Reglas para los agentes (todo cambio lleva sus pruebas y dónde va la lógica): texto preparado en [pruebas.md](pruebas.md) para `app/AGENTS.md`.
+- **Pendiente (OlaIA):** activar el aviso en el Mac, guardar las claves de la copia como secretos de GitHub y añadir las reglas a `app/AGENTS.md` ([pruebas.md](pruebas.md)); el sistema de permisos no deja hacerlo a Claude.
+- **Por qué:** cada cambio podía romper algo que ya funcionaba sin que nadie se diera cuenta hasta probarlo a mano; con la 19.1 (lógica al código) el riesgo es mayor.
+- **Coste:** 0 €.
+- **Propuso:** Rafa y Javi · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

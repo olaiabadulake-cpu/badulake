@@ -1,0 +1,57 @@
+# Pruebas automáticas en GitHub (Tarea 22.1, D-055). Se ejecutan en cada cambio que llega a main y en cada
+# propuesta de cambio (pull request). Si algo falla, el cambio sale en rojo. Detalle: docs/pruebas.md
+name: Pruebas
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: pruebas-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: app
+    env:
+      # Solo las claves de la COPIA DE PRUEBAS, guardadas como secretos del repositorio (nunca en el código).
+      SUPABASE_URL: ${{ secrets.PRUEBAS_SUPABASE_URL }}
+      SUPABASE_PUBLISHABLE_KEY: ${{ secrets.PRUEBAS_SUPABASE_PUBLISHABLE_KEY }}
+      PRUEBAS_SUPABASE_REF: ${{ secrets.PRUEBAS_SUPABASE_REF }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - name: Revisión del código
+        run: npx eslint . && npx tsc --noEmit
+      - name: Lógica y textos de las 44 lenguas
+        run: npm test
+      - name: Aviso si faltan los secretos de la copia
+        if: env.PRUEBAS_SUPABASE_REF == ''
+        run: echo "::warning::Faltan los secretos PRUEBAS_* del repositorio (docs/pruebas.md): los recorridos no se han probado en GitHub."
+      - name: Navegador para los recorridos
+        if: env.PRUEBAS_SUPABASE_REF != ''
+        run: npx playwright install --with-deps chromium
+      - name: Recorridos de una usuaria (copia de pruebas)
+        if: env.PRUEBAS_SUPABASE_REF != ''
+        run: npx playwright test
+      - name: Informe si algo falla
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: informe-recorridos
+          path: app/test-results
+          retention-days: 7

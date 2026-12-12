@@ -58,3 +58,9 @@ El código ya está en la web y no hace nada hasta que existan las variables. Pa
 3. En Sentry → Settings → Security & Privacy: activar **Data Scrubber** y **Prevent Storing of IP Addresses**.
 4. En Vercel, en **badulake-pruebas** (y, cuando se quiera, en la real): Settings → Environment Variables → añadir `SENTRY_DSN` y `NEXT_PUBLIC_SENTRY_DSN`, las dos con el DSN. Después, Deployments → «Redeploy».
 5. Avisar a Claude para comprobar que llega un error de prueba y apuntarlo en la hoja de costes (pestañas Costes: 0 €; Cuentas y accesos: dónde está guardado el acceso).
+
+## Pruebas automáticas: GitHub Actions y Playwright (Tarea 22.1, D-055)
+
+- **GitHub Actions:** ejecuta las pruebas en GitHub en cada cambio. Gratis en repositorios públicos. Sin cuenta nueva: es parte del GitHub del proyecto. Usa tres secretos del repositorio con las claves de la **copia de pruebas** (pendiente de que OlaIA los guarde, [pruebas.md](pruebas.md)).
+- **Playwright** (Microsoft, libre): abre un Chrome automático que hace los recorridos de una usuaria. Sin cuenta ni coste; se instala con `npm install` en `app/` y `npx playwright install chromium`.
+- **Herramienta de pruebas de Node** (`node --test`): ya viene con Node. Sin instalar nada.

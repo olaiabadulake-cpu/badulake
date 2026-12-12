@@ -1,0 +1,25 @@
+#!/bin/sh
+# Antes de cada commit (Tarea 22.1, D-055): si algo falla, el commit NO se hace.
+# Se activa solo con `npm install` en app/ (script «prepare») o a mano: git config core.hooksPath .githooks
+# Detalle: docs/pruebas.md
+set -e
+cd "$(git rev-parse --show-toplevel)/app"
+
+if [ ! -d node_modules ]; then
+  echo "Pruebas: falta node_modules. Ejecuta «npm install» en app/ y vuelve a intentarlo." >&2
+  exit 1
+fi
+
+echo "Pruebas · revisión del código (lint y tipos)…"
+npx eslint . >/dev/null 2>&1 || { npx eslint . 2>&1 | grep -v AwaitExpression | tail -30; echo "✖ Lint con errores: commit parado." >&2; exit 1; }
+npx tsc --noEmit || { echo "✖ Errores de tipos: commit parado." >&2; exit 1; }
+
+echo "Pruebas · lógica y textos de las 44 lenguas…"
+npm test --silent >/dev/null 2>&1 || { npm test; echo "✖ Pruebas pequeñas con fallos: commit parado." >&2; exit 1; }
+
+# Los recorridos con navegador (unos 30 s) se hacen siempre que el commit toca la app, la base de datos o las pruebas.
+if git diff --cached --name-only | grep -qE '^(app/|supabase/|\.githooks/|\.github/)'; then
+  echo "Pruebas · recorridos de una usuaria en la copia de pruebas…"
+  npx playwright test || { echo "✖ Algún recorrido falla: commit parado. Informe: app/test-results" >&2; exit 1; }
+fi
+echo "✔ Todas las pruebas pasan."
