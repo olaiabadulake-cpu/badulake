@@ -12,7 +12,10 @@
     "point3": "Uvolni místo ve skříni a užij si to.",
     "impactTitle": "Zatím",
     "impactObjects": "Věci s druhým životem",
-    "impactBadulakes": "Uskutečněná badulake"
+    "impactBadulakes": "Uskutečněná badulake",
+    "heroSobra": "Máš něco navíc?",
+    "heroFalta": "Chybí ti něco?",
+    "ctaWaitlist": "Přidej se na čekací listinu"
   },
   "Waitlist": {
     "title": "Čekací listina",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Vytvořit badulake",
     "account": "Tvůj účet",
-    "skip": "Přeskočit na obsah"
+    "skip": "Přeskočit na obsah",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Co je badulake",

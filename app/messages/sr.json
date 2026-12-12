@@ -12,7 +12,10 @@
     "point3": "Ослободите орман и добро се забавите.",
     "impactTitle": "Досад",
     "impactObjects": "Ствари са другим животом",
-    "impactBadulakes": "Одржани badulake-и"
+    "impactBadulakes": "Одржани badulake-и",
+    "heroSobra": "Имате нешто вишка?",
+    "heroFalta": "Нешто вам недостаје?",
+    "ctaWaitlist": "Пријавите се на листу чекања"
   },
   "Waitlist": {
     "title": "Листа чекања",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake-и",
     "create": "Направите badulake",
     "account": "Ваш налог",
-    "skip": "Прескочи на садржај"
+    "skip": "Прескочи на садржај",
+    "menu": "Мени"
   },
   "WhatIs": {
     "title": "Шта је badulake",

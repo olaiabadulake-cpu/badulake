@@ -12,7 +12,10 @@
     "point3": "Raddje biktasskáhpe ja návddaš.",
     "impactTitle": "Dássážii",
     "impactObjects": "Diŋggat mat leat ožžon nuppi eallima",
-    "impactBadulakes": "Lágiduvvon badulaket"
+    "impactBadulakes": "Lágiduvvon badulaket",
+    "heroSobra": "Leago dus juoga badjelmearálaš?",
+    "heroFalta": "Váilu go dus juoga?",
+    "ctaWaitlist": "Čálit iežat vuordinlistui"
   },
   "Waitlist": {
     "title": "Vuordinlistu",
@@ -290,7 +293,8 @@
     "badulakes": "Badulaket",
     "create": "Ráhkat badulake",
     "account": "Du konto",
-    "skip": "Njuiket sisdollui"
+    "skip": "Njuiket sisdollui",
+    "menu": "Fállu"
   },
   "WhatIs": {
     "title": "Mii lea badulake",

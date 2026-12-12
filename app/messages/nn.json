@@ -12,7 +12,10 @@
     "point3": "Rydd i klesskåpet og ha det gøy.",
     "impactTitle": "Så langt",
     "impactObjects": "Ting med eit nytt liv",
-    "impactBadulakes": "Gjennomførte badulakes"
+    "impactBadulakes": "Gjennomførte badulakes",
+    "heroSobra": "Har du noko til overs?",
+    "heroFalta": "Manglar du noko?",
+    "ctaWaitlist": "Meld deg på ventelista"
   },
   "Waitlist": {
     "title": "Venteliste",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Opprett ein badulake",
     "account": "Kontoen din",
-    "skip": "Gå til innhaldet"
+    "skip": "Gå til innhaldet",
+    "menu": "Meny"
   },
   "WhatIs": {
     "title": "Kva er ein badulake",

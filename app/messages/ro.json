@@ -12,7 +12,10 @@
     "point3": "Fă loc în dulap și distrează-te.",
     "impactTitle": "Până acum",
     "impactObjects": "Obiecte cu o a doua viață",
-    "impactBadulakes": "Badulake-uri organizate"
+    "impactBadulakes": "Badulake-uri organizate",
+    "heroSobra": "Ai ceva în plus?",
+    "heroFalta": "Îți lipsește ceva?",
+    "ctaWaitlist": "Înscrie-te pe lista de așteptare"
   },
   "Waitlist": {
     "title": "Listă de așteptare",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Creează un badulake",
     "account": "Contul tău",
-    "skip": "Sari la conținut"
+    "skip": "Sari la conținut",
+    "menu": "Meniu"
   },
   "WhatIs": {
     "title": "Ce e un badulake",

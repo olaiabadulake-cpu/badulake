@@ -12,7 +12,10 @@
     "point3": "Fá lerch tl armé y devertëscete.",
     "impactTitle": "Enchina śëgn",
     "impactObjects": "Ogeç cun na secunda vita",
-    "impactBadulakes": "Badulakes fac"
+    "impactBadulakes": "Badulakes fac",
+    "heroSobra": "Te avanzel valch?",
+    "heroFalta": "Te mancel valch?",
+    "ctaWaitlist": "Scrí te su te la lista d'aspeta"
   },
   "Waitlist": {
     "title": "Lista d'aspeta",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Fá n badulake",
     "account": "To account",
-    "skip": "Jí al contegnü"
+    "skip": "Jí al contegnü",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Ci che é n badulake",

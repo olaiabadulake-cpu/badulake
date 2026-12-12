@@ -4,66 +4,60 @@ import { contentLang } from "@/i18n/content-lang";
 import { Link } from "@/i18n/navigation";
 import { accountsOpen, getCurrentUser } from "@/lib/supabase/server";
 import { LanguageSwitch, LanguageSwitchFallback } from "./language-switch";
-import { Logo } from "./logo";
+import { LogoB } from "./logo";
+import { MobileMenu } from "./mobile-menu";
 import { NavLink, PlainNavLink } from "./nav-link";
 
 // El mismo menú en todas las páginas (docs/recorridos.md). Solo cambia según haya o no sesión.
 // Mientras las cuentas estén cerradas en producción, solo enseña «Qué es un badulake» (D-019).
+// Tarea 14.2 (D-056): una «B» pequeña para volver al inicio; en el ordenador los enlaces en línea y en el móvil
+// un botón «Menú» que los despliega. Todo lo que se pulsa mide al menos 44 × 44 px.
 export async function SiteHeader() {
   const t = await getTranslations("Nav");
   const f = await getTranslations("Footer");
-  const whatIs = <li key="que-es"><NavLink href="/que-es">{t("whatIs")}</NavLink></li>;
-  // Mientras se prepara la página: el mismo enlace, sin marcar en qué página estás.
-  // Selector de lengua con buscador y aviso de la lengua del móvil (Tarea 11.1, D-049).
   const languageLabels = {
     label: f("language"), search: f("languageSearch"), none: f("languageNone"),
     suggest: f("languageSuggest"), dismiss: f("languageDismiss"),
   };
-  const whatIsPlain = <li key="que-es"><PlainNavLink href="/que-es">{t("whatIs")}</PlainNavLink></li>;
+  const links = (inMenu: boolean) => (
+    <Suspense fallback={<li><PlainNavLink href="/que-es" inMenu={inMenu}>{t("whatIs")}</PlainNavLink></li>}>
+      {accountsOpen ? <SessionLinks inMenu={inMenu} /> : <li><NavLink href="/que-es" inMenu={inMenu}>{t("whatIs")}</NavLink></li>}
+    </Suspense>
+  );
 
   return (
-    <header lang={await contentLang()} className="">
-      <div className="mx-auto flex max-w-2xl flex-wrap items-center gap-x-6 gap-y-3 px-4 py-3 sm:px-8">
-        <Link
-          href="/"
-          aria-label={t("home")}
-          className="rounded text-lg"
-        >
-          <Logo />
+    <header lang={await contentLang()}>
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-3 px-4 py-3 sm:px-8">
+        <Link href="/" aria-label={t("home")} className="rounded-full">
+          <LogoB />
         </Link>
-        <nav aria-label={t("label")} className="min-w-[12rem] flex-1">
-          <ul className="flex flex-wrap gap-x-5 gap-y-1 font-semibold">
-            <Suspense fallback={whatIsPlain}>
-              {accountsOpen ? <SessionLinks whatIs={whatIs} /> : whatIs}
-            </Suspense>
-          </ul>
+        <nav aria-label={t("label")} className="hidden flex-1 sm:block">
+          <ul className="flex flex-wrap gap-x-1 font-semibold">{links(false)}</ul>
         </nav>
-        <Suspense fallback={<LanguageSwitchFallback labels={languageLabels} />}>
-          <LanguageSwitch labels={languageLabels} />
-        </Suspense>
+        <div className="ml-auto flex items-center gap-2 sm:ml-0">
+          <Suspense fallback={<LanguageSwitchFallback labels={languageLabels} />}>
+            <LanguageSwitch labels={languageLabels} />
+          </Suspense>
+          <MobileMenu label={t("menu")} navLabel={t("label")}>{links(true)}</MobileMenu>
+        </div>
       </div>
     </header>
   );
 }
 
-async function SessionLinks({ whatIs }: { whatIs: React.ReactNode }) {
+async function SessionLinks({ inMenu }: { inMenu: boolean }) {
   const t = await getTranslations("Nav");
   const user = await getCurrentUser();
+  const item = (href: string, text: string) => <li><NavLink href={href} inMenu={inMenu}>{text}</NavLink></li>;
   if (!user) {
-    return (
-      <>
-        {whatIs}
-        <li><NavLink href="/entrar">{t("signIn")}</NavLink></li>
-        <li><NavLink href="/registro">{t("signUp")}</NavLink></li>
-      </>
-    );
+    return <>{item("/que-es", t("whatIs"))}{item("/entrar", t("signIn"))}{item("/registro", t("signUp"))}</>;
   }
   return (
     <>
-      <li><NavLink href="/badulakes">{t("badulakes")}</NavLink></li>
-      <li><NavLink href="/badulakes/nuevo">{t("create")}</NavLink></li>
-      {whatIs}
-      <li><NavLink href="/cuenta">{t("account")}</NavLink></li>
+      {item("/badulakes", t("badulakes"))}
+      {item("/badulakes/nuevo", t("create"))}
+      {item("/que-es", t("whatIs"))}
+      {item("/cuenta", t("account"))}
     </>
   );
 }

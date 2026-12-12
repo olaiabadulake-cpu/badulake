@@ -12,7 +12,10 @@
     "point3": "Ошлєбодз место у ормане и забав ше.",
     "impactTitle": "Дотераз",
     "impactObjects": "Вецы з другим животом",
-    "impactBadulakes": "Одбуваних badulake"
+    "impactBadulakes": "Одбуваних badulake",
+    "heroSobra": "Маш дацо вецей?",
+    "heroFalta": "Хиби ци дацо?",
+    "ctaWaitlist": "Запиш ше на лїстину чеканя"
   },
   "Waitlist": {
     "title": "Лїстина чеканя",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Направ badulake",
     "account": "Твой профил",
-    "skip": "Прейдз на змист"
+    "skip": "Прейдз на змист",
+    "menu": "Меню"
   },
   "WhatIs": {
     "title": "Цо то badulake",

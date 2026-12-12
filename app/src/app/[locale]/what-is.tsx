@@ -15,9 +15,13 @@ export async function WhatIs({ asPage = false }: { asPage?: boolean }) {
       <p className="text-lg">{t("intro")}</p>
 
       <Sub className="titulo-3">{t("factsTitle")}</Sub>
-      <ul className="flex flex-wrap gap-2">
+      {/* Tarea 14.2: una lista normal con marcas, no pastillas que parezcan botones. */}
+      <ul className="grid gap-x-6 gap-y-2 text-lg sm:grid-cols-2">
         {facts.map((k) => (
-          <li key={k} className="etiqueta-pildora !px-4 !py-1.5 !text-base">{t(k)}</li>
+          <li key={k} className="flex items-start gap-2">
+            <svg aria-hidden viewBox="0 0 24 24" className="mt-1 size-5 shrink-0 text-lima" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 12.5l5 5L20 6.5" /></svg>
+            <span>{t(k)}</span>
+          </li>
         ))}
       </ul>
 
@@ -25,7 +29,7 @@ export async function WhatIs({ asPage = false }: { asPage?: boolean }) {
       <ol className="flex flex-col gap-3 text-lg">
         {steps.map((k, i) => (
           <li key={k} className="flex gap-3">
-            <span aria-hidden className={`flex size-8 shrink-0 items-center justify-center rounded-full font-display font-extrabold text-noche ${["bg-rosa", "bg-lima", "bg-naranja", "bg-sol"][i % 4]}`}>
+            <span aria-hidden className="numero-paso">
               {i + 1}
             </span>
             <span className="pt-0.5">{t(k)}</span>

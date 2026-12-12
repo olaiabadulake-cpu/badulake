@@ -12,7 +12,10 @@
     "point3": "Glan amach do vardrús agus bain sult as.",
     "impactTitle": "Go dtí seo",
     "impactObjects": "Rudaí a fuair an dara saol",
-    "impactBadulakes": "Badulakes a bhí ann"
+    "impactBadulakes": "Badulakes a bhí ann",
+    "heroSobra": "An bhfuil rud breise agat?",
+    "heroFalta": "An bhfuil rud uait?",
+    "ctaWaitlist": "Cláraigh ar an liosta feithimh"
   },
   "Waitlist": {
     "title": "Liosta feithimh",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Cruthaigh badulake",
     "account": "Do chuntas",
-    "skip": "Léim go dtí an t-ábhar"
+    "skip": "Léim go dtí an t-ábhar",
+    "menu": "Roghchlár"
   },
   "WhatIs": {
     "title": "Cad is badulake ann",

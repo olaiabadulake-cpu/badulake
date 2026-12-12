@@ -12,7 +12,10 @@
     "point3": "Dèan àite sa phreas-aodaich agus gabh tlachd dheth.",
     "impactTitle": "Gu ruige seo",
     "impactObjects": "Rudan le dàrna beatha",
-    "impactBadulakes": "Badulakes a chaidh a chumail"
+    "impactBadulakes": "Badulakes a chaidh a chumail",
+    "heroSobra": "A bheil rudeigin a bharrachd agad?",
+    "heroFalta": "A bheil rudeigin a dhìth ort?",
+    "ctaWaitlist": "Cuir d' ainm ris an liosta-feitheimh"
   },
   "Waitlist": {
     "title": "Liosta-feitheimh",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Cruthaich badulake",
     "account": "An cunntas agad",
-    "skip": "Leum chun na susbainte"
+    "skip": "Leum chun na susbainte",
+    "menu": "Clàr-taice"
   },
   "WhatIs": {
     "title": "Dè th' ann am badulake",

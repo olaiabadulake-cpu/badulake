@@ -12,7 +12,10 @@
     "point3": "Goullonderit ho kwiskaoueg ha plijadur deoc'h.",
     "impactTitle": "Betek-henn",
     "impactObjects": "Traoù gant un eil buhez",
-    "impactBadulakes": "Badulakes aozet"
+    "impactBadulakes": "Badulakes aozet",
+    "heroSobra": "Traoù a-zivout ganit?",
+    "heroFalta": "Ezhomm ac'hanout eus un dra bennak?",
+    "ctaWaitlist": "En em enskriv war ar roll gortoz"
   },
   "Waitlist": {
     "title": "Roll gortoz",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Krouiñ ur badulake",
     "account": "Ho kont",
-    "skip": "Mont d'an endalc'had"
+    "skip": "Mont d'an endalc'had",
+    "menu": "Lañser"
   },
   "WhatIs": {
     "title": "Petra eo ur badulake",

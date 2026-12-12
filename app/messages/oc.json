@@ -12,7 +12,10 @@
     "point3": "Fai de plaça dins ton armari e passa un bon moment.",
     "impactTitle": "Fins ara",
     "impactObjects": "Objèctes amb una segonda vida",
-    "impactBadulakes": "Badulakes realizats"
+    "impactBadulakes": "Badulakes realizats",
+    "heroSobra": "T'abonda quicòm?",
+    "heroFalta": "Te manca quicòm?",
+    "ctaWaitlist": "Marca-te sus la lista d'espèra"
   },
   "Waitlist": {
     "title": "Lista d'espèra",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Crear un badulake",
     "account": "Ton compte",
-    "skip": "Anar al contengut"
+    "skip": "Anar al contengut",
+    "menu": "Menú"
   },
   "WhatIs": {
     "title": "Qu'es un badulake",

@@ -12,7 +12,10 @@
     "point3": "Faites de la place dans vos placards et amusez-vous.",
     "impactTitle": "Jusqu'ici",
     "impactObjects": "Objets qui ont une seconde vie",
-    "impactBadulakes": "Badulakes organisés"
+    "impactBadulakes": "Badulakes organisés",
+    "heroSobra": "Vous avez des choses en trop ?",
+    "heroFalta": "Il vous manque quelque chose ?",
+    "ctaWaitlist": "Inscrivez-vous sur la liste d'attente"
   },
   "Waitlist": {
     "title": "Liste d'attente",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Créer un badulake",
     "account": "Votre compte",
-    "skip": "Aller au contenu"
+    "skip": "Aller au contenu",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "C'est quoi, un badulake ?",

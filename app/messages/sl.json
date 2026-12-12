@@ -12,7 +12,10 @@
     "point3": "Naredi prostor v omari in se zabavaj.",
     "impactTitle": "Do zdaj",
     "impactObjects": "Stvari z drugim življenjem",
-    "impactBadulakes": "Izvedeni badulake"
+    "impactBadulakes": "Izvedeni badulake",
+    "heroSobra": "Imaš kaj odveč?",
+    "heroFalta": "Ti kaj manjka?",
+    "ctaWaitlist": "Prijavi se na čakalni seznam"
   },
   "Waitlist": {
     "title": "Čakalni seznam",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Ustvari badulake",
     "account": "Tvoj račun",
-    "skip": "Preskoči na vsebino"
+    "skip": "Preskoči na vsebino",
+    "menu": "Meni"
   },
   "WhatIs": {
     "title": "Kaj je badulake",

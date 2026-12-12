@@ -12,7 +12,10 @@
     "point3": "Maak ruimte in je kast en heb plezier.",
     "impactTitle": "Tot nu toe",
     "impactObjects": "Spullen met een tweede leven",
-    "impactBadulakes": "Gehouden badulakes"
+    "impactBadulakes": "Gehouden badulakes",
+    "heroSobra": "Heb je iets over?",
+    "heroFalta": "Mis je iets?",
+    "ctaWaitlist": "Zet je op de wachtlijst"
   },
   "Waitlist": {
     "title": "Wachtlijst",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Een badulake aanmaken",
     "account": "Je account",
-    "skip": "Naar de inhoud"
+    "skip": "Naar de inhoud",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Wat is een badulake?",

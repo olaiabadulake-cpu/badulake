@@ -12,7 +12,10 @@
     "point3": "Звільніть місце в шафі та гарно проведіть час.",
     "impactTitle": "Досі",
     "impactObjects": "Речі з другим життям",
-    "impactBadulakes": "Проведені badulake"
+    "impactBadulakes": "Проведені badulake",
+    "heroSobra": "Маєте щось зайве?",
+    "heroFalta": "Вам чогось бракує?",
+    "ctaWaitlist": "Запишіться до списку очікування"
   },
   "Waitlist": {
     "title": "Список очікування",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Створити badulake",
     "account": "Ваш обліковий запис",
-    "skip": "Перейти до вмісту"
+    "skip": "Перейти до вмісту",
+    "menu": "Меню"
   },
   "WhatIs": {
     "title": "Що таке badulake",

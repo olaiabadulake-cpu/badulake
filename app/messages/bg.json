@@ -12,7 +12,10 @@
     "point3": "Освободете място в гардероба и се забавлявайте.",
     "impactTitle": "Досега",
     "impactObjects": "Вещи с втори живот",
-    "impactBadulakes": "Проведени badulake"
+    "impactBadulakes": "Проведени badulake",
+    "heroSobra": "Имате ли нещо в повече?",
+    "heroFalta": "Липсва ли ви нещо?",
+    "ctaWaitlist": "Запишете се в списъка с чакащи"
   },
   "Waitlist": {
     "title": "Списък с чакащи",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Създаване на badulake",
     "account": "Вашият профил",
-    "skip": "Към съдържанието"
+    "skip": "Към съдържанието",
+    "menu": "Меню"
   },
   "WhatIs": {
     "title": "Какво е badulake",

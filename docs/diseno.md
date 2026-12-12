@@ -12,7 +12,7 @@ Tarea 14.1 · decisión [D-052](decisiones.md) (sustituye a «Luz de barrio», [
 | `noche` | #15135C | tinta: texto sobre blanco o lima, pie y fondo (parte de abajo) |
 | `rosa` | #FF3FA4 | logo, cinta y detalles grandes. Nunca texto pequeño sobre índigo |
 | `lima` | #C8FF2E | acción principal, avisos buenos y etiquetas |
-| `naranja`, `sol` | #FF8A2B, #FFC83D | números de pasos y pegatinas |
+| `naranja`, `sol` | #FF8A2B, #FFC83D | ya no se usan (Tarea 14.2, D-056): solo lima y rosa |
 | `papel` | #FFFFFF | campos y tarjetas |
 | `suave` | #46467A | texto secundario sobre blanco |
 | `error` | #A3141D | errores sobre blanco; sobre el índigo, `error-claro` #FFC2D4 |
@@ -32,7 +32,9 @@ Unbounded (títulos, ancha, en mayúsculas) y Roboto (texto; cubre latino, cirí
 - `aviso` (lima) y `aviso-error` (blanco con borde rosa y texto rojo).
 - `tarjeta`: pegatina blanca con borde blanco y sombra; en enlaces se «levanta» al pasar el ratón.
 - `sobre-papel`: pone colores de tinta dentro de un bloque blanco o lima (paneles, avisos, formularios sobre lima).
-- `etiqueta-pildora` (y `contorno`): «Lo organizas tú», «Borrador», «Te has apuntado».
+- `etiqueta-pildora` (y `contorno`): «Lo organizas tú», «Borrador», «Te has apuntado». Desde D-056 son rectángulos pequeños y planos, para que no parezcan botones.
+- `numero-paso`: el número de cada paso, siempre lima.
+- `logo-b`: la «B» de la cabecera (44 × 44 px).
 - `logo-pastilla`, `pegatina`, `cinta`: logotipo, dibujos de fondo y tira rosa de la portada.
 
 ## Logo e icono
@@ -46,3 +48,15 @@ Logotipo: «BADULAKE» en Unbounded 900 dentro de una pastilla rosa, girada 3° 
 - A 320 px de ancho no hay desplazamiento lateral.
 - Las pegatinas y la cinta son decoración (`aria-hidden`), no se pueden pulsar y se ocultan en móvil estrecho.
 - Página 404 con marca (`not-found.tsx`) y otra global para direcciones sin idioma (`global-not-found.tsx`, bilingüe castellano-euskera).
+
+## Diseño más claro (Tarea 14.2, D-056, 12/12/2026)
+
+Lo que pidieron los expertos, sin perder la personalidad:
+
+- **Un color principal (lima) y uno secundario (rosa).** El índigo es el fondo y el blanco, las tarjetas.
+- **Botones = pastillas redondas con sombra, de 44 px o más. Etiquetas = rectángulos pequeños y planos.** Nunca al revés.
+- **Todo lo que se pulsa mide 44 × 44 px como mínimo.**
+- **Cabecera:** «B» pequeña; menú en línea en el ordenador y desplegable («Menú») en el móvil.
+- **Jerarquía:** un solo `h1` por página; títulos en Unbounded y texto en Roboto de 17 px; nunca texto encima de dibujos.
+- **Portada:** «¿Te sobra algo? ¿Te falta algo? BADULAKE», una frase y un solo botón; lo demás, debajo.
+- **Fotos:** hueco preparado en la portada (`FotoPortada`, en `app/src/app/[locale]/page.tsx`). Solo fotos de badulakes reales con derechos de imagen; nunca de stock ni de IA que parezcan reales.

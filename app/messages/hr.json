@@ -12,7 +12,10 @@
     "point3": "Oslobodite ormar i dobro se zabavite.",
     "impactTitle": "Dosad",
     "impactObjects": "Stvari s drugim životom",
-    "impactBadulakes": "Održani badulakei"
+    "impactBadulakes": "Održani badulakei",
+    "heroSobra": "Imate nešto viška?",
+    "heroFalta": "Nešto vam nedostaje?",
+    "ctaWaitlist": "Prijavite se na listu čekanja"
   },
   "Waitlist": {
     "title": "Lista čekanja",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakei",
     "create": "Stvorite badulake",
     "account": "Vaš račun",
-    "skip": "Preskoči na sadržaj"
+    "skip": "Preskoči na sadržaj",
+    "menu": "Izbornik"
   },
   "WhatIs": {
     "title": "Što je badulake",

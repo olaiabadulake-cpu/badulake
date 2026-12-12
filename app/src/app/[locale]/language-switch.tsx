@@ -38,7 +38,7 @@ function Globe() {
 
 function Pill({ current, label }: { current: Locale; label: string }) {
   return (
-    <span className="flex items-center gap-2 text-sm font-semibold">
+    <span className="flex min-h-11 items-center gap-2 text-sm font-semibold">
       <Globe />
       <span className="sr-only">{label}: </span>
       <span lang={current} className="rounded-full border-2 border-white bg-papel px-3 py-1.5 text-noche">
@@ -114,7 +114,7 @@ function LanguagePanel({ labels, current, pathname }: { labels: LanguageLabels; 
               <Link
                 href={pathname} locale={l} lang={l} hrefLang={l}
                 aria-current={l === current ? "true" : undefined}
-                className={`block rounded-lg px-3 py-2 text-base hover:bg-lima ${l === current ? "font-bold" : ""}`}
+                className={`flex min-h-11 items-center rounded-lg px-3 text-base hover:bg-lima ${l === current ? "font-bold" : ""}`}
               >
                 {languages[l]}
               </Link>

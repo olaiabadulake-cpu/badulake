@@ -12,7 +12,10 @@
     "point3": "Lironi dollapin dhe kalojeni mirë.",
     "impactTitle": "Deri tani",
     "impactObjects": "Sende me një jetë të dytë",
-    "impactBadulakes": "Badulake të mbajtura"
+    "impactBadulakes": "Badulake të mbajtura",
+    "heroSobra": "Keni diçka tepër?",
+    "heroFalta": "Ju mungon diçka?",
+    "ctaWaitlist": "Regjistrohuni në listën e pritjes"
   },
   "Waitlist": {
     "title": "Lista e pritjes",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Krijoni një badulake",
     "account": "Llogaria juaj",
-    "skip": "Kalo te përmbajtja"
+    "skip": "Kalo te përmbajtja",
+    "menu": "Menyja"
   },
   "WhatIs": {
     "title": "Ç'është një badulake",

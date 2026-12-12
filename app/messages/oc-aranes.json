@@ -12,7 +12,10 @@
     "point3": "Hè lòc en armari e passa-te-la ben.",
     "impactTitle": "Enquia ara",
     "impactObjects": "Objèctes damb ua dusau vida",
-    "impactBadulakes": "Badulakes celebradi"
+    "impactBadulakes": "Badulakes celebradi",
+    "heroSobra": "Te sobre quauquarrés?",
+    "heroFalta": "Te manque quauquarrés?",
+    "ctaWaitlist": "Inscriu-te ena lista d'espèra"
   },
   "Waitlist": {
     "title": "Lista d'espèra",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Crear un badulake",
     "account": "Eth tòn compde",
-    "skip": "Anar ath contengut"
+    "skip": "Anar ath contengut",
+    "menu": "Menú"
   },
   "WhatIs": {
     "title": "Qué ei un badulake",

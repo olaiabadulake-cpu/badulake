@@ -566,3 +566,19 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Por qué:** cada cambio podía romper algo que ya funcionaba sin que nadie se diera cuenta hasta probarlo a mano; con la 19.1 (lógica al código) el riesgo es mayor.
 - **Coste:** 0 €.
 - **Propuso:** Rafa y Javi · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-056 · Diseño más claro sin perder la personalidad «Careta»
+- **Fecha:** 12/12/2026
+- **Alternativas:** dejar el diseño como estaba (D-052); un diseño neutro, gris y plano (descartado: Badulake perdería su carácter).
+- **Decisión** (Tarea 14.2; lo pidieron Javi, Daniel, Cristina Miquel, Almudena Barreiro y Matías):
+  - **Cabecera:** una «B» pequeña en la pastilla rosa (44 × 44 px) para volver al inicio. En el ordenador, el menú en línea; en el móvil, un botón «Menú» que lo despliega (se cierra al elegir, con Escape o pulsando fuera). La palabra entera «Badulake» queda como título de la portada.
+  - **Botones que parecen botones y etiquetas que no:** los botones son pastillas redondas con sombra; las etiquetas («Confirmado», «Lo organizas tú»…) son rectángulos pequeños y planos. «En resumen» pasa de pastillas lima a una lista con marcas.
+  - **Zonas de toque de 44 × 44 px** en el menú, el selector de lengua y los enlaces del pie (comprobado en el móvil: nada más pequeño salvo la casilla de la lista de espera, que se pulsa con toda su frase).
+  - **Dos colores:** lima (principal: botones, avisos, números de los pasos) y rosa (secundario: logo, cinta). Los números de «Cómo funciona» ya no van en cuatro colores y las pegatinas solo usan rosa, lima, blanco y la tinta.
+  - **Nada tapa el texto:** las pegatinas van en su propia columna, solo en pantallas anchas, y nunca encima de un título.
+  - **Portada con una sola idea y un solo botón:** «¿Te sobra algo? ¿Te falta algo? BADULAKE», una frase y un botón (crear cuenta, ir a los badulakes, apuntarse a la lista de espera o, mientras esté cerrada, «Qué es un badulake»). Lo demás, más abajo.
+  - **Hueco para una foto** de un badulake de verdad en la portada (`FotoPortada` en `page.tsx`), vacío hasta tener fotos con derechos. Sin fotos de stock ni imágenes de IA que parezcan reales.
+  - 4 textos nuevos (`Home.heroSobra`, `Home.heroFalta`, `Home.ctaWaitlist`, `Nav.menu`) en las 44 lenguas.
+- **Se mantiene:** la paleta índigo, la letra Unbounded, la pastilla rosa, la cinta y las pegatinas (D-052).
+- **Por qué:** en el móvil el menú ocupaba cuatro líneas, las etiquetas lima se confundían con botones, había demasiados colores y en el ordenador las pegatinas tapaban el texto de la portada.
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

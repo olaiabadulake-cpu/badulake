@@ -12,7 +12,10 @@
     "point3": "Raivaa vaatekaappia ja pidä hauskaa.",
     "impactTitle": "Tähän mennessä",
     "impactObjects": "Tavaroita, jotka saivat toisen elämän",
-    "impactBadulakes": "Pidettyjä badulakeja"
+    "impactBadulakes": "Pidettyjä badulakeja",
+    "heroSobra": "Onko sinulla jotain ylimääräistä?",
+    "heroFalta": "Puuttuuko sinulta jotain?",
+    "ctaWaitlist": "Liity odotuslistalle"
   },
   "Waitlist": {
     "title": "Odotuslista",
@@ -290,7 +293,8 @@
     "badulakes": "Badulaket",
     "create": "Luo badulake",
     "account": "Tilisi",
-    "skip": "Siirry sisältöön"
+    "skip": "Siirry sisältöön",
+    "menu": "Valikko"
   },
   "WhatIs": {
     "title": "Mikä on badulake",

@@ -12,7 +12,10 @@
     "point3": "Κάντε χώρο στην ντουλάπα σας και περάστε καλά.",
     "impactTitle": "Μέχρι τώρα",
     "impactObjects": "Αντικείμενα με δεύτερη ζωή",
-    "impactBadulakes": "Badulake που έγιναν"
+    "impactBadulakes": "Badulake που έγιναν",
+    "heroSobra": "Σας περισσεύει κάτι;",
+    "heroFalta": "Σας λείπει κάτι;",
+    "ctaWaitlist": "Γραφτείτε στη λίστα αναμονής"
   },
   "Waitlist": {
     "title": "Λίστα αναμονής",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Δημιουργία badulake",
     "account": "Ο λογαριασμός σας",
-    "skip": "Μετάβαση στο περιεχόμενο"
+    "skip": "Μετάβαση στο περιεχόμενο",
+    "menu": "Μενού"
   },
   "WhatIs": {
     "title": "Τι είναι ένα badulake",

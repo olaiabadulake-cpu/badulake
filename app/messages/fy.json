@@ -12,7 +12,10 @@
     "point3": "Meitsje romte yn dyn kast en ha wille.",
     "impactTitle": "Oant no ta",
     "impactObjects": "Guod mei in twadde libben",
-    "impactBadulakes": "Hâlden badulakes"
+    "impactBadulakes": "Hâlden badulakes",
+    "heroSobra": "Hast wat oer?",
+    "heroFalta": "Mist dy wat?",
+    "ctaWaitlist": "Skriuw dy yn op de wachtlist"
   },
   "Waitlist": {
     "title": "Wachtlist",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "In badulake oanmeitsje",
     "account": "Dyn account",
-    "skip": "Nei de ynhâld"
+    "skip": "Nei de ynhâld",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Wat is in badulake",

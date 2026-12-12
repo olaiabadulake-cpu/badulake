@@ -12,7 +12,10 @@
     "point3": "Rensa garderoben och ha kul.",
     "impactTitle": "Hittills",
     "impactObjects": "Saker med ett andra liv",
-    "impactBadulakes": "Genomförda badulakes"
+    "impactBadulakes": "Genomförda badulakes",
+    "heroSobra": "Har du något över?",
+    "heroFalta": "Saknar du något?",
+    "ctaWaitlist": "Skriv upp dig på väntelistan"
   },
   "Waitlist": {
     "title": "Väntelista",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Skapa en badulake",
     "account": "Ditt konto",
-    "skip": "Hoppa till innehållet"
+    "skip": "Hoppa till innehållet",
+    "menu": "Meny"
   },
   "WhatIs": {
     "title": "Vad är en badulake",

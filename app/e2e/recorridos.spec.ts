@@ -46,6 +46,27 @@ test("páginas públicas: portada, qué es y 404", async ({ page }) => {
   expect(r?.status()).toBe(404);
 });
 
+test("portada en el móvil: una sola idea, un solo botón y el menú desplegable (Tarea 14.2)", async ({ browser }) => {
+  const page = await (await browser.newContext({ viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true })).newPage();
+  await page.goto("/es");
+  const h1 = page.locator("h1");
+  await expect(h1).toContainText(t("Home.heroSobra"));
+  await expect(h1).toContainText(t("Home.heroFalta"));
+  // Sin sesión, el único botón de arriba es «Crear cuenta».
+  await expect(page.locator("main").getByRole("link", { name: t("Nav.signUp"), exact: true })).toBeVisible();
+  // El menú está recogido y se abre con «Menú»; todo lo que se pulsa mide al menos 44 px de alto.
+  const menu = page.getByText(t("Nav.menu"), { exact: true });
+  await expect(page.getByRole("link", { name: t("Nav.signIn") })).toBeHidden();
+  await menu.click();
+  const entrar = page.getByRole("link", { name: t("Nav.signIn") });
+  await expect(entrar).toBeVisible();
+  expect((await entrar.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  await page.keyboard.press("Escape");
+  await expect(entrar).toBeHidden();
+  // Nada se sale por los lados.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});
+
 test("registro: si falta la edad, avisa junto al campo y no borra lo escrito", async ({ page }) => {
   await page.goto("/es/registro");
   await page.getByLabel(t("Account.email")).fill("alguien@pruebas.badulake.app");

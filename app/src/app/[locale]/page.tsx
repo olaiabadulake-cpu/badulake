@@ -12,36 +12,42 @@ import { getImpacto } from "@/lib/impacto";
 
 export default async function Home({ searchParams }: PageProps<"/[locale]">) {
   const t = await getTranslations("Home");
+  const nav = await getTranslations("Nav");
   const locale = await getLocale();
 
   return (
     <>
-    <div className="pagina relative !gap-8 !pb-10">
-      {/* Pegatinas de fondo: solo decoración, detrás del texto y ocultas en móvil estrecho. */}
-      <Pegatina name="tote" className="hidden w-28 -rotate-12 sm:block" style={{ right: "4%", top: "5.5rem" }} />
-      <Pegatina name="mug" className="hidden w-32 rotate-12 sm:block" style={{ right: "-4%", top: "13rem" }} />
-      <Pegatina name="shoe" className="hidden w-32 -rotate-6 sm:block" style={{ right: "12%", top: "21rem" }} />
-      <Pegatina name="star" className="hidden w-14 rotate-12 sm:block" style={{ right: "6%", top: "1.5rem" }} />
-
+    {/* Portada (Tarea 14.2, D-056): una sola idea y un solo botón arriba; lo demás, más abajo. */}
+    <div className="pagina !gap-7 !pb-10">
       {accountsOpen && (
         <Suspense fallback={null}>
           <Notice searchParams={searchParams} />
         </Suspense>
       )}
 
-      <header className="relative z-[1] flex flex-col gap-6 pt-4">
-        <h1 className="text-3xl min-[400px]:text-4xl sm:text-6xl"><Wordmark /></h1>
-        <p className="titulo-2 max-w-[22ch] !hyphens-none !text-[1.375rem] !leading-[1.2] !normal-case sm:!text-[1.875rem]">
-          {t("tagline")}
-        </p>
-      </header>
+      <div className="grid items-center gap-6 sm:grid-cols-[1fr_auto]">
+        <header className="flex flex-col gap-5 pt-2">
+          <h1 className="flex flex-col items-start gap-3">
+            <span className="titulo-1 !normal-case !text-[2rem] !leading-[1.05] min-[400px]:!text-[2.4rem] sm:!text-[2.75rem]">
+              <span className="block">{t("heroSobra")}</span>
+              <span className="block">{t("heroFalta")}</span>
+            </span>
+            <span className="text-3xl min-[400px]:text-4xl sm:text-5xl"><Wordmark /></span>
+          </h1>
+          <p className="max-w-[30ch] text-xl font-medium sm:text-2xl">{t("tagline")}</p>
+        </header>
+        {/* Pegatinas: solo decoración, en su propia columna y nunca encima del texto. */}
+        <div aria-hidden className="hidden w-40 flex-col items-center gap-2 sm:flex">
+          <Pegatina name="tote" className="!static w-28 -rotate-12" />
+          <Pegatina name="star" className="!static w-20 rotate-12" />
+        </div>
+      </div>
 
-      {/* Cuentas: solo en el Mac hasta que exista el aviso de privacidad (D-019). */}
-      {accountsOpen && (
-        <Suspense fallback={null}>
-          <Start />
-        </Suspense>
-      )}
+      <Suspense fallback={<StartButton href={waitlistOpen ? "#lista-espera" : "#que-es"} text={waitlistOpen ? t("ctaWaitlist") : nav("whatIs")} />}>
+        <Start />
+      </Suspense>
+
+      <FotoPortada />
     </div>
 
     {/* Cinta con las ideas clave (decoración: el texto de verdad está debajo, en «Qué es un badulake»). */}
@@ -54,7 +60,7 @@ export default async function Home({ searchParams }: PageProps<"/[locale]">) {
 
       <WhatIs />
 
-      <section className="sobre-papel rounded-3xl border-4 border-white bg-lima p-5 sm:p-8">
+      <section id="lista-espera" className="sobre-papel scroll-mt-4 rounded-3xl border-4 border-white bg-lima p-5 sm:p-8">
         <p className="text-lg font-medium">{waitlistOpen ? t("coming") : t("comingSoon")}</p>
         {waitlistOpen && (
           <div className="mt-6">
@@ -87,18 +93,38 @@ async function Notice({ searchParams }: Pick<PageProps<"/[locale]">, "searchPara
   return <p role="status" lang={await contentLang()} className="aviso">{t(aviso)}</p>;
 }
 
-// Botón principal: sin sesión, crear cuenta; con sesión, ir a los badulakes.
+// El único botón de arriba (Tarea 14.2). Con las cuentas abiertas: crear cuenta o, con sesión, ir a los badulakes.
+// Con las cuentas cerradas (web real hasta el lanzamiento, D-019): apuntarse a la lista de espera o, si aún no está
+// abierta, bajar a «Qué es un badulake».
 async function Start() {
   const t = await getTranslations("Nav");
+  const h = await getTranslations("Home");
+  if (!accountsOpen) {
+    return waitlistOpen
+      ? <StartButton href="#lista-espera" text={h("ctaWaitlist")} />
+      : <StartButton href="#que-es" text={t("whatIs")} />;
+  }
   const user = await getCurrentUser();
+  return user
+    ? <StartButton href="/badulakes" text={t("badulakes")} link />
+    : <StartButton href="/registro" text={t("signUp")} link />;
+}
+
+function StartButton({ href, text, link = false }: { href: string; text: string; link?: boolean }) {
+  return link
+    ? <Link href={href} className="boton !text-xl sm:self-start sm:!px-10">{text}</Link>
+    : <a href={href} className="boton !text-xl sm:self-start sm:!px-10">{text}</a>;
+}
+
+// Hueco para una foto de un badulake de verdad (Tarea 14.2, D-056). Todavía no hay fotos con derechos de imagen,
+// así que no sale nada. Cuando las haya: poner la foto en public/fotos/, rellenar FOTO y un texto alternativo
+// que diga qué se ve. Nunca fotos de stock ni imágenes de IA que parezcan reales (normas de fotos, Tarea 12.1).
+const FOTO: { src: string; alt: string; width: number; height: number } | null = null;
+function FotoPortada() {
+  if (!FOTO) return null;
   return (
-    <div className="flex flex-col gap-3 sm:flex-row">
-      {user ? (
-        <Link href="/badulakes" className="boton">{t("badulakes")}</Link>
-      ) : (
-        <Link href="/registro" className="boton">{t("signUp")}</Link>
-      )}
-    </div>
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={FOTO.src} alt={FOTO.alt} width={FOTO.width} height={FOTO.height} className="h-auto w-full rounded-3xl border-4 border-white" />
   );
 }
 

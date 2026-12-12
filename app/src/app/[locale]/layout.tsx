@@ -77,10 +77,10 @@ export default async function RootLayout({ children }: LayoutProps<"/[locale]">)
             <InstallHint lang={await contentLang()} />
             <nav aria-label={t("legalNav")} lang={await contentLang()}>
               <ul className="flex flex-wrap gap-x-4 gap-y-1">
-                <li><Link href="/aviso-legal" className="enlace !font-normal">{t("legalLink")}</Link></li>
-                <li><Link href="/privacidad" className="enlace !font-normal">{privacy("footerLink")}</Link></li>
-                <li><Link href="/condiciones" className="enlace !font-normal">{t("termsLink")}</Link></li>
-                <li><Link href="/cookies" className="enlace !font-normal">{t("cookiesLink")}</Link></li>
+                <li><Link href="/aviso-legal" className="enlace inline-flex min-h-11 items-center !font-normal">{t("legalLink")}</Link></li>
+                <li><Link href="/privacidad" className="enlace inline-flex min-h-11 items-center !font-normal">{privacy("footerLink")}</Link></li>
+                <li><Link href="/condiciones" className="enlace inline-flex min-h-11 items-center !font-normal">{t("termsLink")}</Link></li>
+                <li><Link href="/cookies" className="enlace inline-flex min-h-11 items-center !font-normal">{t("cookiesLink")}</Link></li>
               </ul>
             </nav>
             {/* Todo se escribe en castellano; las demás lenguas son traducciones pendientes de revisar. */}

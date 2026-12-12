@@ -12,7 +12,10 @@
     "point3": "Schaff Platz im Kleiderschrank und hab Spaß dabei.",
     "impactTitle": "Bisher",
     "impactObjects": "Sachen mit einem zweiten Leben",
-    "impactBadulakes": "Stattgefundene badulakes"
+    "impactBadulakes": "Stattgefundene badulakes",
+    "heroSobra": "Hast du etwas übrig?",
+    "heroFalta": "Fehlt dir etwas?",
+    "ctaWaitlist": "Trag dich in die Warteliste ein"
   },
   "Waitlist": {
     "title": "Warteliste",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Ein badulake erstellen",
     "account": "Dein Konto",
-    "skip": "Zum Inhalt springen"
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü"
   },
   "WhatIs": {
     "title": "Was ist ein badulake?",

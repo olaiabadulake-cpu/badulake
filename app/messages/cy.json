@@ -12,7 +12,10 @@
     "point3": "Cliria dy gwpwrdd dillad a mwynha.",
     "impactTitle": "Hyd yn hyn",
     "impactObjects": "Pethau gydag ail fywyd",
-    "impactBadulakes": "Badulakes wedi'u cynnal"
+    "impactBadulakes": "Badulakes wedi'u cynnal",
+    "heroSobra": "Oes gen ti rywbeth dros ben?",
+    "heroFalta": "Oes angen rhywbeth arnat ti?",
+    "ctaWaitlist": "Ymuna â'r rhestr aros"
   },
   "Waitlist": {
     "title": "Rhestr aros",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Creu badulake",
     "account": "Dy gyfrif",
-    "skip": "Neidio i'r cynnwys"
+    "skip": "Neidio i'r cynnwys",
+    "menu": "Dewislen"
   },
   "WhatIs": {
     "title": "Beth yw badulake",

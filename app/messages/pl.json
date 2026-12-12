@@ -12,7 +12,10 @@
     "point3": "Zrób miejsce w szafie i baw się dobrze.",
     "impactTitle": "Do tej pory",
     "impactObjects": "Rzeczy z drugim życiem",
-    "impactBadulakes": "Odbyte badulake"
+    "impactBadulakes": "Odbyte badulake",
+    "heroSobra": "Masz coś zbędnego?",
+    "heroFalta": "Czegoś ci brakuje?",
+    "ctaWaitlist": "Zapisz się na listę oczekujących"
   },
   "Waitlist": {
     "title": "Lista oczekujących",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Utwórz badulake",
     "account": "Twoje konto",
-    "skip": "Przejdź do treści"
+    "skip": "Przejdź do treści",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Czym jest badulake",

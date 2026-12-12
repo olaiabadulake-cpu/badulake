@@ -12,7 +12,10 @@
     "point3": "Màch Plàtz im Kleiderkàschte un hàb Spàss.",
     "impactTitle": "Bis jetzt",
     "impactObjects": "Sàcha mit eme zweite Lawe",
-    "impactBadulakes": "Badulakes, wo stàttgfunde hàn"
+    "impactBadulakes": "Badulakes, wo stàttgfunde hàn",
+    "heroSobra": "Hesch öppis z'viel?",
+    "heroFalta": "Fehlt dr öppis?",
+    "ctaWaitlist": "Trag di uf d'Warteliss ii"
   },
   "Waitlist": {
     "title": "Warteliss",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "E badulake àleje",
     "account": "Di Konto",
-    "skip": "Zum Ìnhàlt springe"
+    "skip": "Zum Ìnhàlt springe",
+    "menu": "Menü"
   },
   "WhatIs": {
     "title": "Wàs isch e badulake",

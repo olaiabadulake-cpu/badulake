@@ -12,7 +12,10 @@
     "point3": "Libera o armario e pásao ben.",
     "impactTitle": "Ata agora",
     "impactObjects": "Obxectos cunha segunda vida",
-    "impactBadulakes": "Badulakes celebrados"
+    "impactBadulakes": "Badulakes celebrados",
+    "heroSobra": "Sóbrache algo?",
+    "heroFalta": "Fáltache algo?",
+    "ctaWaitlist": "Apúntate na lista de espera"
   },
   "Waitlist": {
     "title": "Lista de espera",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Crear un badulake",
     "account": "A túa conta",
-    "skip": "Ir ao contido"
+    "skip": "Ir ao contido",
+    "menu": "Menú"
   },
   "WhatIs": {
     "title": "Que é un badulake",

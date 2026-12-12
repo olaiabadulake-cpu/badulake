@@ -12,7 +12,10 @@
     "point3": "Clear out your wardrobe and have fun.",
     "impactTitle": "So far",
     "impactObjects": "Items given a second life",
-    "impactBadulakes": "Badulakes held"
+    "impactBadulakes": "Badulakes held",
+    "heroSobra": "Got something spare?",
+    "heroFalta": "Need something?",
+    "ctaWaitlist": "Join the waiting list"
   },
   "Waitlist": {
     "title": "Waiting list",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Create a badulake",
     "account": "Your account",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "What is a badulake?",

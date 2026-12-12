@@ -12,7 +12,10 @@
     "point3": "Szabadítsd fel a szekrényedet, és érezd jól magad!",
     "impactTitle": "Eddig",
     "impactObjects": "Második életet kapott tárgyak",
-    "impactBadulakes": "Megtartott badulakék"
+    "impactBadulakes": "Megtartott badulakék",
+    "heroSobra": "Van valamid feleslegben?",
+    "heroFalta": "Hiányzik valami?",
+    "ctaWaitlist": "Iratkozz fel a várólistára"
   },
   "Waitlist": {
     "title": "Várólista",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakék",
     "create": "Badulake létrehozása",
     "account": "A fiókod",
-    "skip": "Ugrás a tartalomhoz"
+    "skip": "Ugrás a tartalomhoz",
+    "menu": "Menü"
   },
   "WhatIs": {
     "title": "Mi az a badulake?",

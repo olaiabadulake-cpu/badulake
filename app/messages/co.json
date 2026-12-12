@@ -12,7 +12,10 @@
     "point3": "Fà piazza in l'armadiu è diverteti.",
     "impactTitle": "Finu à avà",
     "impactObjects": "Oggetti cù una seconda vita",
-    "impactBadulakes": "Badulakes fatti"
+    "impactBadulakes": "Badulakes fatti",
+    "heroSobra": "Ti ne avanza qualcosa?",
+    "heroFalta": "Ti manca qualcosa?",
+    "ctaWaitlist": "Iscrivi ti à a lista d'attesa"
   },
   "Waitlist": {
     "title": "Lista d'attesa",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Creà un badulake",
     "account": "U to contu",
-    "skip": "Andà à u cuntenutu"
+    "skip": "Andà à u cuntenutu",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Chì hè un badulake",

@@ -12,7 +12,10 @@
     "point3": "Ослободете го плакарот и забавувајте се.",
     "impactTitle": "Досега",
     "impactObjects": "Предмети со втор живот",
-    "impactBadulakes": "Одржани badulake"
+    "impactBadulakes": "Одржани badulake",
+    "heroSobra": "Ви претекува нешто?",
+    "heroFalta": "Ви недостасува нешто?",
+    "ctaWaitlist": "Пријавете се на листата на чекање"
   },
   "Waitlist": {
     "title": "Листа на чекање",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Создај badulake",
     "account": "Вашиот профил",
-    "skip": "Прескокни до содржината"
+    "skip": "Прескокни до содржината",
+    "menu": "Мени"
   },
   "WhatIs": {
     "title": "Што е badulake",

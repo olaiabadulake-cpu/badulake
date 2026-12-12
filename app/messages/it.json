@@ -12,7 +12,10 @@
     "point3": "Fai spazio nell'armadio e divertiti.",
     "impactTitle": "Finora",
     "impactObjects": "Oggetti con una seconda vita",
-    "impactBadulakes": "Badulake realizzati"
+    "impactBadulakes": "Badulake realizzati",
+    "heroSobra": "Ti avanza qualcosa?",
+    "heroFalta": "Ti manca qualcosa?",
+    "ctaWaitlist": "Iscriviti alla lista d'attesa"
   },
   "Waitlist": {
     "title": "Lista d'attesa",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Crea un badulake",
     "account": "Il tuo account",
-    "skip": "Vai al contenuto"
+    "skip": "Vai al contenuto",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Cos'è un badulake",

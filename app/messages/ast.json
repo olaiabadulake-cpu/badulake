@@ -12,7 +12,10 @@
     "point3": "Llibera l'armariu y pásalo bien.",
     "impactTitle": "Lo que llevamos",
     "impactObjects": "Oxetos con una segunda vida",
-    "impactBadulakes": "Badulakes celebraos"
+    "impactBadulakes": "Badulakes celebraos",
+    "heroSobra": "¿Sóbrate daqué?",
+    "heroFalta": "¿Fáltate daqué?",
+    "ctaWaitlist": "Apúntate na llista d'espera"
   },
   "Waitlist": {
     "title": "Llista d'espera",
@@ -290,7 +293,8 @@
     "badulakes": "Badulakes",
     "create": "Crear un badulake",
     "account": "La to cuenta",
-    "skip": "Dir al conteníu"
+    "skip": "Dir al conteníu",
+    "menu": "Menú"
   },
   "WhatIs": {
     "title": "Qué ye un badulake",

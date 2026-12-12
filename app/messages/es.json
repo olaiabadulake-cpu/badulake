@@ -9,7 +9,10 @@
     "comingSoon": "Badulake llega a principios de 2027. Muy pronto podrás apuntarte a la lista de espera.",
     "impactTitle": "Lo que llevamos",
     "impactObjects": "Objetos con una segunda vida",
-    "impactBadulakes": "Badulakes celebrados"
+    "impactBadulakes": "Badulakes celebrados",
+    "heroSobra": "¿Te sobra algo?",
+    "heroFalta": "¿Te falta algo?",
+    "ctaWaitlist": "Apúntate a la lista de espera"
   },
   "Waitlist": {
     "title": "Lista de espera",
@@ -337,7 +340,8 @@
     "badulakes": "Badulakes",
     "create": "Crear un badulake",
     "account": "Tu cuenta",
-    "skip": "Saltar al contenido"
+    "skip": "Saltar al contenido",
+    "menu": "Menú"
   },
   "WhatIs": {
     "title": "Qué es un badulake",

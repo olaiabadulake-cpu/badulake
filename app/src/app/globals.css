@@ -137,9 +137,16 @@ body {
   }
   a.tarjeta:hover { transform: translateY(-3px) rotate(-0.4deg); box-shadow: 0 11px 0 rgba(0, 0, 0, 0.25); }
 
-  /* Etiquetas pequeñas (plazas, «tuyo», «borrador»…) */
-  .etiqueta-pildora { display: inline-block; border-radius: 9999px; background: var(--color-lima); color: var(--color-noche); padding: 0.125rem 0.75rem; font-size: 0.9375rem; font-weight: 700; }
-  .etiqueta-pildora.contorno { background: transparent; border: 2px solid var(--color-noche); }
+  /* Etiquetas pequeñas (plazas, «tuyo», «borrador»…). Tarea 14.2 (D-056): no parecen botones. Los botones son
+     pastillas redondas con sombra y miden 44 px; las etiquetas son rectángulos pequeños, planos y sin sombra. */
+  .etiqueta-pildora { display: inline-block; border-radius: 0.3rem; background: var(--color-lima); color: var(--color-noche); padding: 0 0.4rem; font-size: 0.8125rem; font-weight: 700; line-height: 1.5; letter-spacing: 0.01em; }
+  .etiqueta-pildora.contorno { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
+
+  /* Número de un paso («Cómo funciona»): siempre lima con tinta (antes, cuatro colores distintos). */
+  .numero-paso { display: flex; width: 2rem; height: 2rem; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 9999px; background: var(--color-lima); color: var(--color-noche); font-family: var(--font-display); font-weight: 800; }
+
+  /* La «B» de la cabecera (Tarea 14.2): pastilla rosa pequeña de 44 × 44 px. */
+  .logo-b { display: flex; width: 2.75rem; height: 2.75rem; align-items: center; justify-content: center; border: 3px solid var(--color-rosa); border-radius: 9999px; color: var(--color-rosa); font-family: var(--font-display); font-weight: 900; font-size: 1.375rem; line-height: 1; transform: rotate(-6deg); }
 
   /* Logotipo: pastilla rosa con la palabra en mayúsculas anchas, un poco girada */
   .logo-pastilla {

@@ -12,7 +12,10 @@
     "point3": "Urob miesto v skrini a uži si to.",
     "impactTitle": "Zatiaľ",
     "impactObjects": "Veci s druhým životom",
-    "impactBadulakes": "Uskutočnené badulake"
+    "impactBadulakes": "Uskutočnené badulake",
+    "heroSobra": "Máš niečo navyše?",
+    "heroFalta": "Chýba ti niečo?",
+    "ctaWaitlist": "Pridaj sa do poradovníka"
   },
   "Waitlist": {
     "title": "Poradovník",
@@ -290,7 +293,8 @@
     "badulakes": "Badulake",
     "create": "Vytvoriť badulake",
     "account": "Tvoj účet",
-    "skip": "Preskočiť na obsah"
+    "skip": "Preskočiť na obsah",
+    "menu": "Menu"
   },
   "WhatIs": {
     "title": "Čo je badulake",

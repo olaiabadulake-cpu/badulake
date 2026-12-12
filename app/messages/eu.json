@@ -9,7 +9,10 @@
     "comingSoon": "Badulake 2027. urtearen hasieran helduko da. Laster eman ahal izango duzu izena itxaron-zerrendan.",
     "impactTitle": "Orain arte",
     "impactObjects": "Bigarren bizitza izan duten objektuak",
-    "impactBadulakes": "Egindako badulakeak"
+    "impactBadulakes": "Egindako badulakeak",
+    "heroSobra": "Zerbait soberan duzu?",
+    "heroFalta": "Zerbait falta zaizu?",
+    "ctaWaitlist": "Eman izena itxaron-zerrendan"
   },
   "Waitlist": {
     "title": "Itxaron-zerrenda",
@@ -321,7 +324,8 @@
     "badulakes": "Badulakeak",
     "create": "Badulake bat sortu",
     "account": "Zure kontua",
-    "skip": "Joan edukira"
+    "skip": "Joan edukira",
+    "menu": "Menua"
   },
   "WhatIs": {
     "title": "Zer da badulake bat",

@@ -66,7 +66,7 @@ export function WaitlistForm({ defaultLanguage }: { defaultLanguage: Locale }) {
           <input
             type="checkbox" name="consent" required
             aria-invalid={err.consent} aria-describedby={err.consent ? "consent-error" : undefined}
-            className="mt-1 size-5 shrink-0 accent-noche"
+            className="mt-0.5 size-6 shrink-0 accent-noche"
           />
           <span>
             {t.rich("consent", {
