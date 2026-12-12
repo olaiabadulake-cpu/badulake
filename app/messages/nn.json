@@ -35,13 +35,14 @@
       "consent": "Vi treng løyvet ditt for å lagre opplysningane dine.",
       "generic": "Noko gjekk gale. Prøv igjen om litt.",
       "tooMany": "For mange forsøk. Vent litt og prøv igjen."
-    }
+    },
+    "notice": "EITB lagrar e-posten din, området ditt og språket ditt berre for å varsle deg om lanseringa, i høgst 12 månader. Dei blir lagra i EU (Supabase, Frankfurt), og berre Badulake-teamet ser dei. Du kan når som helst be oss slette dei."
   },
   "Privacy": {
     "title": "Personvernerklæring",
     "draftBadge": "Førebels utkast",
     "draftNote": "Denne teksten er eit UTKAST som den juridiske avdelinga i EITB skal gå gjennom: Han er ikkje endeleg og kan bli endra. Felta merkte [A COMPLETAR POR ASESORÍA] fyller den juridiske avdelinga ut. Fram til då er appen stengd og lagrar ingen opplysningar om nokon.",
-    "signUpNotice": "Når du opprettar kontoen, lagrar vi berre det aller mest nødvendige. Les meir i <link>personvernerklæringa</link>.",
+    "signUpNotice": "EITB lagrar e-posten din, språket ditt og passordet ditt (kryptert) for å gje deg kontoen. Dei blir lagra i EU (Supabase, Frankfurt), og berre tenestene som får Badulake til å verke, tek imot dei, til dømes Resend for e-postane frå kontoen. Du kan slette kontoen når du vil. Les meir i <link>personvernerklæringa</link>.",
     "footerLink": "Personvern",
     "back": "Tilbake"
   },
@@ -213,7 +214,8 @@
       "address": "Skriv inn den nøyaktige adressa.",
       "notYet": "Du kan ikkje skipe til ein badulake enno: For å lære reglane må du først vere med på ein.",
       "seats": "Det må vere mellom 5 og 10 personar, inkludert deg.",
-      "generic": "Noko gjekk gale. Prøv igjen om litt."
+      "generic": "Noko gjekk gale. Prøv igjen om litt.",
+      "offensive": "Fjern banneorda eller fornærmingane frå feltet: På Badulake snakkar vi med respekt."
     },
     "listTitle": "Komande badulakes",
     "detailTitle": "Ein badulake",

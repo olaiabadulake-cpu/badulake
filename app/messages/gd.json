@@ -35,13 +35,14 @@
       "consent": "Feumaidh sinn do chead airson do dhàta a ghlèidheadh.",
       "generic": "Chaidh rudeigin ceàrr. Feuch a-rithist an ceann greis.",
       "tooMany": "Cus oidhirpean. Fuirich greis is feuch a-rithist."
-    }
+    },
+    "notice": "Glèidhidh EITB do phost-d, do sgìre is do chànan a-mhàin gus innse dhut mun chur air bhog, 12 mìosan aig a' char as motha. Tha iad gan stòradh san Aonadh Eòrpach (Supabase, Frankfurt) agus chan fhaic ach sgioba Badulake iad. 'S urrainn dhut iarraidh oirnn an sguabadh às uair sam bith."
   },
   "Privacy": {
     "title": "Aithris prìobhaideachd",
     "draftBadge": "Dreach sealach",
     "draftNote": "Seo DREACH airson ath-sgrùdadh le Seirbheis Laghail EITB: chan e an tionndadh deireannach a th' ann agus dh'fhaodadh e atharrachadh. Lìonaidh an t-Seirbheis Laghail na beàrnan le [A COMPLETAR POR ASESORÍA]. Gu ruige sin, tha an aplacaid dùinte agus chan eil i a' glèidheadh dàta duine sam bith.",
-    "signUpNotice": "Nuair a chruthaicheas tu cunntas, cha ghlèidh sinn ach na tha riatanach. Tuilleadh fiosrachaidh san <link>aithris prìobhaideachd</link>.",
+    "signUpNotice": "Glèidhidh EITB do phost-d, do chànan is am facal-faire agad (crioptaichte) gus cunntas a thoirt dhut. Tha iad gan stòradh san Aonadh Eòrpach (Supabase, Frankfurt) agus chan fhaigh ach na seirbheisean a chumas Badulake a' dol iad, mar Resend airson post-d a' chunntais. 'S urrainn dhut an cunntas a sguabadh às uair sam bith. Tuilleadh fiosrachaidh san <link>aithris prìobhaideachd</link>.",
     "footerLink": "Prìobhaideachd",
     "back": "Air ais"
   },
@@ -213,7 +214,8 @@
       "address": "Sgrìobh an seòladh mionaideach.",
       "notYet": "Chan urrainn dhut badulake a chur air dòigh fhathast: airson na riaghailtean a thuigsinn, feumaidh tu a bhith aig fear an toiseach.",
       "seats": "Feumaidh eadar 5 is 10 daoine a bhith ann, thu fhèin nam measg.",
-      "generic": "Chaidh rudeigin ceàrr. Feuch a-rithist an ceann greis."
+      "generic": "Chaidh rudeigin ceàrr. Feuch a-rithist an ceann greis.",
+      "offensive": "Thoir air falbh na mionnan no na tàmailtean bhon raon seo: air Badulake bruidhnidh sinn le spèis."
     },
     "listTitle": "Badulakes ri thighinn",
     "detailTitle": "Badulake",

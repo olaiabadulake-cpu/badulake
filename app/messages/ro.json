@@ -35,13 +35,14 @@
       "consent": "Avem nevoie de permisiunea ta ca să-ți păstrăm datele.",
       "generic": "Ceva n-a mers. Încearcă din nou puțin mai târziu.",
       "tooMany": "Prea multe încercări. Mai așteaptă puțin și încearcă din nou."
-    }
+    },
+    "notice": "EITB îți păstrează adresa de e-mail, zona și limba doar ca să te anunțe de lansare, cel mult 12 luni. Sunt păstrate în Uniunea Europeană (Supabase, Frankfurt) și le vede doar echipa Badulake. Poți cere oricând să le ștergem."
   },
   "Privacy": {
     "title": "Notă de confidențialitate",
     "draftBadge": "Ciornă provizorie",
     "draftNote": "Acest text este o CIORNĂ care trebuie revizuită de Departamentul Juridic al EITB: nu este definitiv și se poate schimba. Spațiile marcate [A COMPLETAR POR ASESORÍA] vor fi completate de Departamentul Juridic. Până atunci, aplicația e închisă și nu păstrează datele nimănui.",
-    "signUpNotice": "Când îți creezi contul, păstrăm doar strictul necesar. Mai multe informații în <link>nota de confidențialitate</link>.",
+    "signUpNotice": "EITB îți păstrează adresa de e-mail, limba și parola (criptată) ca să-ți dea contul. Sunt păstrate în Uniunea Europeană (Supabase, Frankfurt) și le primesc doar serviciile care fac Badulake să funcționeze, ca Resend pentru e-mailurile contului. Îți poți șterge contul oricând. Mai multe informații în <link>nota de confidențialitate</link>.",
     "footerLink": "Confidențialitate",
     "back": "Înapoi"
   },
@@ -213,7 +214,8 @@
       "address": "Scrie adresa exactă.",
       "notYet": "Încă nu poți organiza un badulake: ca să cunoști regulile, trebuie să mergi mai întâi la unul.",
       "seats": "Trebuie să fie între 5 și 10 persoane, inclusiv tu.",
-      "generic": "Ceva n-a mers. Încearcă din nou puțin mai târziu."
+      "generic": "Ceva n-a mers. Încearcă din nou puțin mai târziu.",
+      "offensive": "Scoate înjurăturile sau insultele din acest câmp: pe Badulake vorbim cu respect."
     },
     "listTitle": "Următoarele badulake",
     "detailTitle": "Un badulake",

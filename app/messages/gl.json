@@ -35,13 +35,14 @@
       "consent": "Necesitamos o teu permiso para gardar os teus datos.",
       "generic": "Algo fallou. Téntao de novo nun intre.",
       "tooMany": "Demasiados intentos. Agarda un pouco e volve probar."
-    }
+    },
+    "notice": "EITB garda o teu correo, a túa zona e o teu idioma só para avisarte do lanzamento, como moito 12 meses. Gárdanse na Unión Europea (Supabase, Frankfurt) e só os ve o equipo de Badulake. Podes pedir que os borremos cando queiras."
   },
   "Privacy": {
     "title": "Aviso de privacidade",
     "draftBadge": "Borrador provisional",
     "draftNote": "Este texto é un BORRADOR para que o revise a Asesoría Xurídica de EITB: non é definitivo e pode cambiar. Os ocos marcados [A COMPLETAR POR ASESORÍA] encherraos a Asesoría. Mentres tanto, a app está pechada e non garda os datos de ninguén.",
-    "signUpNotice": "Ao crear a conta gardamos só o imprescindible. Máis información no <link>aviso de privacidade</link>.",
+    "signUpNotice": "EITB garda o teu correo, o teu idioma e o teu contrasinal (cifrado) para darche a conta. Gárdanse na Unión Europea (Supabase, Frankfurt) e só os reciben os servizos que fan funcionar Badulake, como Resend para os correos da conta. Podes borrar a conta cando queiras. Máis información no <link>aviso de privacidade</link>.",
     "footerLink": "Privacidade",
     "back": "Volver"
   },
@@ -213,7 +214,8 @@
       "address": "Escribe o enderezo exacto.",
       "notYet": "Aínda non podes organizar un badulake: para coñecer as regras, primeiro hai que ir a un.",
       "seats": "Teñen que ser entre 5 e 10 persoas, contándote a ti.",
-      "generic": "Algo fallou. Téntao de novo nun intre."
+      "generic": "Algo fallou. Téntao de novo nun intre.",
+      "offensive": "Quita os palabróns ou insultos deste campo: en Badulake falamos con respecto."
     },
     "listTitle": "Próximos badulakes",
     "detailTitle": "Un badulake",

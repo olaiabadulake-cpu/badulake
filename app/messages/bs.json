@@ -35,13 +35,14 @@
       "consent": "Treba nam vaša dozvola da sačuvamo vaše podatke.",
       "generic": "Nešto nije u redu. Pokušajte ponovo malo kasnije.",
       "tooMany": "Previše pokušaja. Sačekajte malo i pokušajte ponovo."
-    }
+    },
+    "notice": "EITB čuva vašu e-poštu, naselje i jezik samo kako bi vas obavijestio o pokretanju, najviše 12 mjeseci. Pohranjeni su u Evropskoj uniji (Supabase, Frankfurt) i vidi ih samo tim Badulakea. U bilo kojem trenutku možete tražiti da ih izbrišemo."
   },
   "Privacy": {
     "title": "Obavještenje o privatnosti",
     "draftBadge": "Privremeni nacrt",
     "draftNote": "Ovaj tekst je NACRT koji treba pregledati Pravna služba EITB-a: nije konačan i može se promijeniti. Praznine označene [A COMPLETAR POR ASESORÍA] popunit će Pravna služba. Do tada je aplikacija zatvorena i ne čuva ničije podatke.",
-    "signUpNotice": "Kad otvorite račun, čuvamo samo ono najnužnije. Više informacija u <link>obavještenju o privatnosti</link>.",
+    "signUpNotice": "EITB čuva vašu e-poštu, jezik i lozinku (šifrovanu) kako bi vam dao račun. Pohranjeni su u Evropskoj uniji (Supabase, Frankfurt) i primaju ih samo usluge koje pokreću Badulake, poput Resenda za poruke računa. Račun možete izbrisati kad god želite. Više informacija u <link>obavještenju o privatnosti</link>.",
     "footerLink": "Privatnost",
     "back": "Nazad"
   },
@@ -213,7 +214,8 @@
       "address": "Unesite tačnu adresu.",
       "notYet": "Još ne možete organizovati badulake: da biste upoznali pravila, prvo morate otići na jedan.",
       "seats": "Mora biti između 5 i 10 osoba, uključujući vas.",
-      "generic": "Nešto nije u redu. Pokušajte ponovo malo kasnije."
+      "generic": "Nešto nije u redu. Pokušajte ponovo malo kasnije.",
+      "offensive": "Uklonite psovke ili uvrede iz ovog polja: na Badulakeu razgovaramo s poštovanjem."
     },
     "listTitle": "Predstojeći badulakei",
     "detailTitle": "Badulake",

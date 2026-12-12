@@ -10,7 +10,7 @@ import { decidirApunte, puedeBorrarse, puedeCancelar, validarNuevo, type Badulak
 export type NewBadulakeState = {
   status: "idle" | "error";
   errors?: Partial<
-    Record<"neighborhood" | "city" | "province" | "description" | "date" | "address" | "seats" | "notYet" | "generic", true>
+    Record<"neighborhood" | "city" | "province" | "description" | "date" | "address" | "seats" | "notYet" | "generic", true | "offensive">
   >;
   // Lo que se había escrito, para no perderlo si hay un error.
   values?: Record<string, string>;
@@ -40,8 +40,11 @@ export async function createBadulake(
 
   // Las reglas (largos, de 5 a 10 plazas y 48 horas de margen en hora de Madrid) están en
   // lib/reglas.ts (Tarea 19.1, D-063).
-  const { errores } = validarNuevo(values as Parameters<typeof validarNuevo>[0], new Date());
-  const errors: NonNullable<NewBadulakeState["errors"]> = Object.fromEntries(errores.map((c) => [c, true]));
+  const { errores, ofensivos } = validarNuevo(values as Parameters<typeof validarNuevo>[0], new Date());
+  const errors: NonNullable<NewBadulakeState["errors"]> = {
+    ...Object.fromEntries(errores.map((c) => [c, true])),
+    ...Object.fromEntries(ofensivos.map((c) => [c, "offensive"])),
+  };
   if (Object.keys(errors).length > 0) return { status: "error", errors, values };
 
   const supabase = await createSupabase();

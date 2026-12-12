@@ -35,13 +35,14 @@
       "consent": "Avèm besonh de ton permés per gardar tas donadas.",
       "generic": "Quicòm a pas foncionat. Ensaja tornamai d'aquí un momenton.",
       "tooMany": "Tròp d'ensages. Espèra un momenton e torna ensajar."
-    }
+    },
+    "notice": "EITB garda ton corrièl, ta zòna e ta lenga solament per t'avisar de l'aviada, 12 meses al maximum. Son gardats dins l'Union Europèa (Supabase, Frankfurt) e los vei pas que l'equipa de Badulake. Pòdes demandar que los escafem quand vòles."
   },
   "Privacy": {
     "title": "Avís de confidencialitat",
     "draftBadge": "Borrolhon provisòri",
     "draftNote": "Aqueste tèxte es un BORROLHON que lo servici juridic d'EITB deu revisar: es pas definitiu e pòt cambiar. Los traucs marcats [A COMPLETAR POR ASESORÍA] los emplenarà lo servici juridic. Del temps, l'aplicacion es tampada e garda pas las donadas de degun.",
-    "signUpNotice": "Quand creas lo compte, gardam pas que l'indispensable. Mai d'informacions dins l'<link>avís de confidencialitat</link>.",
+    "signUpNotice": "EITB garda ton corrièl, ta lenga e ton senhal (chifrat) per te donar lo compte. Son gardats dins l'Union Europèa (Supabase, Frankfurt) e los recebon pas que los servicis que fan foncionar Badulake, coma Resend pels corrièls del compte. Pòdes escafar lo compte quand vòles. Mai d'informacions dins l'<link>avís de confidencialitat</link>.",
     "footerLink": "Confidencialitat",
     "back": "Tornar"
   },
@@ -213,7 +214,8 @@
       "address": "Escriu l'adreça exacta.",
       "notYet": "Pòdes pas encara organizar un badulake : per conéisser las règlas, cal d'en primièr anar a un.",
       "seats": "Cal èsser entre 5 e 10 personas, en te comptant.",
-      "generic": "Quicòm a pas foncionat. Ensaja tornamai d'aquí un momenton."
+      "generic": "Quicòm a pas foncionat. Ensaja tornamai d'aquí un momenton.",
+      "offensive": "Leva los mots grossièrs o insults d'aqueste camp: dins Badulake parlam amb respècte."
     },
     "listTitle": "Badulakes que venon",
     "detailTitle": "Un badulake",

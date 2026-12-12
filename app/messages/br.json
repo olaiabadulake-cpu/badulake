@@ -35,13 +35,14 @@
       "consent": "Ezhomm hon eus eus hoc'h aotre evit mirout ho roadennoù.",
       "generic": "Un dra bennak a zo aet a-dreuz. Klaskit en-dro a-benn ur pennadig.",
       "tooMany": "Re a glaskoù. Gortozit ur pennadig ha klaskit en-dro."
-    }
+    },
+    "notice": "EITB a vir da chomlec'h postel, da gornôg ha da yezh evit kemenn dit al lañsadur hepken, 12 miz d'ar muiañ. Miret int en Unaniezh Europa (Supabase, Frankfurt) ha n'eus nemet skipailh Badulake a wel anezho. Gallout a rez goulenn e vefent dilamet pa fell dit."
   },
   "Privacy": {
     "title": "Kemenn prevezded",
     "draftBadge": "Brouilhed da c'hortoz",
     "draftNote": "Ur BROUILHED eo an destenn-mañ, da vezañ adlennet gant Servij Lezennel EITB: n'eo ket diouzh ar c'hentañ ha gallout a ra cheñch. An toullennoù merket [A COMPLETAR POR ASESORÍA] a vo leuniet gant ar Servij Lezennel. E-keit-se, serret eo an arload ha ne vir roadennoù den ebet.",
-    "signUpNotice": "Pa grouit ho kont ne viromp nemet ar pezh a zo ret. Muioc'h a ditouroù er <link>gemenn prevezded</link>.",
+    "signUpNotice": "EITB a vir da chomlec'h postel, da yezh ha da ger-tremen (sifret) evit reiñ ar gont dit. Miret int en Unaniezh Europa (Supabase, Frankfurt) ha n'eus nemet ar servijoù a lak Badulake da vont en-dro a resev anezho, evel Resend evit posteloù ar gont. Gallout a rez dilemel ar gont pa fell dit. Muioc'h a ditouroù er <link>gemenn prevezded</link>.",
     "footerLink": "Prevezded",
     "back": "Distreiñ"
   },
@@ -213,7 +214,8 @@
       "address": "Skrivit ar chomlec'h resis.",
       "notYet": "Ne c'hallit ket aozañ ur badulake c'hoazh: evit anavezout ar reolennoù e ranker mont d'unan da gentañ.",
       "seats": "Etre 5 ha 10 den a rank bezañ, c'hwi en o zouez.",
-      "generic": "Un dra bennak a zo aet a-dreuz. Klaskit en-dro a-benn ur pennadig."
+      "generic": "Un dra bennak a zo aet a-dreuz. Klaskit en-dro a-benn ur pennadig.",
+      "offensive": "Lamit ar gerioù loudour pe an dismegañsoù eus ar vaezienn-mañ: war Badulake e komzomp gant doujañs."
     },
     "listTitle": "Badulakes da zont",
     "detailTitle": "Ur badulake",

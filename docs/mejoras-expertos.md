@@ -31,9 +31,9 @@ La conversación maestra volvió a repasar todas las transcripciones de Riversid
 | 8.5 | Contraseñas que no se adivinen probando: límite de intentos y rechazar contraseñas filtradas («leaked password protection») si es gratis. Comprobar que el límite de D-023 cubre registro y lista de espera ante muchos bots a la vez | Ruth del Campo, Matías | Revisado (§21.4): las filtradas, solo con Pro; lista de espera ante bots, CAPTCHA con cuenta de Cloudflare (pendiente); subir el límite de Supabase antes de abrir |
 | 8.5 | Que nadie mande correos haciéndose pasar por Badulake: SPF, DKIM y DMARC de badulake.app (D-054) | Ruth del Campo | Revisado (§21.5): faltan SPF `-all` y DMARC `p=reject`; petición para Sistemas preparada, sin enviar |
 | 8.5 | Regla en `AGENTS.md`: revisar la seguridad en cada cambio | Conversación maestra | Redactada (§21.6); la pega OlaIA |
-| 12.1 (con la Tarea 13) | Filtro de tacos e insultos antes de publicar, en los textos que escriben las usuarias (badulakes y perfil), en las lenguas principales | David Pardo | En curso |
-| 12.1 (con la 11.2) | Aviso corto de privacidad junto al botón de registro y de lista de espera: qué datos, para qué, dónde se guardan, a quién se mandan, con enlace a la política | Laura Melón, Laura Lacarra | En curso |
-| 12.1 | Nombrar en las condiciones la ley de consumidores y usuarios | Laura Melón | En curso |
+| 12.1 (con la Tarea 13) | Filtro de tacos e insultos antes de publicar, en los textos que escriben las usuarias (badulakes y perfil), en las lenguas principales | David Pardo | Hecho en los badulakes (D-066); el perfil no tiene textos libres |
+| 12.1 (con la 11.2) | Aviso corto de privacidad junto al botón de registro y de lista de espera: qué datos, para qué, dónde se guardan, a quién se mandan, con enlace a la política | Laura Melón, Laura Lacarra | Hecho, 44 lenguas (D-066) |
+| 12.1 | Nombrar en las condiciones la ley de consumidores y usuarios | Laura Melón | Hecho, a confirmar por la Asesoría (D-066) |
 | 14.2 | Selector de idioma más discreto en la cabecera y fácil de usar entre más de 40 lenguas | Javi, Adrián | En curso |
 | 14.2 | Derechos de las imágenes, dibujos y letras de la app, con la licencia de cada uno en los docs | David Pardo | En curso |
 | 11.2 | Sacar al sistema de traducciones todos los textos escritos directamente en el código | Rafa | En curso |

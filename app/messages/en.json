@@ -35,13 +35,14 @@
       "consent": "We need your permission to keep your data.",
       "generic": "Something went wrong. Please try again in a little while.",
       "tooMany": "Too many attempts. Wait a while and try again."
-    }
+    },
+    "notice": "EITB keeps your email, your area and your language only to tell you about the launch, for 12 months at most. They are stored in the European Union (Supabase, Frankfurt) and only the Badulake team can see them. You can ask us to delete them at any time."
   },
   "Privacy": {
     "title": "Privacy notice",
     "draftBadge": "Provisional draft",
     "draftNote": "This text is a DRAFT for review by EITB's Legal Department: it is not final and may change. The gaps marked [A COMPLETAR POR ASESORÍA] will be filled in by the Legal Department. In the meantime, the app is closed and does not store anyone's data.",
-    "signUpNotice": "When you create your account, we only keep what is strictly necessary. More information in the <link>privacy notice</link>.",
+    "signUpNotice": "EITB keeps your email, your language and your password (encrypted) to give you your account. They are stored in the European Union (Supabase, Frankfurt) and only the services that run Badulake receive them, such as Resend for account emails. You can delete your account whenever you like. More information in the <link>privacy notice</link>.",
     "footerLink": "Privacy",
     "back": "Back"
   },
@@ -213,7 +214,8 @@
       "address": "Enter the exact address.",
       "notYet": "You can't organise a badulake yet: to learn the rules, you first need to go to one.",
       "seats": "There must be between 5 and 10 people, including you.",
-      "generic": "Something went wrong. Please try again in a little while."
+      "generic": "Something went wrong. Please try again in a little while.",
+      "offensive": "Please remove the swear words or insults from this field: on Badulake we speak with respect."
     },
     "listTitle": "Upcoming badulakes",
     "detailTitle": "A badulake",

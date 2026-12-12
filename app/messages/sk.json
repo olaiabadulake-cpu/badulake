@@ -35,13 +35,14 @@
       "consent": "Potrebujeme tvoj súhlas, aby sme mohli uložiť tvoje údaje.",
       "generic": "Niečo sa pokazilo. Skús to o chvíľu znova.",
       "tooMany": "Príliš veľa pokusov. Chvíľu počkaj a skús to znova."
-    }
+    },
+    "notice": "EITB uchováva tvoj e-mail, štvrť a jazyk len na to, aby ti dal vedieť o spustení, najviac 12 mesiacov. Sú uložené v Európskej únii (Supabase, Frankfurt) a vidí ich len tím Badulake. Kedykoľvek môžeš požiadať o ich zmazanie."
   },
   "Privacy": {
     "title": "Oznámenie o ochrane súkromia",
     "draftBadge": "Pracovná verzia",
     "draftNote": "Tento text je PRACOVNÁ VERZIA, ktorú má skontrolovať právne oddelenie EITB: nie je konečný a môže sa zmeniť. Medzery označené [A COMPLETAR POR ASESORÍA] doplní právne oddelenie. Dovtedy je aplikácia zatvorená a neukladá ničie údaje.",
-    "signUpNotice": "Keď si zakladáš účet, ukladáme len to najnutnejšie. Viac informácií v <link>oznámení o ochrane súkromia</link>.",
+    "signUpNotice": "EITB uchováva tvoj e-mail, jazyk a heslo (zašifrované), aby si mal(a) účet. Sú uložené v Európskej únii (Supabase, Frankfurt) a dostávajú ich len služby, vďaka ktorým Badulake funguje, napríklad Resend pre e-maily k účtu. Účet môžeš zmazať, kedykoľvek chceš. Viac informácií v <link>oznámení o ochrane súkromia</link>.",
     "footerLink": "Súkromie",
     "back": "Späť"
   },
@@ -213,7 +214,8 @@
       "address": "Napíš presnú adresu.",
       "notYet": "Zatiaľ nemôžeš organizovať badulake: aby si spoznal(a) pravidlá, musíš sa najprv na nejakom zúčastniť.",
       "seats": "Musí to byť 5 až 10 ľudí vrátane teba.",
-      "generic": "Niečo sa pokazilo. Skús to o chvíľu znova."
+      "generic": "Niečo sa pokazilo. Skús to o chvíľu znova.",
+      "offensive": "Odstráň z tohto poľa vulgarizmy alebo urážky: na Badulake spolu hovoríme s rešpektom."
     },
     "listTitle": "Najbližšie badulake",
     "detailTitle": "Badulake",

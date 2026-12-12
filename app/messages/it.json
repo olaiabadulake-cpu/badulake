@@ -35,13 +35,14 @@
       "consent": "Ci serve il tuo permesso per conservare i tuoi dati.",
       "generic": "Qualcosa è andato storto. Riprova tra poco.",
       "tooMany": "Troppi tentativi. Aspetta un po' e riprova."
-    }
+    },
+    "notice": "EITB conserva la tua email, la tua zona e la tua lingua solo per avvisarti del lancio, al massimo per 12 mesi. Sono conservate nell'Unione europea (Supabase, Francoforte) e le vede solo il team di Badulake. Puoi chiederci di cancellarle quando vuoi."
   },
   "Privacy": {
     "title": "Informativa sulla privacy",
     "draftBadge": "Bozza provvisoria",
     "draftNote": "Questo testo è una BOZZA in revisione da parte dell'Ufficio legale di EITB: non è definitivo e potrebbe cambiare. Le parti segnate [A COMPLETAR POR ASESORÍA] verranno completate dall'Ufficio legale. Nel frattempo l'app è chiusa e non conserva i dati di nessuno.",
-    "signUpNotice": "Quando crei l'account conserviamo solo lo stretto necessario. Maggiori informazioni nell'<link>informativa sulla privacy</link>.",
+    "signUpNotice": "EITB conserva la tua email, la tua lingua e la tua password (cifrata) per darti l'account. Sono conservate nell'Unione europea (Supabase, Francoforte) e le ricevono solo i servizi che fanno funzionare Badulake, come Resend per le email dell'account. Puoi cancellare l'account quando vuoi. Maggiori informazioni nell'<link>informativa sulla privacy</link>.",
     "footerLink": "Privacy",
     "back": "Indietro"
   },
@@ -213,7 +214,8 @@
       "address": "Scrivi l'indirizzo esatto.",
       "notYet": "Non puoi ancora organizzare un badulake: per conoscere le regole, devi prima aver partecipato a uno.",
       "seats": "Devono essere tra 5 e 10 persone, contando anche te.",
-      "generic": "Qualcosa è andato storto. Riprova tra poco."
+      "generic": "Qualcosa è andato storto. Riprova tra poco.",
+      "offensive": "Togli le parolacce o gli insulti da questo campo: su Badulake ci parliamo con rispetto."
     },
     "listTitle": "Prossimi badulake",
     "detailTitle": "Un badulake",

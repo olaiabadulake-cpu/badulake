@@ -35,13 +35,14 @@
       "consent": "Necessitem el teu permís per a guardar les teues dades.",
       "generic": "Alguna cosa ha fallat. Torna-ho a intentar d'ací a una estona.",
       "tooMany": "Massa intents. Espera una estona i torna-ho a intentar."
-    }
+    },
+    "notice": "EITB guarda el teu correu, la teua zona i el teu idioma només per a avisar-te del llançament, com a màxim 12 mesos. Es guarden a la Unió Europea (Supabase, Frankfurt) i només els veu l'equip de Badulake. Pots demanar que els esborrem quan vulgues."
   },
   "Privacy": {
     "title": "Avís de privacitat",
     "draftBadge": "Esborrany provisional",
     "draftNote": "Este text és un ESBORRANY perquè el revise l'Assessoria Jurídica d'EITB: no és definitiu i pot canviar. Els buits marcats [A COMPLETAR POR ASESORÍA] els omplirà l'Assessoria. Mentrestant, l'app està tancada i no guarda dades de ningú.",
-    "signUpNotice": "En crear el compte només guardem el que és imprescindible. Més informació a l'<link>avís de privacitat</link>.",
+    "signUpNotice": "EITB guarda el teu correu, el teu idioma i la teua contrasenya (xifrada) per a donar-te el compte. Es guarden a la Unió Europea (Supabase, Frankfurt) i només els reben els servicis que fan funcionar Badulake, com Resend per als correus del compte. Pots esborrar el compte quan vulgues. Més informació a l'<link>avís de privacitat</link>.",
     "footerLink": "Privacitat",
     "back": "Tornar"
   },
@@ -213,7 +214,8 @@
       "address": "Escriu l'adreça exacta.",
       "notYet": "Encara no pots organitzar un badulake: per a conèixer les normes, primer cal anar-ne a un.",
       "seats": "Han de ser entre 5 i 10 persones, comptant-t'hi a tu.",
-      "generic": "Alguna cosa ha fallat. Torna-ho a intentar d'ací a una estona."
+      "generic": "Alguna cosa ha fallat. Torna-ho a intentar d'ací a una estona.",
+      "offensive": "Lleva les paraulotes o insults d'este camp: a Badulake parlem amb respecte."
     },
     "listTitle": "Propers badulakes",
     "detailTitle": "Un badulake",

@@ -35,13 +35,14 @@
       "consent": "Na duhet leja juaj për të ruajtur të dhënat tuaja.",
       "generic": "Diçka shkoi keq. Provoni sërish pas pak.",
       "tooMany": "Shumë përpjekje. Prisni pak dhe provoni sërish."
-    }
+    },
+    "notice": "EITB ruan email-in, zonën dhe gjuhën tuaj vetëm për t'ju njoftuar për nisjen, jo më shumë se 12 muaj. Ruhen në Bashkimin Evropian (Supabase, Frankfurt) dhe i sheh vetëm ekipi i Badulake. Në çdo kohë mund të kërkoni t'i fshijmë."
   },
   "Privacy": {
     "title": "Njoftimi i privatësisë",
     "draftBadge": "Draft i përkohshëm",
     "draftNote": "Ky tekst është një DRAFT që do ta shqyrtojë Zyra Ligjore e EITB-së: nuk është përfundimtar dhe mund të ndryshojë. Vendet bosh të shënuara [A COMPLETAR POR ASESORÍA] do t'i plotësojë Zyra Ligjore. Ndërkohë, aplikacioni është i mbyllur dhe nuk ruan të dhënat e askujt.",
-    "signUpNotice": "Kur krijoni llogarinë, ruajmë vetëm atë që është e domosdoshme. Më shumë informacion në <link>njoftimin e privatësisë</link>.",
+    "signUpNotice": "EITB ruan email-in, gjuhën dhe fjalëkalimin tuaj (të enkriptuar) për t'ju dhënë llogarinë. Ruhen në Bashkimin Evropian (Supabase, Frankfurt) dhe i marrin vetëm shërbimet që e vënë në punë Badulake-n, si Resend për email-et e llogarisë. Mund ta fshini llogarinë kur të doni. Më shumë informacion në <link>njoftimin e privatësisë</link>.",
     "footerLink": "Privatësia",
     "back": "Kthehu"
   },
@@ -213,7 +214,8 @@
       "address": "Shkruani adresën e saktë.",
       "notYet": "Ende nuk mund të organizoni një badulake: për të njohur rregullat, së pari duhet të shkoni në një.",
       "seats": "Duhet të jenë nga 5 deri në 10 veta, përfshirë edhe ju.",
-      "generic": "Diçka shkoi keq. Provoni sërish pas pak."
+      "generic": "Diçka shkoi keq. Provoni sërish pas pak.",
+      "offensive": "Hiqni sharjet ose fyerjet nga kjo fushë: në Badulake flasim me respekt."
     },
     "listTitle": "Badulake-t e ardhshme",
     "detailTitle": "Një badulake",

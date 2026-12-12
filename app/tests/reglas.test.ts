@@ -101,6 +101,9 @@ test("crear: de 5 a 10 plazas y 48 horas de margen exactas", () => {
   assert.deepEqual(validarNuevo({ ...bien, seats: "11" }, ahora).errores, ["seats"]);
   assert.deepEqual(validarNuevo({ ...bien, seats: "5.5" }, ahora).errores, ["seats"]);
   assert.deepEqual(validarNuevo({ ...bien, neighborhood: "x", address: "" }, ahora).errores, ["neighborhood", "address"]);
+  // Tacos e insultos (Tarea 12.1, D-066): el campo se marca aparte, con su propio mensaje.
+  assert.deepEqual(validarNuevo({ ...bien, description: "Traed ropa, que esto es una mierda" }, ahora).ofensivos, ["description"]);
+  assert.deepEqual(validarNuevo(bien, ahora).ofensivos, []);
 });
 
 // Lo que la base de datos también comprueba tiene que ser lo mismo que aquí. Si alguien cambia un

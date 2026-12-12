@@ -79,6 +79,9 @@ export function WaitlistForm({ defaultLanguage }: { defaultLanguage: Locale }) {
         {err.consent && <p id="consent-error" role="alert" className="error-texto">{t("errors.consent")}</p>}
       </div>
 
+      {/* Aviso corto junto al botón: quién, qué, para qué, dónde y a quién (Tarea 12.1, D-066). */}
+      <p className="ayuda">{t("notice")}</p>
+
       {err.generic && <p role="alert" className="error-texto">{t("errors.generic")}</p>}
       {err.tooMany && <p role="alert" className="error-texto">{t("errors.tooMany")}</p>}
 

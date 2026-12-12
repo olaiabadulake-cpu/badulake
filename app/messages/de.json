@@ -35,13 +35,14 @@
       "consent": "Wir brauchen deine Zustimmung, um deine Daten zu speichern.",
       "generic": "Da ist etwas schiefgelaufen. Versuch es gleich noch einmal.",
       "tooMany": "Zu viele Versuche. Warte kurz und versuch es dann noch einmal."
-    }
+    },
+    "notice": "EITB speichert deine E-Mail-Adresse, dein Viertel und deine Sprache nur, um dich über den Start zu informieren, höchstens 12 Monate lang. Sie liegen in der Europäischen Union (Supabase, Frankfurt), und nur das Badulake-Team sieht sie. Du kannst jederzeit verlangen, dass wir sie löschen."
   },
   "Privacy": {
     "title": "Datenschutzerklärung",
     "draftBadge": "Vorläufiger Entwurf",
     "draftNote": "Dieser Text ist ein ENTWURF, den die Rechtsabteilung von EITB noch prüft: Er ist nicht endgültig und kann sich ändern. Die mit [A COMPLETAR POR ASESORÍA] markierten Lücken füllt die Rechtsabteilung aus. Bis dahin ist die App geschlossen und speichert keine Daten.",
-    "signUpNotice": "Wenn du ein Konto erstellst, speichern wir nur das Nötigste. Mehr dazu in der <link>Datenschutzerklärung</link>.",
+    "signUpNotice": "EITB speichert deine E-Mail-Adresse, deine Sprache und dein Passwort (verschlüsselt), damit du dein Konto bekommst. Sie liegen in der Europäischen Union (Supabase, Frankfurt), und nur die Dienste, die Badulake betreiben, erhalten sie, etwa Resend für die Konto-E-Mails. Du kannst dein Konto jederzeit löschen. Mehr dazu in der <link>Datenschutzerklärung</link>.",
     "footerLink": "Datenschutz",
     "back": "Zurück"
   },
@@ -213,7 +214,8 @@
       "address": "Gib die genaue Adresse ein.",
       "notYet": "Du kannst noch kein badulake organisieren: Um die Regeln kennenzulernen, musst du erst bei einem dabei gewesen sein.",
       "seats": "Es müssen zwischen 5 und 10 Personen sein, dich mitgerechnet.",
-      "generic": "Da ist etwas schiefgelaufen. Versuch es gleich noch einmal."
+      "generic": "Da ist etwas schiefgelaufen. Versuch es gleich noch einmal.",
+      "offensive": "Entferne die Schimpfwörter oder Beleidigungen aus diesem Feld: Auf Badulake reden wir respektvoll miteinander."
     },
     "listTitle": "Nächste badulakes",
     "detailTitle": "Ein badulake",

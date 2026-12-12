@@ -93,6 +93,8 @@ test("lista de espera: si el correo está mal, no borra la zona (Tarea 11.2)", a
   await expect(form.getByLabel(t("Waitlist.zone"))).toHaveValue("Sant Boi de Llobregat");
   await expect(form.getByLabel(t("Waitlist.zone"))).not.toHaveAttribute("aria-invalid", "true");
   await expect(form.getByLabel(t("Waitlist.email"))).toHaveValue("esto-no-es-un-correo");
+  // Tarea 12.1: aviso corto de privacidad junto al botón.
+  await expect(form.getByText(t("Waitlist.notice"))).toBeVisible();
 });
 
 test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, borrarse, Modo badulake y borrar la cuenta", async ({ browser }) => {
@@ -133,7 +135,13 @@ test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, bo
   await expect(org.getByLabel(t("Badulake.city"))).toHaveValue("Villaprueba");
   await expect(org.getByLabel(t("Badulake.address"))).toHaveValue("Calle Inventada 1");
   await expect(org.getByLabel(t("Badulake.city"))).not.toHaveAttribute("aria-invalid", "true");
+  // Tarea 12.1: con un taco en la descripción, no se publica y se dice por qué.
   await org.getByLabel(t("Badulake.seats")).fill("5");
+  await org.getByLabel(t("Badulake.description")).fill("Traed ropa, que lo de siempre es una mierda");
+  await org.getByRole("button", { name: t("Badulake.publish"), exact: true }).click();
+  await expect(org.getByLabel(t("Badulake.description"))).toHaveAttribute("aria-invalid", "true");
+  await expect(avisoDe(org, t("Badulake.errors.offensive"))).toBeVisible();
+  await org.getByLabel(t("Badulake.description")).fill("Badulake inventado de las pruebas automáticas. Se borra solo.");
   await org.getByRole("button", { name: t("Badulake.publish"), exact: true }).click();
   await expect(org).toHaveURL(/\/es\/badulakes\/[0-9a-f-]{36}$/);
   await expect(avisoDe(org, t("Badulake.statusPublished"))).toBeVisible();

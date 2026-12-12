@@ -35,13 +35,14 @@
       "consent": "Teastaíonn do chead uainn chun do shonraí a choinneáil.",
       "generic": "Chuaigh rud éigin amú. Bain triail eile as i gceann tamaillín.",
       "tooMany": "An iomarca iarrachtaí. Fan tamall agus bain triail eile as."
-    }
+    },
+    "notice": "Coinníonn EITB do sheoladh ríomhphoist, do cheantar agus do theanga chun insint duit faoin seoladh amháin, 12 mhí ar a mhéad. Stóráiltear iad san Aontas Eorpach (Supabase, Frankfurt) agus ní fheiceann ach foireann Badulake iad. Is féidir leat iarraidh orainn iad a scriosadh am ar bith."
   },
   "Privacy": {
     "title": "Fógra príobháideachais",
     "draftBadge": "Dréacht sealadach",
     "draftNote": "Is DRÉACHT é an téacs seo, le go ndéanfaidh Seirbhís Dlí EITB athbhreithniú air: níl sé críochnaitheach agus d'fhéadfadh sé athrú. Líonfaidh an tSeirbhís Dlí na bearnaí atá marcáilte [A COMPLETAR POR ASESORÍA]. Idir an dá linn, tá an aip dúnta agus ní choinníonn sí sonraí aon duine.",
-    "signUpNotice": "Nuair a chruthaíonn tú cuntas, ní choinnímid ach an méid atá riachtanach. Tuilleadh eolais sa <link>bhfógra príobháideachais</link>.",
+    "signUpNotice": "Coinníonn EITB do sheoladh ríomhphoist, do theanga agus do phasfhocal (criptithe) chun cuntas a thabhairt duit. Stóráiltear iad san Aontas Eorpach (Supabase, Frankfurt) agus ní fhaigheann ach na seirbhísí a choinníonn Badulake ag obair iad, mar shampla Resend do ríomhphoist an chuntais. Is féidir leat an cuntas a scriosadh am ar bith. Tuilleadh eolais sa <link>bhfógra príobháideachais</link>.",
     "footerLink": "Príobháideachas",
     "back": "Ar ais"
   },
@@ -213,7 +214,8 @@
       "address": "Scríobh an seoladh beacht.",
       "notYet": "Ní féidir leat badulake a eagrú fós: chun na rialacha a thuiscint, caithfidh tú a bheith ag ceann ar dtús.",
       "seats": "Caithfidh idir 5 agus 10 duine a bheith ann, tusa san áireamh.",
-      "generic": "Chuaigh rud éigin amú. Bain triail eile as i gceann tamaillín."
+      "generic": "Chuaigh rud éigin amú. Bain triail eile as i gceann tamaillín.",
+      "offensive": "Bain na mionnaí móra nó na maslaí den réimse seo: ar Badulake labhraímid le meas."
     },
     "listTitle": "Badulakes atá le teacht",
     "detailTitle": "Badulake",

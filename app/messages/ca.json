@@ -35,13 +35,14 @@
       "consent": "Necessitem el teu permís per guardar les teves dades.",
       "generic": "Alguna cosa ha fallat. Torna-ho a provar d'aquí a una estona.",
       "tooMany": "Massa intents. Espera una estona i torna-ho a provar."
-    }
+    },
+    "notice": "EITB desa el teu correu, la teva zona i el teu idioma només per avisar-te del llançament, com a màxim 12 mesos. Es desen a la Unió Europea (Supabase, Frankfurt) i només els veu l'equip de Badulake. Pots demanar que els esborrem quan vulguis."
   },
   "Privacy": {
     "title": "Avís de privadesa",
     "draftBadge": "Esborrany provisional",
     "draftNote": "Aquest text és un ESBORRANY perquè el revisi l'Assessoria Jurídica d'EITB: no és definitiu i pot canviar. Els buits marcats [A COMPLETAR POR ASESORÍA] els omplirà l'Assessoria. Mentrestant, l'app està tancada i no desa dades de ningú.",
-    "signUpNotice": "En crear el compte només desem el que és imprescindible. Més informació a l'<link>avís de privadesa</link>.",
+    "signUpNotice": "EITB desa el teu correu, el teu idioma i la teva contrasenya (xifrada) per donar-te el compte. Es desen a la Unió Europea (Supabase, Frankfurt) i només els reben els serveis que fan funcionar Badulake, com Resend per als correus del compte. Pots esborrar el compte quan vulguis. Més informació a l'<link>avís de privadesa</link>.",
     "footerLink": "Privadesa",
     "back": "Tornar"
   },
@@ -213,7 +214,8 @@
       "address": "Escriu l'adreça exacta.",
       "notYet": "Encara no pots organitzar un badulake: per conèixer les normes, primer cal anar-ne a un.",
       "seats": "Han de ser entre 5 i 10 persones, comptant-t'hi a tu.",
-      "generic": "Alguna cosa ha fallat. Torna-ho a provar d'aquí a una estona."
+      "generic": "Alguna cosa ha fallat. Torna-ho a provar d'aquí a una estona.",
+      "offensive": "Treu les paraulotes o insults d'aquest camp: a Badulake parlem amb respecte."
     },
     "listTitle": "Propers badulakes",
     "detailTitle": "Un badulake",

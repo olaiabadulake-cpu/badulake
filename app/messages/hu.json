@@ -35,13 +35,14 @@
       "consent": "Az engedélyedre van szükségünk, hogy megőrizhessük az adataidat.",
       "generic": "Valami hiba történt. Próbáld újra kicsit később.",
       "tooMany": "Túl sok próbálkozás. Várj egy kicsit, és próbáld újra."
-    }
+    },
+    "notice": "Az EITB az e-mail-címedet, a környékedet és a nyelvedet csak azért tárolja, hogy szóljon az indulásról, legfeljebb 12 hónapig. Az Európai Unióban tároljuk őket (Supabase, Frankfurt), és csak a Badulake csapata látja. Bármikor kérheted, hogy töröljük őket."
   },
   "Privacy": {
     "title": "Adatvédelmi tájékoztató",
     "draftBadge": "Ideiglenes tervezet",
     "draftNote": "Ez a szöveg TERVEZET, amelyet az EITB jogi osztályának kell átnéznie: nem végleges, és még változhat. A [A COMPLETAR POR ASESORÍA] jelölésű részeket a jogi osztály tölti ki. Addig az alkalmazás zárva van, és senkinek az adatait nem tárolja.",
-    "signUpNotice": "A fiók létrehozásakor csak a feltétlenül szükséges adatokat tároljuk. További információ az <link>adatvédelmi tájékoztatóban</link>.",
+    "signUpNotice": "Az EITB az e-mail-címedet, a nyelvedet és a jelszavadat (titkosítva) tárolja, hogy fiókot kapj. Az Európai Unióban tároljuk őket (Supabase, Frankfurt), és csak a Badulake működéséhez szükséges szolgáltatások kapják meg, például a Resend a fiók e-mailjeihez. A fiókodat bármikor törölheted. További információ az <link>adatvédelmi tájékoztatóban</link>.",
     "footerLink": "Adatvédelem",
     "back": "Vissza"
   },
@@ -213,7 +214,8 @@
       "address": "Írd be a pontos címet.",
       "notYet": "Még nem szervezhetsz badulakét: hogy megismerd a szabályokat, előbb részt kell venned egyen.",
       "seats": "5 és 10 fő között legyen, téged is beleszámítva.",
-      "generic": "Valami hiba történt. Próbáld újra kicsit később."
+      "generic": "Valami hiba történt. Próbáld újra kicsit később.",
+      "offensive": "Töröld a csúnya szavakat vagy sértéseket ebből a mezőből: a Badulake-en tisztelettel beszélünk."
     },
     "listTitle": "Közelgő badulakék",
     "detailTitle": "Badulake",

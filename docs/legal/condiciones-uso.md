@@ -141,4 +141,4 @@ Podemos cambiar estas condiciones. Los cambios importantes se avisarán en la we
 
 ## 14. Ley aplicable y contacto
 
-Estas condiciones se rigen por la ley española. Para cualquier duda o reclamación escribe a **[DATO DE EITB — PENDIENTE: correo de contacto]**. Los conflictos se someterán a los juzgados y tribunales que indica el Aviso legal, y si eres consumidora, a los de tu domicilio cuando la ley así lo establezca.
+Estas condiciones se rigen por la ley española. Si eres consumidora, te protegen además la Ley General para la Defensa de los Consumidores y Usuarios (texto refundido aprobado por el Real Decreto Legislativo 1/2007), la Ley 6/2003 del Estatuto de las Personas Consumidoras y Usuarias de Euskadi y las demás normas de consumo, y nada de estas condiciones te quita esos derechos **[A CONFIRMAR POR ASESORÍA]**. Para cualquier duda o reclamación escribe a **[DATO DE EITB — PENDIENTE: correo de contacto]**. Los conflictos se someterán a los juzgados y tribunales que indica el Aviso legal, y si eres consumidora, a los de tu domicilio cuando la ley así lo establezca.

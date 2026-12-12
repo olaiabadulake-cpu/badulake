@@ -35,13 +35,14 @@
       "consent": "Potrzebujemy twojej zgody, aby zapisać twoje dane.",
       "generic": "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
       "tooMany": "Zbyt wiele prób. Odczekaj chwilę i spróbuj ponownie."
-    }
+    },
+    "notice": "EITB przechowuje twój e-mail, okolicę i język tylko po to, żeby powiadomić cię o starcie, najwyżej przez 12 miesięcy. Są przechowywane w Unii Europejskiej (Supabase, Frankfurt) i widzi je tylko zespół Badulake. W każdej chwili możesz poprosić o ich usunięcie."
   },
   "Privacy": {
     "title": "Informacja o prywatności",
     "draftBadge": "Wersja robocza",
     "draftNote": "Ten tekst to SZKIC do sprawdzenia przez Dział Prawny EITB: nie jest ostateczny i może się zmienić. Luki oznaczone [A COMPLETAR POR ASESORÍA] uzupełni Dział Prawny. Do tego czasu aplikacja jest zamknięta i nie przechowuje niczyich danych.",
-    "signUpNotice": "Przy zakładaniu konta zapisujemy tylko to, co niezbędne. Więcej informacji w <link>informacji o prywatności</link>.",
+    "signUpNotice": "EITB przechowuje twój e-mail, język i hasło (zaszyfrowane), żeby dać ci konto. Są przechowywane w Unii Europejskiej (Supabase, Frankfurt) i otrzymują je tylko usługi, dzięki którym Badulake działa, np. Resend do e-maili z konta. Możesz usunąć konto, kiedy chcesz. Więcej informacji w <link>informacji o prywatności</link>.",
     "footerLink": "Prywatność",
     "back": "Wróć"
   },
@@ -213,7 +214,8 @@
       "address": "Wpisz dokładny adres.",
       "notYet": "Nie możesz jeszcze zorganizować badulake: żeby poznać zasady, trzeba najpierw wziąć udział w jednym.",
       "seats": "Musi to być od 5 do 10 osób, łącznie z tobą.",
-      "generic": "Coś poszło nie tak. Spróbuj ponownie za chwilę."
+      "generic": "Coś poszło nie tak. Spróbuj ponownie za chwilę.",
+      "offensive": "Usuń z tego pola przekleństwa lub obelgi: w Badulake rozmawiamy z szacunkiem."
     },
     "listTitle": "Najbliższe badulake",
     "detailTitle": "Badulake",

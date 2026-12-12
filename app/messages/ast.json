@@ -35,13 +35,14 @@
       "consent": "Precisamos el to permisu pa guardar los tos datos.",
       "generic": "Daqué falló. Téntalo de nueves dientro d'un ratu.",
       "tooMany": "Demasiaos intentos. Espera un ratu y vuelvi probar."
-    }
+    },
+    "notice": "EITB guarda'l to corréu, la to zona y la to llingua namás p'avisate del llanzamientu, como muncho 12 meses. Guárdense na Xunión Europea (Supabase, Frankfurt) y namás los ve l'equipu de Badulake. Pues pidir que los borremos cuando quieras."
   },
   "Privacy": {
     "title": "Avisu de privacidá",
     "draftBadge": "Borrador provisional",
     "draftNote": "Esti testu ye un BORRADOR pa que lu revise l'Asesoría Xurídica d'EITB: nun ye definitivu y pue camudar. Los buecos marcaos [A COMPLETAR POR ASESORÍA] va enllenalos l'Asesoría. Mentanto, l'app ta zarrada y nun guarda datos de naide.",
-    "signUpNotice": "Al crear la cuenta guardamos namás lo imprescindible. Más información nel <link>avisu de privacidá</link>.",
+    "signUpNotice": "EITB guarda'l to corréu, la to llingua y la to contraseña (cifrada) pa date la cuenta. Guárdense na Xunión Europea (Supabase, Frankfurt) y namás los reciben los servicios que faen funcionar Badulake, como Resend pa los correos de la cuenta. Pues borrar la cuenta cuando quieras. Más información nel <link>avisu de privacidá</link>.",
     "footerLink": "Privacidá",
     "back": "Volver"
   },
@@ -213,7 +214,8 @@
       "address": "Escribi la direición exacta.",
       "notYet": "Entá nun pues organizar un badulake: pa conocer les regles, primero hai que dir a ún.",
       "seats": "Tienen de ser ente 5 y 10 persones, contándote a ti.",
-      "generic": "Daqué falló. Téntalo de nueves dientro d'un ratu."
+      "generic": "Daqué falló. Téntalo de nueves dientro d'un ratu.",
+      "offensive": "Quita les palabrotes o insultos d'esti campu: en Badulake falamos con respetu."
     },
     "listTitle": "Próximos badulakes",
     "detailTitle": "Un badulake",

@@ -35,13 +35,14 @@
       "consent": "Mii dárbbašit du lobi vai sáhttit vurket du dieđuid.",
       "generic": "Juoga manai boastut. Geahččal fas veaháš maŋŋil.",
       "tooMany": "Menddo ollu geahččalusat. Vuordde veaháš ja geahččal fas."
-    }
+    },
+    "notice": "EITB vurke du e-poastta, du guovllu ja du giela dušše vai sáhttá muitalit dutnje álggaheami birra, eanemusat 12 mánu. Dat vurkejuvvojit Eurohpá uniovnnas (Supabase, Frankfurt), ja dušše Badulake-joavku oaidná daid. Sáhtát goas beare bivdit min sihkkut daid."
   },
   "Privacy": {
     "title": "Persovdnasuodjalusdieđáhus",
     "draftBadge": "Gaskaboddosaš álgovuorru",
     "draftNote": "Dát teaksta lea ÁLGOVUORRU maid EITB juridihkalaš ossodat galgá dárkkistit: dat ii leat loahpalaš ja sáhttá rievdat. Juridihkalaš ossodat deavdá gaskkaid mat leat merkejuvvon [A COMPLETAR POR ASESORÍA]. Dassážii áppa lea giddejuvvon iige vurke geange dieđuid.",
-    "signUpNotice": "Go ráhkadat konttu, de mii vurket dušše dan mii lea áibbas dárbbašlaš. Loga eambbo <link>persovdnasuodjalusdieđáhusas</link>.",
+    "signUpNotice": "EITB vurke du e-poastta, du giela ja du beassansáni (krypterejuvvon) vai oaččut konttu. Dat vurkejuvvojit Eurohpá uniovnnas (Supabase, Frankfurt), ja dušše dat bálvalusat mat dahket Badulake doaibmat ožžot daid, nugo Resend konttu e-poasttaid várás. Sáhtát sihkkut konttu goas ieš háliidat. Loga eambbo <link>persovdnasuodjalusdieđáhusas</link>.",
     "footerLink": "Persovdnasuodjalus",
     "back": "Máhcát"
   },
@@ -213,7 +214,8 @@
       "address": "Čális dárkilis čujuhusa.",
       "notYet": "It vel sáhte lágidit badulake: vai oahpát njuolggadusaid, de fertet vuos searvat ovtta badulakii.",
       "seats": "Galgá leat 5–10 olbmo, don maid.",
-      "generic": "Juoga manai boastut. Geahččal fas veaháš maŋŋil."
+      "generic": "Juoga manai boastut. Geahččal fas veaháš maŋŋil.",
+      "offensive": "Sihko bahás sániid dahje bilkideami dán gieddes: Badulakes mii hupmat árvvusatnimiin."
     },
     "listTitle": "Boahttevaš badulaket",
     "detailTitle": "Badulake",

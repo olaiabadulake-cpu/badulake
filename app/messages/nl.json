@@ -35,13 +35,14 @@
       "consent": "We hebben je toestemming nodig om je gegevens te bewaren.",
       "generic": "Er ging iets mis. Probeer het zo nog eens.",
       "tooMany": "Te veel pogingen. Wacht even en probeer het opnieuw."
-    }
+    },
+    "notice": "EITB bewaart je e-mailadres, je buurt en je taal alleen om je over de lancering te laten weten, hooguit 12 maanden. Ze staan in de Europese Unie (Supabase, Frankfurt) en alleen het Badulake-team ziet ze. Je kunt altijd vragen om ze te verwijderen."
   },
   "Privacy": {
     "title": "Privacyverklaring",
     "draftBadge": "Voorlopig concept",
     "draftNote": "Deze tekst is een CONCEPT dat de juridische afdeling van EITB nog moet nakijken: hij is niet definitief en kan nog veranderen. De plekken met [A COMPLETAR POR ASESORÍA] vult de juridische afdeling in. Tot die tijd is de app gesloten en bewaart hij van niemand gegevens.",
-    "signUpNotice": "Als je een account aanmaakt, bewaren we alleen wat echt nodig is. Meer informatie in de <link>privacyverklaring</link>.",
+    "signUpNotice": "EITB bewaart je e-mailadres, je taal en je wachtwoord (versleuteld) om je een account te geven. Ze staan in de Europese Unie (Supabase, Frankfurt) en alleen de diensten die Badulake laten werken krijgen ze, zoals Resend voor de account-e-mails. Je kunt je account verwijderen wanneer je wilt. Meer informatie in de <link>privacyverklaring</link>.",
     "footerLink": "Privacy",
     "back": "Terug"
   },
@@ -213,7 +214,8 @@
       "address": "Vul het precieze adres in.",
       "notYet": "Je kunt nog geen badulake organiseren: om de regels te leren kennen, moet je eerst zelf bij een badulake zijn geweest.",
       "seats": "Het moeten tussen 5 en 10 mensen zijn, inclusief jou.",
-      "generic": "Er ging iets mis. Probeer het zo nog eens."
+      "generic": "Er ging iets mis. Probeer het zo nog eens.",
+      "offensive": "Haal de scheldwoorden of beledigingen uit dit veld: op Badulake praten we met respect."
     },
     "listTitle": "Komende badulakes",
     "detailTitle": "Een badulake",

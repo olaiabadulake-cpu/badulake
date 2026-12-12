@@ -35,13 +35,14 @@
       "consent": "I adorun tüa autorisaziun por memorisé tü dac.",
       "generic": "Valch n'á nia funzioné. Proa ciamó n iade dedô n püch.",
       "tooMany": "Tröc de tentatifs. Aspeta n momënt y proa ciamó n iade."
-    }
+    },
+    "notice": "EITB tegn tua e-mail, tua zona y tö lingaz ma por te avisé dl tachamënt, al plü 12 mëisc. Ai vegn tignis tla Uniun Europeica (Supabase, Frankfurt) y ai les vëiga ma le grup de Badulake. Te pos damanè che an les stlüj canche te ös."
   },
   "Privacy": {
     "title": "Informaziuns sön la privacy",
     "draftBadge": "Sbozo provisorich",
     "draftNote": "Chësc test é n SBOZO che l'ofize iuridich dl EITB mëss ciamó revëder: al n'é nia definitif y al po ciamié. I lerch marcà [A COMPLETAR POR ASESORÍA] vëgn implis dal ofize iuridich. Intratan é l'app sarada y ara ne tëgn sö dac de degügn.",
-    "signUpNotice": "Canche te fejes l'account tignunse sö ma ci che é debojëgn. Deplü informaziuns tles <link>informaziuns sön la privacy</link>.",
+    "signUpNotice": "EITB tegn tua e-mail, tö lingaz y tua password (zifrada) por te dé l'account. Ai vegn tignis tla Uniun Europeica (Supabase, Frankfurt) y ai les ciafa ma i sorvisc che fej jí Badulake, sciöche Resend por les e-mail dl account. Te pos stlüje l'account canche te ös. Deplü informaziuns tles <link>informaziuns sön la privacy</link>.",
     "footerLink": "Privacy",
     "back": "Zoruch"
   },
@@ -213,7 +214,8 @@
       "address": "Scrí l'adressa precisa.",
       "notYet": "Te ne pos ciamó nia organisé n badulake: por conësce les regoles mëssun denant jí a un.",
       "seats": "Al mëss ester danter 5 y 10 porsones, cun te.",
-      "generic": "Valch n'á nia funzioné. Proa ciamó n iade dedô n püch."
+      "generic": "Valch n'á nia funzioné. Proa ciamó n iade dedô n püch.",
+      "offensive": "Tol demez les parolates o les ofeses da chësc ciamp: sun Badulake ciacolunse con rispet."
     },
     "listTitle": "I badulakes che vëgn",
     "detailTitle": "N badulake",

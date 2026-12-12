@@ -35,13 +35,14 @@
       "consent": "Mr bruche dini Erlaüwnis, fer dini Date ze spichere.",
       "generic": "Ebbis isch schief gànge. Prowier's glïch nochemol.",
       "tooMany": "Zevìel Versüech. Wàrt e bissel un prowier's nochemol."
-    }
+    },
+    "notice": "EITB spichert dini E-Mail, di Viertel un dini Sprooch nur, fer di ìwwer dr Start z'informiere, hechschtens 12 Monet. Sie sìn ìn dr Eiropäische Union (Supabase, Frànkfurt), un nur s'Badulake-Team sieht sie. De kànnsch jederzitt verlànge, àss mr sie lèsche."
   },
   "Privacy": {
     "title": "Dateschutzerklärung",
     "draftBadge": "Vorlaifiger Entwurf",
     "draftNote": "Dìss isch e ENTWURF fer d'Rechtsàbteilung vun EITB: Er isch noch nit endgültig un kànn sich noch ändere. D'Lìcke mìt [A COMPLETAR POR ASESORÍA] fìllt d'Rechtsàbteilung üs. Bis dàhì isch d'App züe un spichert vun niemerd Date.",
-    "signUpNotice": "Wenn de e Konto àleisch, spichere mr nur s'Nötigschte. Meh drìwwer in dr <link>Dateschutzerklärung</link>.",
+    "signUpNotice": "EITB spichert dini E-Mail, dini Sprooch un dis Passwort (verschlìsselt), àss de dis Konto bekùmmsch. Sie sìn ìn dr Eiropäische Union (Supabase, Frànkfurt), un nur d'Dienscht, wo Badulake làufe lehn, kriege sie, wie Resend fer d'Konto-E-Mails. De kànnsch dis Konto jederzitt lèsche. Meh drìwwer in dr <link>Dateschutzerklärung</link>.",
     "footerLink": "Dateschutz",
     "back": "Zruck"
   },
@@ -213,7 +214,8 @@
       "address": "Schrïb d'gnaui Àdress.",
       "notYet": "Dü kànnsch noch kei badulake organisiere: Fer d'Regle ze kenne, müesch züerscht bi eim gsìn sìn.",
       "seats": "S'müen zwìsche 5 un 10 Litt sìn, dü mìtgezählt.",
-      "generic": "Ebbis isch schief gànge. Prowier's glïch nochemol."
+      "generic": "Ebbis isch schief gànge. Prowier's glïch nochemol.",
+      "offensive": "Nämm d'Schimpfwärter oder Beleidigunge üs dam Fäld: Uf Badulake reda mr mìt Respekt mìtnànd."
     },
     "listTitle": "Nächschti badulakes",
     "detailTitle": "E badulake",

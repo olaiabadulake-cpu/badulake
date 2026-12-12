@@ -32,7 +32,8 @@
       "consent": "Zure baimena behar dugu zure datuak gordetzeko.",
       "generic": "Zerbaitek huts egin du. Saiatu berriro tarte baten buruan.",
       "tooMany": "Saiakera gehiegi. Itxaron pixka bat eta saiatu berriro."
-    }
+    },
+    "notice": "EITBk zure posta, zona eta hizkuntza gordetzen ditu abiaraztearen berri emateko bakarrik, gehienez 12 hilabetez. Europar Batasunean gordetzen dira (Supabase, Frankfurt), eta Badulakeko taldeak bakarrik ikusten ditu. Nahi duzunean eska dezakezu ezabatzeko."
   },
   "Privacy": {
     "title": "Pribatutasun-politika",
@@ -72,7 +73,7 @@
         "body": "Badulakek cookie teknikoak bakarrik erabiltzen ditu, webguneak funtziona dezan ezinbestekoak:\n- NEXT_LOCALE: aukeratzen duzun hizkuntza gogoratzen du. Urtebete irauten du.\n- Saioko cookieak («sb-» hasiera dutenak): zure kontuan sartzen bazara bakarrik, orrialde bakoitzean berriro sartu behar ez izateko. Irtetean ezabatzen dira.\nEz dago publizitate- edo analisi-cookierik, ez beste enpresen edukirik. Horregatik ez dizugu baimenik eskatzen cookie-ohar batekin."
       }
     },
-    "signUpNotice": "Kontua sortzean ezinbestekoa baino ez dugu gordetzen. Informazio gehiago <link>pribatutasun-oharrean</link>.",
+    "signUpNotice": "EITBk zure posta, hizkuntza eta pasahitza (zifratuta) gordetzen ditu kontua emateko. Europar Batasunean gordetzen dira (Supabase, Frankfurt), eta Badulake martxan jartzen duten zerbitzuek bakarrik jasotzen dituzte, adibidez Resendek, kontuaren mezuak bidaltzeko. Kontua nahi duzunean ezaba dezakezu. Informazio gehiago <link>pribatutasun-oharrean</link>.",
     "footerLink": "Pribatutasuna",
     "back": "Itzuli"
   },
@@ -244,7 +245,8 @@
       "address": "Idatzi helbide zehatza.",
       "notYet": "Oraindik ezin duzu badulakerik antolatu: arauak ezagutzeko, lehenengo batera joan behar da.",
       "seats": "5 eta 10 lagun artean izan behar dira, zu barne.",
-      "generic": "Zerbait gaizki atera da. Saiatu berriro apur bat geroago."
+      "generic": "Zerbait gaizki atera da. Saiatu berriro apur bat geroago.",
+      "offensive": "Kendu eremu honetako hitz itsusiak edo irainak: Badulaken errespetuz hitz egiten dugu."
     },
     "listTitle": "Hurrengo badulakeak",
     "detailTitle": "Badulake bat",

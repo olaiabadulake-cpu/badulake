@@ -35,13 +35,14 @@
       "consent": "Tarvitsemme lupasi tietojesi tallentamiseen.",
       "generic": "Jokin meni pieleen. Yritä hetken päästä uudelleen.",
       "tooMany": "Liian monta yritystä. Odota hetki ja yritä uudelleen."
-    }
+    },
+    "notice": "EITB tallentaa sähköpostiosoitteesi, alueesi ja kielesi vain kertoakseen sinulle julkaisusta, enintään 12 kuukauden ajan. Ne säilytetään Euroopan unionissa (Supabase, Frankfurt), ja vain Badulaken tiimi näkee ne. Voit milloin tahansa pyytää meitä poistamaan ne."
   },
   "Privacy": {
     "title": "Tietosuojailmoitus",
     "draftBadge": "Alustava luonnos",
     "draftNote": "Tämä teksti on LUONNOS, jonka EITB:n lakiosasto tarkistaa: se ei ole lopullinen ja voi muuttua. Lakiosasto täyttää kohdat, jotka on merkitty [A COMPLETAR POR ASESORÍA]. Siihen asti sovellus on suljettu eikä tallenna kenenkään tietoja.",
-    "signUpNotice": "Kun luot tilin, tallennamme vain välttämättömän. Lisätietoja <link>tietosuojailmoituksessa</link>.",
+    "signUpNotice": "EITB tallentaa sähköpostiosoitteesi, kielesi ja salasanasi (salattuna), jotta saat tilin. Ne säilytetään Euroopan unionissa (Supabase, Frankfurt), ja vain Badulakea pyörittävät palvelut saavat ne, kuten Resend tilin sähköposteja varten. Voit poistaa tilin milloin haluat. Lisätietoja <link>tietosuojailmoituksessa</link>.",
     "footerLink": "Tietosuoja",
     "back": "Takaisin"
   },
@@ -213,7 +214,8 @@
       "address": "Kirjoita tarkka osoite.",
       "notYet": "Et voi vielä järjestää badulakea: jotta säännöt tulevat tutuiksi, osallistu ensin johonkin.",
       "seats": "Henkiä on oltava 5–10, sinut mukaan lukien.",
-      "generic": "Jokin meni pieleen. Yritä hetken päästä uudelleen."
+      "generic": "Jokin meni pieleen. Yritä hetken päästä uudelleen.",
+      "offensive": "Poista kiroilu tai loukkaukset tästä kentästä: Badulakessa puhumme toisillemme kunnioittavasti."
     },
     "listTitle": "Tulevat badulaket",
     "detailTitle": "Badulake",

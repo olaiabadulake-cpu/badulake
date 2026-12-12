@@ -5,6 +5,8 @@
 // 24 h, mínimo 5, de 5 a 10 plazas) los vigila tests/reglas.test.ts para que no se separen.
 // Sin base de datos ni nada del servidor: se prueba con `npm test`.
 
+import { esOfensivo } from "./palabras.ts";
+
 export const PLAZAS_MIN = 5; // total de personas, contando a quien organiza (D-040)
 export const PLAZAS_MAX = 10;
 export const MINIMO_PARA_CONFIRMAR = 5; // personas, contando a quien organiza (D-032, D-040)
@@ -139,7 +141,10 @@ export type NuevoBadulake = Record<Campo, string>;
 
 // Comprueba el formulario de «Crear badulake». Devuelve los campos que fallan (vacío = todo bien)
 // y la fecha exacta.
-export function validarNuevo(v: NuevoBadulake, ahora: Date): { errores: Campo[]; fecha: Date | null } {
+export function validarNuevo(
+  v: NuevoBadulake,
+  ahora: Date,
+): { errores: Campo[]; ofensivos: Campo[]; fecha: Date | null } {
   const errores: Campo[] = [];
   const largo = (s: string, min: number, max: number) => s.length >= min && s.length <= max;
   // El título lo forma la base de datos con el lugar (Tarea 5.1, D-037): barrio, ciudad y provincia.
@@ -152,5 +157,8 @@ export function validarNuevo(v: NuevoBadulake, ahora: Date): { errores: Campo[];
   if (!Number.isInteger(plazas) || plazas < PLAZAS_MIN || plazas > PLAZAS_MAX) errores.push("seats");
   const fecha = horaDeMadrid(v.date);
   if (!fecha || !fechaPublicable(fecha, ahora)) errores.push("date");
-  return { errores, fecha };
+  // Sin tacos ni insultos en lo que se publica (Tarea 12.1, D-066).
+  const textos: Campo[] = ["neighborhood", "city", "province", "description", "address"];
+  const ofensivos = textos.filter((c) => !errores.includes(c) && esOfensivo(v[c]));
+  return { errores, ofensivos, fecha };
 }

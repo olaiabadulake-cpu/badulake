@@ -35,13 +35,14 @@
       "consent": "Mos cau eth tòn permís entà guardar es tues dades.",
       "generic": "Quauquarren a fallat. Torna-ac a ensajar d'aciu a un moment.",
       "tooMany": "Massa ensages. Demora un moment e torna-ac a ensajar."
-    }
+    },
+    "notice": "EITB guarde eth tòn corrèu, era tua zòna e era tua lengua solet entà avisar-te deth lançament, coma maxim 12 mesi. Se guarden ena Union Europèa (Supabase, Frankfurt) e solet les ve er equip de Badulake. Pòdes demanar que les esborrem quan volgues."
   },
   "Privacy": {
     "title": "Avís de privacitat",
     "draftBadge": "Borrolh provisionau",
     "draftNote": "Aguest tèxte ei un BORROLH entà que l'Assessoria Juridica d'EITB lo revise: non ei definitiu e pòt cambiar. Es traucs marcadi [A COMPLETAR POR ASESORÍA] les omplirà era Assessoria. Mentretant, era aplicacion ei barrada e non guarde dades de degun.",
-    "signUpNotice": "En crear eth compde guardam solet çò d'imprescindible. Mès informacion en <link>avís de privacitat</link>.",
+    "signUpNotice": "EITB guarde eth tòn corrèu, era tua lengua e era tua contrasenha (cifrada) entà dar-te eth compde. Se guarden ena Union Europèa (Supabase, Frankfurt) e solet les receben es servicis que hèn foncionar Badulake, coma Resend entàs corrèus deth compde. Pòdes esborrar eth compde quan volgues. Mès informacion en <link>avís de privacitat</link>.",
     "footerLink": "Privacitat",
     "back": "Tornar"
   },
@@ -213,7 +214,8 @@
       "address": "Escriu era adreça exacta.",
       "notYet": "Encara non pòs organizar un badulake: entà conéisher es règles, prumèr cau anar a un.",
       "seats": "An d'èster entre 5 e 10 persones, comptant-te a tu.",
-      "generic": "Quauquarren a fallat. Torna-ac a ensajar d'aciu a un moment."
+      "generic": "Quauquarren a fallat. Torna-ac a ensajar d'aciu a un moment.",
+      "offensive": "Trei es paraulòtes o insults d'aguest camp: en Badulake parlam damb respècte."
     },
     "listTitle": "Pròplèus badulakes",
     "detailTitle": "Un badulake",

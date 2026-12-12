@@ -26,13 +26,15 @@ export function NewBadulakeForm() {
     name: k,
     defaultValue: v(k),
     required: true,
-    "aria-invalid": err[k],
+    "aria-invalid": Boolean(err[k]),
     "aria-describedby": err[k] ? `${k}-error` : `${k}-hint`,
     className: input,
   });
   const note = (k: Field) =>
     err[k] ? (
-      <p id={`${k}-error`} role="alert" className="error-texto">{t(`errors.${k}`)}</p>
+      <p id={`${k}-error`} role="alert" className="error-texto">
+        {err[k] === "offensive" ? t("errors.offensive") : t(`errors.${k}`)}
+      </p>
     ) : (
       <p id={`${k}-hint`} className="ayuda">{t(`hints.${k}`)}</p>
     );

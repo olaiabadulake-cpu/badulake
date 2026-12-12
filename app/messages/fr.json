@@ -35,13 +35,14 @@
       "consent": "Nous avons besoin de votre accord pour conserver vos données.",
       "generic": "Un problème est survenu. Réessayez dans un moment.",
       "tooMany": "Trop de tentatives. Patientez un peu et réessayez."
-    }
+    },
+    "notice": "EITB conserve votre e-mail, votre quartier et votre langue uniquement pour vous prévenir du lancement, 12 mois au maximum. Ils sont stockés dans l'Union européenne (Supabase, Francfort) et seule l'équipe de Badulake les voit. Vous pouvez demander leur suppression à tout moment."
   },
   "Privacy": {
     "title": "Politique de confidentialité",
     "draftBadge": "Version provisoire",
     "draftNote": "Ce texte est un BROUILLON soumis au service juridique d'EITB : il n'est pas définitif et peut changer. Les passages marqués [A COMPLETAR POR ASESORÍA] seront complétés par le service juridique. En attendant, l'application est fermée et ne conserve les données de personne.",
-    "signUpNotice": "Quand vous créez votre compte, nous ne gardons que le strict nécessaire. Plus d'informations dans la <link>politique de confidentialité</link>.",
+    "signUpNotice": "EITB conserve votre e-mail, votre langue et votre mot de passe (chiffré) pour vous donner votre compte. Ils sont stockés dans l'Union européenne (Supabase, Francfort) et seuls les services qui font fonctionner Badulake les reçoivent, comme Resend pour les e-mails du compte. Vous pouvez supprimer votre compte quand vous voulez. Plus d'informations dans la <link>politique de confidentialité</link>.",
     "footerLink": "Confidentialité",
     "back": "Retour"
   },
@@ -213,7 +214,8 @@
       "address": "Indiquez l'adresse exacte.",
       "notYet": "Vous ne pouvez pas encore organiser de badulake : pour connaître les règles, il faut d’abord y avoir participé.",
       "seats": "Il doit y avoir entre 5 et 10 personnes, en vous comptant.",
-      "generic": "Un problème est survenu. Réessayez dans un moment."
+      "generic": "Un problème est survenu. Réessayez dans un moment.",
+      "offensive": "Retirez les gros mots ou les insultes de ce champ : sur Badulake, on se parle avec respect."
     },
     "listTitle": "Prochains badulakes",
     "detailTitle": "Un badulake",

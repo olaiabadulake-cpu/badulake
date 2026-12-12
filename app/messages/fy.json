@@ -35,13 +35,14 @@
       "consent": "Wy hawwe dyn tastimming nedich om dyn gegevens te bewarjen.",
       "generic": "Der gie wat mis. Besykje it sa nochris.",
       "tooMany": "Te folle besykjen. Wachtsje efkes en besykje it dan nochris."
-    }
+    },
+    "notice": "EITB bewarret dyn e-mailadres, dyn buert en dyn taal allinnich om dy oer de lansearring te ynformearjen, op syn meast 12 moanne. Se steane yn 'e Jeropeeske Uny (Supabase, Frankfurt) en allinnich it Badulake-team sjocht se. Do kinst altyd freegje om se fuort te smiten."
   },
   "Privacy": {
     "title": "Privacyferklearring",
     "draftBadge": "Foarlopich konsept",
     "draftNote": "Dizze tekst is in KONSEPT dat de juridyske ôfdieling fan EITB noch neisjen moat: it is net definityf en kin noch feroarje. De gatten mei [A COMPLETAR POR ASESORÍA] folt de juridyske ôfdieling yn. Oant dan is de app ticht en bewarret er fan nimmen gegevens.",
-    "signUpNotice": "Asto in account oanmakkest, bewarje wy allinnich wat echt nedich is. Mear ynformaasje yn 'e <link>privacyferklearring</link>.",
+    "signUpNotice": "EITB bewarret dyn e-mailadres, dyn taal en dyn wachtwurd (fersifere) om dy in account te jaan. Se steane yn 'e Jeropeeske Uny (Supabase, Frankfurt) en allinnich de tsjinsten dy't Badulake wurkje litte krije se, lykas Resend foar de account-e-mails. Do kinst dyn account fuortsmite wannear'tsto wolst. Mear ynformaasje yn 'e <link>privacyferklearring</link>.",
     "footerLink": "Privacy",
     "back": "Werom"
   },
@@ -213,7 +214,8 @@
       "address": "Typ it krekte adres.",
       "notYet": "Do kinst noch gjin badulake organisearje: om de regels te kennen, moatst earst nei ien ta.",
       "seats": "It moatte tusken 5 en 10 minsken wêze, dysels meirekkene.",
-      "generic": "Der gie wat mis. Besykje it aanst op 'e nij."
+      "generic": "Der gie wat mis. Besykje it aanst op 'e nij.",
+      "offensive": "Helje de skelwurden of beledigingen út dit fjild: op Badulake prate wy mei respekt."
     },
     "listTitle": "Oansteande badulakes",
     "detailTitle": "In badulake",

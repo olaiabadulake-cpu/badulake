@@ -35,13 +35,14 @@
       "consent": "Mae angen dy ganiatâd arnon ni i gadw dy ddata.",
       "generic": "Aeth rhywbeth o'i le. Rho gynnig arall arni ymhen ychydig.",
       "tooMany": "Gormod o ymdrechion. Aros am ychydig a rho gynnig arall arni."
-    }
+    },
+    "notice": "Mae EITB yn cadw dy e-bost, dy ardal a dy iaith dim ond i ddweud wrthot ti am y lansiad, am 12 mis ar y mwyaf. Maen nhw'n cael eu cadw yn yr Undeb Ewropeaidd (Supabase, Frankfurt) a dim ond tîm Badulake sy'n eu gweld. Galli di ofyn i ni eu dileu unrhyw bryd."
   },
   "Privacy": {
     "title": "Hysbysiad preifatrwydd",
     "draftBadge": "Drafft dros dro",
     "draftNote": "DRAFFT yw'r testun hwn, i Wasanaeth Cyfreithiol EITB ei adolygu: nid yw'n derfynol a gallai newid. Bydd y Gwasanaeth Cyfreithiol yn llenwi'r bylchau sydd wedi'u marcio [A COMPLETAR POR ASESORÍA]. Yn y cyfamser, mae'r ap ar gau a dydy e ddim yn cadw data neb.",
-    "signUpNotice": "Pan fyddi di'n creu cyfrif, dim ond yr hyn sy'n hanfodol rydyn ni'n ei gadw. Rhagor o wybodaeth yn yr <link>hysbysiad preifatrwydd</link>.",
+    "signUpNotice": "Mae EITB yn cadw dy e-bost, dy iaith a dy gyfrinair (wedi'i amgryptio) i roi cyfrif i ti. Maen nhw'n cael eu cadw yn yr Undeb Ewropeaidd (Supabase, Frankfurt) a dim ond y gwasanaethau sy'n rhedeg Badulake sy'n eu cael, fel Resend ar gyfer e-byst y cyfrif. Galli di ddileu'r cyfrif pryd bynnag y mynni. Rhagor o wybodaeth yn yr <link>hysbysiad preifatrwydd</link>.",
     "footerLink": "Preifatrwydd",
     "back": "Yn ôl"
   },
@@ -213,7 +214,8 @@
       "address": "Teipia'r union gyfeiriad.",
       "notYet": "Alli di ddim trefnu badulake eto: i ddeall y rheolau, rhaid i ti fynd i un yn gyntaf.",
       "seats": "Rhaid cael rhwng 5 a 10 o bobl, gan dy gynnwys di.",
-      "generic": "Aeth rhywbeth o'i le. Rho gynnig arall arni ymhen ychydig."
+      "generic": "Aeth rhywbeth o'i le. Rho gynnig arall arni ymhen ychydig.",
+      "offensive": "Tynna'r rhegfeydd neu'r sarhad o'r maes hwn: ar Badulake rydyn ni'n siarad â pharch."
     },
     "listTitle": "Badulakes i ddod",
     "detailTitle": "Badulake",

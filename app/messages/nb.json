@@ -35,13 +35,14 @@
       "consent": "Vi trenger tillatelsen din for å lagre opplysningene dine.",
       "generic": "Noe gikk galt. Prøv igjen om litt.",
       "tooMany": "For mange forsøk. Vent litt og prøv igjen."
-    }
+    },
+    "notice": "EITB lagrer e-posten din, området ditt og språket ditt bare for å varsle deg om lanseringen, i høyst 12 måneder. De lagres i EU (Supabase, Frankfurt), og bare Badulake-teamet ser dem. Du kan når som helst be oss slette dem."
   },
   "Privacy": {
     "title": "Personvernerklæring",
     "draftBadge": "Foreløpig utkast",
     "draftNote": "Denne teksten er et UTKAST som EITBs juridiske avdeling skal gå gjennom: Den er ikke endelig og kan endres. Feltene merket [A COMPLETAR POR ASESORÍA] fyller den juridiske avdelingen ut. Inntil da er appen stengt og lagrer ingen opplysninger om noen.",
-    "signUpNotice": "Når du oppretter kontoen, lagrer vi bare det aller mest nødvendige. Les mer i <link>personvernerklæringen</link>.",
+    "signUpNotice": "EITB lagrer e-posten din, språket ditt og passordet ditt (kryptert) for å gi deg kontoen. De lagres i EU (Supabase, Frankfurt), og bare tjenestene som får Badulake til å virke, mottar dem, for eksempel Resend for e-postene fra kontoen. Du kan slette kontoen når du vil. Les mer i <link>personvernerklæringen</link>.",
     "footerLink": "Personvern",
     "back": "Tilbake"
   },
@@ -213,7 +214,8 @@
       "address": "Skriv inn den nøyaktige adressen.",
       "notYet": "Du kan ikke arrangere en badulake ennå: For å lære reglene må du først være med på en.",
       "seats": "Det må være mellom 5 og 10 personer, inkludert deg.",
-      "generic": "Noe gikk galt. Prøv igjen om litt."
+      "generic": "Noe gikk galt. Prøv igjen om litt.",
+      "offensive": "Fjern banneordene eller fornærmelsene fra feltet: På Badulake snakker vi med respekt."
     },
     "listTitle": "Kommende badulakes",
     "detailTitle": "En badulake",
