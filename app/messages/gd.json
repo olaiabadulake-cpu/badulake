@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Cruthaich badulake",
     "notYetTitle": "Chan urrainn dhut badulake a chur air dòigh fhathast",
-    "notYetBody": "Airson na riaghailtean a thuigsinn gu math, chan fhaod ach daoine a bha aig badulake mu thràth fear a chur air dòigh. Nuair a bhios tu air a bhith aig badulake (le d' ainm ris, is gun an neach-eagrachaidh gad chomharrachadh mar “Cha tàinig”), 's urrainn dhut do bhadulake fhèin a chur air dòigh. Gu ruige sin, thoir sùil air na badulakes ri thighinn is cuir d' ainm ri fear.",
+    "notYetBody": "Chan fhaod ach daoine a bha aig badulake mu thràth fear a chur air dòigh: mar sin, bidh na riaghailtean aca. Clàraich airson fear agus an uairsin is urrainn dhut do fhear fhèin a chur air dòigh.",
     "notYetLink": "Seall na badulakes ri thighinn",
     "yourTitle": "Am badulake agad",
     "loading": "Ga luchdadh…",
@@ -294,7 +294,8 @@
     "create": "Cruthaich badulake",
     "account": "An cunntas agad",
     "skip": "Leum chun na susbainte",
-    "menu": "Clàr-taice"
+    "menu": "Clàr-taice",
+    "homeLink": "Dachaigh"
   },
   "WhatIs": {
     "title": "Dè th' ann am badulake",

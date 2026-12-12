@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useRef } from "react";
-import { useFocusFirstError } from "../../focus-first-error";
+import { keepValues, useFocusFirstError } from "../../focus-first-error";
 import { useLocale, useTranslations } from "next-intl";
 import { createBadulake, type NewBadulakeState } from "../actions";
 
@@ -38,7 +38,7 @@ export function NewBadulakeForm() {
     );
 
   return (
-    <form ref={formRef} action={action} noValidate className="flex flex-col gap-5">
+    <form ref={formRef} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-5">
       <input type="hidden" name="locale" value={locale} />
 
       <div className="flex flex-col gap-1.5">

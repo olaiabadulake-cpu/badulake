@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Badulake létrehozása",
     "notYetTitle": "Még nem szervezhetsz badulakét",
-    "notYetBody": "Hogy mindenki jól ismerje a szabályokat, csak az szervezhet badulakét, aki már részt vett egyen. Ha részt veszel egy badulakén (jelentkezel, és a szervező nem jelöl meg „Nem jött el” jelöléssel), szervezhetsz sajátot. Addig is nézd meg a közelgő badulakékat, és jelentkezz valamelyikre.",
+    "notYetBody": "Csak az szervezhet, aki már volt badulakén: így ismeri a szabályokat. Jelentkezz egyre, utána megszervezheted a sajátodat.",
     "notYetLink": "Közelgő badulakék",
     "yourTitle": "A te badulakéd",
     "loading": "Betöltés…",
@@ -294,7 +294,8 @@
     "create": "Badulake létrehozása",
     "account": "A fiókod",
     "skip": "Ugrás a tartalomhoz",
-    "menu": "Menü"
+    "menu": "Menü",
+    "homeLink": "Kezdőlap"
   },
   "WhatIs": {
     "title": "Mi az a badulake?",

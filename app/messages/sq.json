@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Krijoni një badulake",
     "notYetTitle": "Ende nuk mund të organizoni një badulake",
-    "notYetBody": "Që rregullat të njihen mirë, badulake mund ta organizojë vetëm kush ka qenë tashmë në një të tillë. Kur të keni qenë në një badulake (i/e regjistruar dhe pa ju shënuar «Nuk ka ardhur» personi që e organizon), do të mund të organizoni tuajën. Ndërkohë, shikoni badulake-t e ardhshme dhe regjistrohuni në njërën.",
+    "notYetBody": "Mund të organizojë vetëm kush ka qenë tashmë në një badulake: kështu i njeh rregullat. Regjistrohuni në një dhe më pas do të mund të organizoni tuajin.",
     "notYetLink": "Shikoni badulake-t e ardhshme",
     "yourTitle": "Badulake-ja juaj",
     "loading": "Po ngarkohet…",
@@ -294,7 +294,8 @@
     "create": "Krijoni një badulake",
     "account": "Llogaria juaj",
     "skip": "Kalo te përmbajtja",
-    "menu": "Menyja"
+    "menu": "Menyja",
+    "homeLink": "Kreu"
   },
   "WhatIs": {
     "title": "Ç'është një badulake",

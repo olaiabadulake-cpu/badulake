@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { contentLang } from "@/i18n/content-lang";
 import { Link } from "@/i18n/navigation";
 import { accountsOpen, getCurrentUser } from "@/lib/supabase/server";
@@ -7,6 +7,7 @@ import { LanguageSwitch, LanguageSwitchFallback } from "./language-switch";
 import { LogoB } from "./logo";
 import { MobileMenu } from "./mobile-menu";
 import { NavLink, PlainNavLink } from "./nav-link";
+import { signOut } from "./cuenta/actions";
 
 // El mismo menú en todas las páginas (docs/recorridos.md). Solo cambia según haya o no sesión.
 // Mientras las cuentas estén cerradas en producción, solo enseña «Qué es un badulake» (D-019).
@@ -38,7 +39,15 @@ export async function SiteHeader() {
           <Suspense fallback={<LanguageSwitchFallback labels={languageLabels} />}>
             <LanguageSwitch labels={languageLabels} />
           </Suspense>
-          <MobileMenu label={t("menu")} navLabel={t("label")}>{links(true)}</MobileMenu>
+          <MobileMenu label={t("menu")} navLabel={t("label")}>
+            {/* Tarea 11.2: en el móvil, el inicio siempre a mano además de la «B». */}
+            <li>
+              <Suspense fallback={<PlainNavLink href="/" inMenu>{t("homeLink")}</PlainNavLink>}>
+                <NavLink href="/" inMenu>{t("homeLink")}</NavLink>
+              </Suspense>
+            </li>
+            {links(true)}
+          </MobileMenu>
         </div>
       </div>
     </header>
@@ -47,6 +56,8 @@ export async function SiteHeader() {
 
 async function SessionLinks({ inMenu }: { inMenu: boolean }) {
   const t = await getTranslations("Nav");
+  const a = await getTranslations("Account");
+  const locale = await getLocale();
   const user = await getCurrentUser();
   const item = (href: string, text: string) => <li><NavLink href={href} inMenu={inMenu}>{text}</NavLink></li>;
   if (!user) {
@@ -58,6 +69,17 @@ async function SessionLinks({ inMenu }: { inMenu: boolean }) {
       {item("/badulakes/nuevo", t("create"))}
       {item("/que-es", t("whatIs"))}
       {item("/cuenta", t("account"))}
+      {/* Tarea 11.2: «Salir» siempre a mano, no solo dentro de «Tu cuenta». */}
+      <li>
+        <form action={signOut}>
+          <input type="hidden" name="locale" value={locale} />
+          <button type="submit" className={inMenu
+            ? "flex min-h-11 w-full items-center rounded-xl px-3 text-left font-semibold hover:bg-lima"
+            : "flex min-h-11 cursor-pointer items-center rounded px-2 font-semibold underline-offset-4 hover:underline hover:decoration-lima hover:decoration-2"}>
+            {a("signOut")}
+          </button>
+        </form>
+      </li>
     </>
   );
 }

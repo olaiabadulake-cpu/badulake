@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Fá n badulake",
     "notYetTitle": "Te ne pos ciamó nia organisé n badulake",
-    "notYetBody": "Por conësce bun les regoles po ma chi che é bele jü/jüda a n badulake n organisé un. Canche te saras jü/jüda a n badulake (scrit ite y zënza che chi che l'organisëia t'ais marcé «N'é nia gnü/gnüda»), podaraste organisé to badulake. Intratan cëra i badulakes che vëgn y scrí te ite te un.",
+    "notYetBody": "Al po organisé ma chi che é bele stat pro n badulake: insciö conësc la regoles. Scrí te pro un y do podarás organisé tö.",
     "notYetLink": "Odëi i badulakes che vëgn",
     "yourTitle": "To badulake",
     "loading": "Ciaria…",
@@ -294,7 +294,8 @@
     "create": "Fá n badulake",
     "account": "To account",
     "skip": "Jí al contegnü",
-    "menu": "Menu"
+    "menu": "Menu",
+    "homeLink": "Pajina prinzipala"
   },
   "WhatIs": {
     "title": "Ci che é n badulake",

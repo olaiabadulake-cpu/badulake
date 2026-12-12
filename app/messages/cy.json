@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Creu badulake",
     "notYetTitle": "Alli di ddim trefnu badulake eto",
-    "notYetBody": "I ddeall y rheolau'n iawn, dim ond pobl sydd wedi bod mewn badulake sy'n cael trefnu un. Pan fyddi di wedi bod mewn badulake (wedi cofrestru, a heb i'r trefnydd dy farcio fel “Heb ddod”), byddi di'n gallu trefnu dy un di. Yn y cyfamser, edrycha ar y badulakes i ddod a chofrestra ar gyfer un.",
+    "notYetBody": "Dim ond pobl sydd eisoes wedi bod mewn badulake sy'n cael trefnu un: felly maen nhw'n gwybod y rheolau. Cofrestra ar gyfer un, ac wedyn byddi di'n gallu trefnu dy un di.",
     "notYetLink": "Gweld y badulakes i ddod",
     "yourTitle": "Dy fadulake",
     "loading": "Yn llwytho…",
@@ -294,7 +294,8 @@
     "create": "Creu badulake",
     "account": "Dy gyfrif",
     "skip": "Neidio i'r cynnwys",
-    "menu": "Dewislen"
+    "menu": "Dewislen",
+    "homeLink": "Hafan"
   },
   "WhatIs": {
     "title": "Beth yw badulake",

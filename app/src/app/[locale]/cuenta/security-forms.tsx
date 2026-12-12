@@ -2,7 +2,7 @@
 
 import { useActionState, useRef } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { useFocusFirstError } from "../focus-first-error";
+import { keepValues, useFocusFirstError } from "../focus-first-error";
 import { changePassword, deleteAccount, type SimpleState } from "./actions";
 
 const initial: SimpleState = { status: "idle" };
@@ -19,7 +19,7 @@ export function ChangePassword() {
   return (
     <section aria-labelledby="cp-title" className="flex flex-col gap-4">
       <h2 id="cp-title" className="titulo-2">{t("changePasswordTitle")}</h2>
-      <form ref={ref} action={action} noValidate className="flex flex-col gap-4">
+      <form ref={ref} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-4">
         {(["current", "password", "confirm"] as const).map((name) => (
           <div key={name} className="flex flex-col gap-1.5">
             <label htmlFor={`cp-${name}`} className="etiqueta">
@@ -63,7 +63,7 @@ export function DeleteAccount() {
         <li>{t("deleteItem3")}</li>
       </ul>
       <p><strong>{t("deleteWarning")}</strong></p>
-      <form ref={ref} action={action} noValidate className="flex flex-col gap-4">
+      <form ref={ref} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-4">
         <input type="hidden" name="locale" value={locale} />
         <div className="flex flex-col gap-1.5">
           <label htmlFor="del-confirm" className="etiqueta">{t("deleteLabel", { word: t("deleteWord") })}</label>

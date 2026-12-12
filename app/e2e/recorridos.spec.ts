@@ -58,6 +58,7 @@ test("portada en el móvil: una sola idea, un solo botón y el menú desplegable
   const menu = page.getByText(t("Nav.menu"), { exact: true });
   await expect(page.getByRole("link", { name: t("Nav.signIn") })).toBeHidden();
   await menu.click();
+  await expect(page.getByRole("link", { name: t("Nav.homeLink"), exact: true })).toBeVisible();
   const entrar = page.getByRole("link", { name: t("Nav.signIn") });
   await expect(entrar).toBeVisible();
   expect((await entrar.boundingBox())!.height).toBeGreaterThanOrEqual(44);
@@ -75,7 +76,23 @@ test("registro: si falta la edad, avisa junto al campo y no borra lo escrito", a
   await page.getByLabel(t("Account.birthdate")).fill(`${hoy.getFullYear() - 10}-01-01`);
   await page.getByRole("button", { name: t("Account.signUpSubmit") }).click();
   await expect(page.getByRole("alert").first()).toBeVisible();
+  // Tarea 11.2: no se borra nada (tampoco la contraseña) y solo se marca el campo que falla.
   await expect(page.getByLabel(t("Account.email"))).toHaveValue("alguien@pruebas.badulake.app");
+  await expect(page.getByLabel(t("Account.password"), { exact: true })).toHaveValue(contrasena);
+  await expect(page.getByLabel(t("Account.birthdate"))).toHaveAttribute("aria-invalid", "true");
+  await expect(page.getByLabel(t("Account.email"))).not.toHaveAttribute("aria-invalid", "true");
+});
+
+test("lista de espera: si el correo está mal, no borra la zona (Tarea 11.2)", async ({ page }) => {
+  await page.goto("/es");
+  const form = page.locator("#lista-espera");
+  await form.getByLabel(t("Waitlist.email")).fill("esto-no-es-un-correo");
+  await form.getByLabel(t("Waitlist.zone")).fill("Sant Boi de Llobregat");
+  await form.getByRole("button", { name: t("Waitlist.submit") }).click();
+  await expect(form.getByLabel(t("Waitlist.email"))).toHaveAttribute("aria-invalid", "true");
+  await expect(form.getByLabel(t("Waitlist.zone"))).toHaveValue("Sant Boi de Llobregat");
+  await expect(form.getByLabel(t("Waitlist.zone"))).not.toHaveAttribute("aria-invalid", "true");
+  await expect(form.getByLabel(t("Waitlist.email"))).toHaveValue("esto-no-es-un-correo");
 });
 
 test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, borrarse, Modo badulake y borrar la cuenta", async ({ browser }) => {
@@ -109,11 +126,21 @@ test("recorrido completo: registrarse, organizar, apuntarse, lista de espera, bo
   await org.getByLabel(t("Badulake.description")).fill("Badulake inventado de las pruebas automáticas. Se borra solo.");
   await org.getByLabel(t("Badulake.date")).fill(fechaFormulario(5));
   await org.getByLabel(t("Badulake.address")).fill("Calle Inventada 1");
+  // Tarea 11.2: con un dato mal (11 plazas), solo se marca ese campo y no se borra nada.
+  await org.getByLabel(t("Badulake.seats")).fill("11");
+  await org.getByRole("button", { name: t("Badulake.publish"), exact: true }).click();
+  await expect(org.getByLabel(t("Badulake.seats"))).toHaveAttribute("aria-invalid", "true");
+  await expect(org.getByLabel(t("Badulake.city"))).toHaveValue("Villaprueba");
+  await expect(org.getByLabel(t("Badulake.address"))).toHaveValue("Calle Inventada 1");
+  await expect(org.getByLabel(t("Badulake.city"))).not.toHaveAttribute("aria-invalid", "true");
   await org.getByLabel(t("Badulake.seats")).fill("5");
   await org.getByRole("button", { name: t("Badulake.publish"), exact: true }).click();
   await expect(org).toHaveURL(/\/es\/badulakes\/[0-9a-f-]{36}$/);
   await expect(avisoDe(org, t("Badulake.statusPublished"))).toBeVisible();
   const id = /badulakes\/([0-9a-f-]{36})/.exec(org.url())![1];
+
+  // «Salir» se ve en el menú en cualquier página (Tarea 11.2).
+  await expect(org.getByRole("navigation", { name: t("Nav.label") }).getByRole("button", { name: t("Account.signOut") })).toBeVisible();
 
   // 5. Dos personas de relleno se apuntan (ella + 2 = 3 de 5).
   const relleno: SupabaseClient[] = [];

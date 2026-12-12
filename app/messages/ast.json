@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Crear un badulake",
     "notYetTitle": "Entá nun pues organizar un badulake",
-    "notYetBody": "Pa conocer bien les regles, namás pue organizar un badulake quien yá foi a ún. Cuando vayas a un badulake (apuntándote y ensin que quien lu organiza te marque «Nun vieno»), vas poder organizar el to. Mentanto, mira los próximos badulakes y apúntate a ún.",
+    "notYetBody": "Namás organiza quien yá foi a un badulake: asina conoz les regles. Apúntate a ún y depués vas poder organizar el tuyu.",
     "notYetLink": "Ver los próximos badulakes",
     "yourTitle": "El to badulake",
     "loading": "Cargando…",
@@ -294,7 +294,8 @@
     "create": "Crear un badulake",
     "account": "La to cuenta",
     "skip": "Dir al conteníu",
-    "menu": "Menú"
+    "menu": "Menú",
+    "homeLink": "Aniciu"
   },
   "WhatIs": {
     "title": "Qué ye un badulake",

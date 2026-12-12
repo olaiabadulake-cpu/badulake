@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useRef } from "react";
-import { useFocusFirstError } from "../focus-first-error";
+import { keepValues, useFocusFirstError } from "../focus-first-error";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { confirmAge, signOut, type AgeState } from "../cuenta/actions";
@@ -23,7 +23,7 @@ export function AgeForm() {
   const err = state.errors ?? {};
   return (
     <>
-      <form ref={formRef} action={action} noValidate className="flex flex-col gap-5">
+      <form ref={formRef} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-5">
         <input type="hidden" name="locale" value={locale} />
 
         <div className="flex flex-col gap-1.5">

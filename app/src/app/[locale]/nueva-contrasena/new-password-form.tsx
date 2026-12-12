@@ -2,7 +2,7 @@
 
 import { useActionState, useRef } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { useFocusFirstError } from "../focus-first-error";
+import { keepValues, useFocusFirstError } from "../focus-first-error";
 import { setNewPassword, type SimpleState } from "../cuenta/actions";
 
 export function NewPasswordForm() {
@@ -15,7 +15,7 @@ export function NewPasswordForm() {
   const msg = e.password ? "password" : e.confirm ? "confirmMismatch" : e.tooMany ? "tooMany" : e.generic ? "generic" : null;
 
   return (
-    <form ref={ref} action={action} noValidate className="flex flex-col gap-5">
+    <form ref={ref} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-5">
       <input type="hidden" name="locale" value={locale} />
       {(["password", "confirm"] as const).map((name) => (
         <div key={name} className="flex flex-col gap-1.5">

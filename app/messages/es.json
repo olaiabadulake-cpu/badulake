@@ -207,7 +207,7 @@
   "Badulake": {
     "newTitle": "Crear un badulake",
     "notYetTitle": "Todavía no puedes organizar un badulake",
-    "notYetBody": "Para conocer bien las reglas, solo puede organizar un badulake quien ya ha ido a uno. Cuando hayas ido a un badulake (apuntada y sin que la organizadora te marque «No ha venido»), podrás organizar el tuyo. Mientras tanto, mira los próximos badulakes y apúntate a uno.",
+    "notYetBody": "Solo organiza quien ya ha ido a un badulake: así conoce las reglas. Apúntate a uno y después podrás organizar el tuyo.",
     "notYetLink": "Ver los próximos badulakes",
     "yourTitle": "Tu badulake",
     "loading": "Cargando…",
@@ -341,7 +341,8 @@
     "create": "Crear un badulake",
     "account": "Tu cuenta",
     "skip": "Saltar al contenido",
-    "menu": "Menú"
+    "menu": "Menú",
+    "homeLink": "Inicio"
   },
   "WhatIs": {
     "title": "Qué es un badulake",
@@ -499,7 +500,7 @@
       "ofensivo": "Contenido ofensivo o discriminatorio",
       "datos": "Enseña datos personales de alguien",
       "peligroso": "Algo ilegal o peligroso",
-      "spam": "Es spam o está repetido",
+      "spam": "Es publicidad o está repetido",
       "otro": "Otro motivo"
     },
     "noteLabel": "Cuéntanos más (opcional)",
@@ -576,7 +577,7 @@
     "button": "Instalar",
     "iosStep1": "Toca el botón Compartir (el cuadrado con una flecha hacia arriba), abajo o arriba en Safari.",
     "iosStep2": "Baja y toca «Añadir a pantalla de inicio».",
-    "iosStep3": "Toca «Añadir». Badulake aparecerá como una app más."
+    "iosStep3": "Toca «Añadir». Badulake aparecerá como una aplicación más."
   },
   "Hola": {
     "title": "Bienvenida a Badulake",

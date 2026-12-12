@@ -154,7 +154,7 @@
     "forgotTitle": "Pasahitza berreskuratu",
     "forgotIntro": "Idatzi zure kontuaren posta elektronikoa eta, badago, pasahitz berri bat aukeratzeko esteka bidaliko dizugu.",
     "forgotSubmit": "Bidali esteka",
-    "forgotSent": "Eginda. Posta horrek kontua badu, pasahitz berri bat aukeratzeko esteka jasoko duzu. Begiratu spam karpeta ere.",
+    "forgotSent": "Eginda. Posta horrek kontua badu, pasahitz berri bat aukeratzeko esteka jasoko duzu. Begiratu zabor-postaren karpeta ere.",
     "newPasswordTitle": "Aukeratu pasahitz berri bat",
     "newPasswordSubmit": "Gorde pasahitza",
     "newPassword": "Pasahitz berria",
@@ -191,7 +191,7 @@
   "Badulake": {
     "newTitle": "Badulake bat sortu",
     "notYetTitle": "Oraindik ezin duzu badulakerik antolatu",
-    "notYetBody": "Arauak ondo ezagutzeko, badulake bat antola dezake dagoeneko batera joan denak bakarrik. Badulake batera joan zarenean (izena emanda eta antolatzaileak «Ez da etorri» markatu gabe), zurea antolatu ahal izango duzu. Bitartean, begiratu hurrengo badulakeak eta eman izena batean.",
+    "notYetBody": "Badulake batera joan denak bakarrik antola dezake bat: horrela, arauak ezagutzen ditu. Eman izena batean, eta gero zurea antolatu ahal izango duzu.",
     "notYetLink": "Ikusi hurrengo badulakeak",
     "yourTitle": "Zure badulakea",
     "loading": "Kargatzen…",
@@ -325,7 +325,8 @@
     "create": "Badulake bat sortu",
     "account": "Zure kontua",
     "skip": "Joan edukira",
-    "menu": "Menua"
+    "menu": "Menua",
+    "homeLink": "Hasiera"
   },
   "WhatIs": {
     "title": "Zer da badulake bat",

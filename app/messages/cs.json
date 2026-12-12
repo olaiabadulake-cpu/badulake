@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Vytvořit badulake",
     "notYetTitle": "Zatím nemůžeš pořádat badulake",
-    "notYetBody": "Aby každý dobře znal pravidla, může badulake pořádat jen ten, kdo už na nějakém byl. Až se zúčastníš badulake (přihlásíš se a ten, kdo ho pořádá, tě neoznačí jako „Chybí“), budeš moct uspořádat vlastní. Zatím se podívej na nejbližší badulake a na nějaký se přihlas.",
+    "notYetBody": "Pořádat může jen ten, kdo už na nějakém badulaku byl: tak zná pravidla. Přihlas se na jeden a pak budeš moct uspořádat vlastní.",
     "notYetLink": "Zobrazit nejbližší badulake",
     "yourTitle": "Tvůj badulake",
     "loading": "Načítám…",
@@ -294,7 +294,8 @@
     "create": "Vytvořit badulake",
     "account": "Tvůj účet",
     "skip": "Přeskočit na obsah",
-    "menu": "Menu"
+    "menu": "Menu",
+    "homeLink": "Úvod"
   },
   "WhatIs": {
     "title": "Co je badulake",

@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Crear un badulake",
     "notYetTitle": "Pòdes pas encara organizar un badulake",
-    "notYetBody": "Per plan conéisser las règlas, sonque las personas que son ja anadas a un badulake ne pòdon organizar un. Quand auràs participat a un badulake (amb inscripcion e sens que la persona qu'organiza t'aja marcat « Es pas aquí »), poiràs organizar lo tieu. Del temps, agacha los badulakes que venon e inscriu-te a un.",
+    "notYetBody": "Sonque las personas que son ja anadas a un badulake ne pòdon organizar un: atal ne coneisson las règlas. Marca-te per un e puèi poiràs organizar lo tieu.",
     "notYetLink": "Veire los badulakes que venon",
     "yourTitle": "Ton badulake",
     "loading": "Cargament…",
@@ -294,7 +294,8 @@
     "create": "Crear un badulake",
     "account": "Ton compte",
     "skip": "Anar al contengut",
-    "menu": "Menú"
+    "menu": "Menú",
+    "homeLink": "Acuèlh"
   },
   "WhatIs": {
     "title": "Qu'es un badulake",

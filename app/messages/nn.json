@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Opprett ein badulake",
     "notYetTitle": "Du kan ikkje skipe til ein badulake enno",
-    "notYetBody": "For at ein skal kjenne reglane godt, kan berre dei som allereie har vore på ein badulake, skipe til ein. Når du har vore på ein badulake (påmeld, og utan at arrangøren har merkt deg som «Har ikkje kome»), kan du skipe til din eigen. I mellomtida kan du sjå på komande badulakes og melde deg på ein.",
+    "notYetBody": "Berre dei som har vore på ein badulake, kan arrangere ein: Då kjenner dei reglane. Meld deg på ein, så kan du arrangere din eigen etterpå.",
     "notYetLink": "Sjå komande badulakes",
     "yourTitle": "Badulaken din",
     "loading": "Lastar inn …",
@@ -294,7 +294,8 @@
     "create": "Opprett ein badulake",
     "account": "Kontoen din",
     "skip": "Gå til innhaldet",
-    "menu": "Meny"
+    "menu": "Meny",
+    "homeLink": "Framside"
   },
   "WhatIs": {
     "title": "Kva er ein badulake",

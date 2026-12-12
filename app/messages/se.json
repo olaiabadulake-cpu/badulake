@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Ráhkat badulake",
     "notYetTitle": "It vel sáhte lágidit badulake",
-    "notYetBody": "Vai njuolggadusat leat dovddus, de dušše son guhte lea juo leamaš badulakes sáhttá lágidit dakkára. Go don leat leamaš badulakes (čálihuvvon, ja lágideaddji ii leat merken du «Ii leat boahtán»), de sáhtát lágidit iežat badulake. Dassážii geahča boahttevaš badulakeid ja čálit iežat ovtta badulakii.",
+    "notYetBody": "Dušše dat gii lea juo leamaš badulakes, sáhttá lágidit ovtta: nu son dovdá njuolggadusaid. Čálit iežat ovtta badulakii, ja dasto sáhtát lágidit iežat.",
     "notYetLink": "Geahča boahttevaš badulakeid",
     "yourTitle": "Du badulake",
     "loading": "Viežžamin…",
@@ -294,7 +294,8 @@
     "create": "Ráhkat badulake",
     "account": "Du konto",
     "skip": "Njuiket sisdollui",
-    "menu": "Fállu"
+    "menu": "Fállu",
+    "homeLink": "Álgu"
   },
   "WhatIs": {
     "title": "Mii lea badulake",

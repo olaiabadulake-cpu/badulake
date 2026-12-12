@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Krouiñ ur badulake",
     "notYetTitle": "Ne c'hallit ket aozañ ur badulake c'hoazh",
-    "notYetBody": "Evit anavezout mat ar reolennoù, n'hall aozañ ur badulake nemet an hini a zo bet en unan dija. Pa vioc'h bet en ur badulake (enskrivet, ha hep bezañ bet merket «N'eo ket deuet» gant an aozer), e c'hallot aozañ ho hini. E-keit-se, sellit ouzh ar badulakes da zont hag en em enskrivit d'unan.",
+    "notYetBody": "An dud a zo bet dija en ur badulake hepken a c'hall aozañ unan: evel-se e anavezont ar reolennoù. En em enskriv evit unan ha goude e c'hello aozañ da hini.",
     "notYetLink": "Gwelet ar badulakes da zont",
     "yourTitle": "Ho padulake",
     "loading": "O kargañ…",
@@ -294,7 +294,8 @@
     "create": "Krouiñ ur badulake",
     "account": "Ho kont",
     "skip": "Mont d'an endalc'had",
-    "menu": "Lañser"
+    "menu": "Lañser",
+    "homeLink": "Degemer"
   },
   "WhatIs": {
     "title": "Petra eo ur badulake",

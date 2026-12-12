@@ -55,3 +55,10 @@ Fecha: 19/11/2026. Con la web en el Mac y las cuentas abiertas, en castellano, e
 > **Observaciones y contacto.** Si no puedes usar alguna parte de Badulake o encuentras un problema, escribe a [correo de contacto por decidir con la Asesoría Jurídica] y responderemos en un plazo razonable. Si la respuesta no te satisface, puedes reclamar ante la unidad responsable de accesibilidad del Gobierno Vasco [dato por confirmar con la Asesoría].
 >
 > **Pendiente de revisión por la Asesoría Jurídica de EITB antes de publicarse (Tarea 12).**
+
+## Formularios y orientación (Tarea 11.2, D-057, 12/12/2026)
+
+- Si falla un dato, el formulario no se vacía: solo se marca el campo que falla (`aria-invalid`), con su aviso al lado, y el foco va a él. Comprobado con pruebas automáticas en el registro, la lista de espera y crear un badulake.
+- En todas las pantallas: la «B» (y «Inicio» en el móvil) para volver a la portada, el menú marca dónde estás (`aria-current`) y «Salir» está siempre en el menú.
+- En el móvil, el botón principal de la ficha de un badulake se queda abajo, al alcance del pulgar.
+- Todo lo que se pulsa mide al menos 44 × 44 px (Tarea 14.2).

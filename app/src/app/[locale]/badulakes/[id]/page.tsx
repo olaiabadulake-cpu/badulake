@@ -271,7 +271,7 @@ async function Details({
             {fallos.botonesConfusos ? (
               <ApuntarseConfuso id={b.id} locale={locale} paso={typeof paso === "string" ? paso : undefined} />
             ) : (
-              <form action={joinBadulake}>
+              <form action={joinBadulake} className="barra-pulgar">
                 <input type="hidden" name="locale" value={locale} />
                 <input type="hidden" name="id" value={b.id} />
                 <button type="submit" className={button}>{t("join")}</button>
@@ -282,7 +282,7 @@ async function Details({
           <>
             <p className="aviso">{t("full")}</p>
             <p className="ayuda">{t("waitlistExplain")}</p>
-            <form action={joinBadulake}>
+            <form action={joinBadulake} className="barra-pulgar">
               <input type="hidden" name="locale" value={locale} />
               <input type="hidden" name="id" value={b.id} />
               <button type="submit" className={button}>{t("joinWaitlist")}</button>

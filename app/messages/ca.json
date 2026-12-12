@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Crear un badulake",
     "notYetTitle": "Encara no pots organitzar un badulake",
-    "notYetBody": "Per conèixer bé les normes, només pot organitzar un badulake qui ja n'ha anat a un. Quan hagis anat a un badulake (apuntant-t'hi i sense que qui l'organitza t'hagi marcat «No ha vingut»), podràs organitzar el teu. Mentrestant, mira els propers badulakes i apunta't a un.",
+    "notYetBody": "Només organitza qui ja ha anat a un badulake: així en coneix les regles. Apunta't a un i després podràs organitzar el teu.",
     "notYetLink": "Veure els propers badulakes",
     "yourTitle": "El teu badulake",
     "loading": "S'està carregant…",
@@ -294,7 +294,8 @@
     "create": "Crear un badulake",
     "account": "El teu compte",
     "skip": "Saltar al contingut",
-    "menu": "Menú"
+    "menu": "Menú",
+    "homeLink": "Inici"
   },
   "WhatIs": {
     "title": "Què és un badulake",

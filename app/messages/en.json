@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Create a badulake",
     "notYetTitle": "You can't organise a badulake yet",
-    "notYetBody": "So that people know the rules well, only those who have already been to a badulake can organise one. Once you've been to a badulake (signed up and not marked “Didn't turn up” by the organiser), you'll be able to organise your own. In the meantime, have a look at the upcoming badulakes and sign up for one.",
+    "notYetBody": "Only people who have already been to a badulake can organise one, so they know the rules. Sign up for one, and then you'll be able to organise your own.",
     "notYetLink": "See upcoming badulakes",
     "yourTitle": "Your badulake",
     "loading": "Loading…",
@@ -294,7 +294,8 @@
     "create": "Create a badulake",
     "account": "Your account",
     "skip": "Skip to content",
-    "menu": "Menu"
+    "menu": "Menu",
+    "homeLink": "Home"
   },
   "WhatIs": {
     "title": "What is a badulake?",

@@ -142,6 +142,15 @@ body {
   .etiqueta-pildora { display: inline-block; border-radius: 0.3rem; background: var(--color-lima); color: var(--color-noche); padding: 0 0.4rem; font-size: 0.8125rem; font-weight: 700; line-height: 1.5; letter-spacing: 0.01em; }
   .etiqueta-pildora.contorno { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
 
+  /* Acción principal al alcance del pulgar (Tarea 11.2, D-057): en el móvil se queda pegada abajo mientras se lee
+     la ficha de un badulake («Apuntarme»). En los formularios no: taparía los campos al escribir. En pantallas anchas vuelve a su sitio. */
+  .barra-pulgar { position: sticky; bottom: 0; z-index: 5; margin-inline: -1rem; padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--color-noche) 65%, transparent); }
+  .barra-pulgar .boton { width: 100%; }
+  @media (min-width: 40rem) {
+    .barra-pulgar { position: static; margin-inline: 0; padding: 0; background: none; }
+    .barra-pulgar .boton { width: auto; }
+  }
+
   /* Número de un paso («Cómo funciona»): siempre lima con tinta (antes, cuatro colores distintos). */
   .numero-paso { display: flex; width: 2rem; height: 2rem; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 9999px; background: var(--color-lima); color: var(--color-noche); font-family: var(--font-display); font-weight: 800; }
 

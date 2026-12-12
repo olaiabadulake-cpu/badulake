@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "In badulake oanmeitsje",
     "notYetTitle": "Do kinst noch gjin badulake organisearje",
-    "notYetBody": "Om de regels goed te kennen, mei allinnich ien dy't al nei in badulake west hat sels ien organisearje. Asto nei in badulake west hast (opjûn, en sûnder dat de organisator dy as ‘Net kommen’ markearre hat), kinst dyn eigen badulake organisearje. Sjoch yntusken nei de oansteande badulakes en jou dy op foar ien.",
+    "notYetBody": "Allinnich wa't al ris by in badulake west hat, kin der ien organisearje: sa ken dy de regels. Meld dy oan foar ien en dêrnei kinst dyn eigen organisearje.",
     "notYetLink": "Oansteande badulakes besjen",
     "yourTitle": "Dyn badulake",
     "loading": "Dwaande mei laden…",
@@ -294,7 +294,8 @@
     "create": "In badulake oanmeitsje",
     "account": "Dyn account",
     "skip": "Nei de ynhâld",
-    "menu": "Menu"
+    "menu": "Menu",
+    "homeLink": "Begjin"
   },
   "WhatIs": {
     "title": "Wat is in badulake",

@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "E badulake àleje",
     "notYetTitle": "Dü kànnsch noch kei badulake organisiere",
-    "notYetBody": "Dàmìt mr d'Regle güet kennt, derf nur e badulake organisiere, wer schu bi eim gsìn isch. Wenn de bi eme badulake gsìn bìsch (àgmeldet, un ohne dàss di d'Organisàtorin oder dr Organisàtor às „Nit kumme“ màrkiert het), kànnsch di eijes organisiere. Bis dàhì lüej dr d'nächschte badulakes àà un meld di fer eins à.",
+    "notYetBody": "Organisiere derf nur, wer scho àmme badulake gsi isch – so kennt mr d'Regle. Mäld di bi eim à, dernoh kàsch dyy eigene organisiere.",
     "notYetLink": "D'nächschte badulakes àlüeje",
     "yourTitle": "Di badulake",
     "loading": "Làdt…",
@@ -294,7 +294,8 @@
     "create": "E badulake àleje",
     "account": "Di Konto",
     "skip": "Zum Ìnhàlt springe",
-    "menu": "Menü"
+    "menu": "Menü",
+    "homeLink": "Startsite"
   },
   "WhatIs": {
     "title": "Wàs isch e badulake",

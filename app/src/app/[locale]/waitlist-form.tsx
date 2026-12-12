@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useRef } from "react";
-import { useFocusFirstError } from "./focus-first-error";
+import { keepValues, useFocusFirstError } from "./focus-first-error";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { languages, locales, type Locale } from "@/i18n/languages";
@@ -29,7 +29,7 @@ export function WaitlistForm({ defaultLanguage }: { defaultLanguage: Locale }) {
   const err = state.errors ?? {};
 
   return (
-    <form ref={formRef} action={action} noValidate className="flex flex-col gap-5">
+    <form ref={formRef} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-5">
       <h2 className="titulo-3">{t("title")}</h2>
 
       <div className="flex flex-col gap-1.5">

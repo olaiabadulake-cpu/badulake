@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Creà un badulake",
     "notYetTitle": "Ùn poi ancu urganizà un badulake",
-    "notYetBody": "Per cunnosce bè e regule, solu quelli chì sò digià andati à un badulake ne ponu urganizà unu. Quandu tù sarè andatu à un badulake (iscrittu è senza chì l'urganizatore t'abbia marcatu «Ùn hè micca venutu»), puderai urganizà u toiu. Intantu, fighjula i prossimi badulakes è scrivite à unu.",
+    "notYetBody": "Organizza solu quellu chì hè digià andatu à un badulake: cusì ne cunnosce e regule. Iscrivi ti à unu è dopu pudarai urganizà u toiu.",
     "notYetLink": "Vede i prossimi badulakes",
     "yourTitle": "U to badulake",
     "loading": "Caricamentu…",
@@ -294,7 +294,8 @@
     "create": "Creà un badulake",
     "account": "U to contu",
     "skip": "Andà à u cuntenutu",
-    "menu": "Menu"
+    "menu": "Menu",
+    "homeLink": "Accolta"
   },
   "WhatIs": {
     "title": "Chì hè un badulake",

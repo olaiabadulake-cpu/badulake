@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Opprett en badulake",
     "notYetTitle": "Du kan ikke arrangere en badulake ennå",
-    "notYetBody": "For at man skal kjenne reglene godt, kan bare de som allerede har vært på en badulake, arrangere en. Når du har vært på en badulake (påmeldt, og uten at arrangøren har markert deg som «Har ikke kommet»), kan du arrangere din egen. I mellomtiden kan du se på kommende badulakes og melde deg på en.",
+    "notYetBody": "Bare de som har vært på en badulake, kan arrangere en: Da kjenner de reglene. Meld deg på en, så kan du arrangere din egen etterpå.",
     "notYetLink": "Se kommende badulakes",
     "yourTitle": "Badulaken din",
     "loading": "Laster inn…",
@@ -294,7 +294,8 @@
     "create": "Opprett en badulake",
     "account": "Kontoen din",
     "skip": "Gå til innholdet",
-    "menu": "Meny"
+    "menu": "Meny",
+    "homeLink": "Forside"
   },
   "WhatIs": {
     "title": "Hva er en badulake",

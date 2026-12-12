@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Creează un badulake",
     "notYetTitle": "Încă nu poți organiza un badulake",
-    "notYetBody": "Ca toată lumea să cunoască bine regulile, poate organiza un badulake doar cine a fost deja la unul. După ce mergi la un badulake (te înscrii și cine îl organizează nu te marchează cu „N-a venit”), îl vei putea organiza pe al tău. Până atunci, uită-te la următoarele badulake și înscrie-te la unul.",
+    "notYetBody": "Poate organiza doar cine a fost deja la un badulake: așa cunoaște regulile. Înscrie-te la unul și apoi vei putea organiza propriul badulake.",
     "notYetLink": "Vezi următoarele badulake",
     "yourTitle": "Badulake-ul tău",
     "loading": "Se încarcă…",
@@ -294,7 +294,8 @@
     "create": "Creează un badulake",
     "account": "Contul tău",
     "skip": "Sari la conținut",
-    "menu": "Meniu"
+    "menu": "Meniu",
+    "homeLink": "Acasă"
   },
   "WhatIs": {
     "title": "Ce e un badulake",

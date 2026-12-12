@@ -582,3 +582,14 @@ Registro de decisiones importantes: qué se decidió, qué alternativas había, 
 - **Se mantiene:** la paleta índigo, la letra Unbounded, la pastilla rosa, la cinta y las pegatinas (D-052).
 - **Por qué:** en el móvil el menú ocupaba cuatro líneas, las etiquetas lima se confundían con botones, había demasiados colores y en el ordenador las pegatinas tapaban el texto de la portada.
 - **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude
+
+### D-057 · Formularios que no borran nada y orientación en cada pantalla
+- **Fecha:** 12/12/2026
+- **Decisión** (Tarea 11.2; lo pidieron Javi y Almudena Barreiro):
+  - **Los formularios no borran lo escrito si falla un dato** (lista de espera, registro, entrar, crear badulake, contraseñas, edad y borrar la cuenta). Antes React vaciaba el formulario en cada envío y había que volver a escribirlo todo (en el registro, también la contraseña). Ahora se envía sin vaciarlo (`keepValues`, en `focus-first-error.ts`); sin JavaScript se sigue enviando de la forma normal. Solo se marca el campo que falla, y el foco va a él.
+  - **Dónde estás, inicio y salir:** el menú marca la página en la que estás; la «B» y, en el móvil, «Inicio» llevan a la portada; «Salir» está en el menú en todas las páginas (antes solo dentro de «Tu cuenta»).
+  - **Al alcance del pulgar:** en el móvil, «Apuntarme» o «Ponerme en lista de espera» se queda pegado abajo mientras se lee la ficha del badulake. En los formularios no, porque taparía los campos al escribir: allí el botón va al final.
+  - **Sin palabras de otra lengua:** «spam» → «publicidad» y «app» → «aplicación» en castellano; «spam» → «zabor-posta» en euskera.
+  - **Textos más cortos:** el más largo de la app («Todavía no puedes organizar», 267 letras) pasa a 120, en las 44 lenguas. Texto nuevo «Inicio» (`Nav.homeLink`) en las 44.
+- **Por qué:** perder lo escrito por un error es la causa más común de abandonar un formulario; y en el móvil había que buscar cómo volver o salir.
+- **Propuso:** los expertos · **Decidió:** OlaIA (plan de mejoras, 12/12/2026) · **Hizo:** Claude

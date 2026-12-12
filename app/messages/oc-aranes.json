@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Crear un badulake",
     "notYetTitle": "Encara non pòs organizar un badulake",
-    "notYetBody": "Entà conéisher ben es règles, solet pòt organizar un badulake qui ja i a anat a un. Quan agues anat a un badulake (inscrit e sense que qui l'organize t'age marcat «Non a vengut»), poderàs organizar eth tòn. Mentretant, guarda es pròplèus badulakes e inscriu-te a un.",
+    "notYetBody": "Solet organize qui ja a anat a un badulake: atau ne coneish es règles. Inscriu-te en un e dempús poderàs organizar eth tòn.",
     "notYetLink": "Veir es pròplèus badulakes",
     "yourTitle": "Eth tòn badulake",
     "loading": "Se carga…",
@@ -294,7 +294,8 @@
     "create": "Crear un badulake",
     "account": "Eth tòn compde",
     "skip": "Anar ath contengut",
-    "menu": "Menú"
+    "menu": "Menú",
+    "homeLink": "Inici"
   },
   "WhatIs": {
     "title": "Qué ei un badulake",

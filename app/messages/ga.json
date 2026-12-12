@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Cruthaigh badulake",
     "notYetTitle": "Ní féidir leat badulake a eagrú fós",
-    "notYetBody": "Chun na rialacha a thuiscint go maith, ní féidir badulake a eagrú ach amháin má bhí tú ag ceann cheana. Nuair a bheidh tú ag badulake (cláraithe, agus gan an t-eagraí do mharcáil mar “Níor tháinig”), beidh tú in ann do cheann féin a eagrú. Idir an dá linn, féach ar na badulakes atá le teacht agus cláraigh do cheann acu.",
+    "notYetBody": "Ní féidir badulake a eagrú ach amháin má bhí tú ag ceann cheana: ar an gcaoi sin bíonn na rialacha ar eolas agat. Cláraigh do cheann acu agus ansin beidh tú in ann do cheann féin a eagrú.",
     "notYetLink": "Féach ar na badulakes atá le teacht",
     "yourTitle": "Do bhadulake",
     "loading": "Á lódáil…",
@@ -294,7 +294,8 @@
     "create": "Cruthaigh badulake",
     "account": "Do chuntas",
     "skip": "Léim go dtí an t-ábhar",
-    "menu": "Roghchlár"
+    "menu": "Roghchlár",
+    "homeLink": "Baile"
   },
   "WhatIs": {
     "title": "Cad is badulake ann",

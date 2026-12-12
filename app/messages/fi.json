@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Luo badulake",
     "notYetTitle": "Et voi vielä järjestää badulakea",
-    "notYetBody": "Jotta säännöt ovat tuttuja, badulaken voi järjestää vain se, joka on jo osallistunut johonkin. Kun olet osallistunut badulakeen (ilmoittautuneena, eikä järjestäjä ole merkinnyt sinua ”Ei tullut”), voit järjestää oman. Sillä välin voit katsoa tulevia badulakeja ja ilmoittautua johonkin niistä.",
+    "notYetBody": "Järjestää voi vain se, joka on jo käynyt badulakessa: näin säännöt ovat tuttuja. Ilmoittaudu yhteen, niin sen jälkeen voit järjestää oman.",
     "notYetLink": "Katso tulevat badulaket",
     "yourTitle": "Badulakesi",
     "loading": "Ladataan…",
@@ -294,7 +294,8 @@
     "create": "Luo badulake",
     "account": "Tilisi",
     "skip": "Siirry sisältöön",
-    "menu": "Valikko"
+    "menu": "Valikko",
+    "homeLink": "Etusivu"
   },
   "WhatIs": {
     "title": "Mikä on badulake",

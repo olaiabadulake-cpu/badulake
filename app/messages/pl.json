@@ -160,7 +160,7 @@
   "Badulake": {
     "newTitle": "Utwórz badulake",
     "notYetTitle": "Nie możesz jeszcze zorganizować badulake",
-    "notYetBody": "Żeby dobrze znać zasady, badulake może zorganizować tylko ktoś, kto już był na jednym. Gdy weźmiesz udział w badulake (zapiszesz się, a osoba organizująca nie zaznaczy przy tobie „Nieobecność”), będziesz mieć możliwość zorganizowania własnego. Tymczasem zobacz najbliższe badulake i zapisz się na któryś.",
+    "notYetBody": "Organizować może tylko osoba, która była już na badulake – dzięki temu zna zasady. Zapisz się na jeden, a potem zorganizujesz własny.",
     "notYetLink": "Zobacz najbliższe badulake",
     "yourTitle": "Twój badulake",
     "loading": "Ładowanie…",
@@ -294,7 +294,8 @@
     "create": "Utwórz badulake",
     "account": "Twoje konto",
     "skip": "Przejdź do treści",
-    "menu": "Menu"
+    "menu": "Menu",
+    "homeLink": "Strona główna"
   },
   "WhatIs": {
     "title": "Czym jest badulake",

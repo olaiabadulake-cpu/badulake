@@ -2,7 +2,7 @@
 
 import { useActionState, useRef } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { useFocusFirstError } from "../focus-first-error";
+import { keepValues, useFocusFirstError } from "../focus-first-error";
 import { requestReset, type SimpleState } from "../cuenta/actions";
 
 export function ForgotForm() {
@@ -16,7 +16,7 @@ export function ForgotForm() {
 
   if (state.status === "done") return <p role="status" className="aviso">{t("forgotSent")}</p>;
   return (
-    <form ref={ref} action={action} noValidate className="flex flex-col gap-5">
+    <form ref={ref} action={action} onSubmit={keepValues(action)} noValidate className="flex flex-col gap-5">
       <input type="hidden" name="locale" value={locale} />
       <div className="flex flex-col gap-1.5">
         <label htmlFor="forgot-email" className="etiqueta">{t("email")}</label>
